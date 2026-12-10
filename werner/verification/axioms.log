@@ -1,5 +1,5 @@
 Project: werner
-Source commit: 73e9d02ec3fc05aa1609e48b2d0bb03c080f69df
+Source commit: d6bdb7f223f850aaf499235cac797cada3e4d65f
 'WernerThreshold.werner_povm_steering_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
 'WernerThreshold.two_copy_critical_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'WernerThreshold.finite_basis_and_bell_no_model' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,3 +1,6 @@
+Project: hamming
+Source commit: d6bdb7f223f850aaf499235cac797cada3e4d65f
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 QuantumFormalizations.HammingBound.rains_binary_length.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι]
   [DecidableEq ι] [Fintype κ] [DecidableEq κ] {n d t : ℕ} (U : Matrix (Fin n → ι) κ ℂ) (hq : Fintype.card ι = 2)
   (hU : U.conjTranspose * U = 1) (hd : QuantumFormalizations.HammingBound.quantumCodeDistanceAtLeast n d U)
@@ -13,4 +16,3 @@ QuantumFormalizations.HammingBound.physicalCode_hamming.{u, v} {ι : Type u} {κ
  Classical.choice,
  Lean.ofReduceBool,
  Quot.sound]
-FRESH VERIFIED
