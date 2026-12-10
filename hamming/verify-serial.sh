@@ -6,4 +6,11 @@ while IFS= read -r src; do
   printf '%s\n' "$src"
   lake env lean -o "$out" "$src"
 done < verification/module-order.txt
-lake env lean QuantumFormalizations.lean
+lake env lean -o .lake/build/lib/lean/QuantumFormalizations.olean QuantumFormalizations.lean
+printf '%s\n' \
+  'import QuantumFormalizations' \
+  '#check QuantumFormalizations.HammingBound.rains_binary_length' \
+  '#check QuantumFormalizations.HammingBound.physicalCode_hamming' \
+  '#print axioms QuantumFormalizations.HammingBound.rains_binary_length' \
+  '#print axioms QuantumFormalizations.HammingBound.physicalCode_hamming' |
+  lake env lean --stdin

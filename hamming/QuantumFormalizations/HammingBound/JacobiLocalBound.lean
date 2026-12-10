@@ -11,7 +11,7 @@ noncomputable def localOverlapInner (k N m c t : ℕ) : ℝ :=
   ∑ p ∈ Finset.range (m+1), (m.choose p:ℝ) *
     (alignedVolume k (N+1) (min ((t:ℤ)-c-p) ((t:ℤ)-c-(m-p:ℕ))):ℝ)
 
-private theorem budget_imbalance (m c t p : ℕ) (hp : p≤m) (ht : c+(m+1)/2≤t) :
+theorem budget_imbalance (m c t p : ℕ) (hp : p≤m) (ht : c+(m+1)/2≤t) :
     min ((t:ℤ)-c-p) ((t:ℤ)-c-(m-p:ℕ)) =
       ((t-c-(m+1)/2:ℕ):ℤ)-(imbalanceDepth m p:ℤ) := by
   have hmid : min p (m-p)≤m/2 := by

@@ -1,1 +1,1 @@
-import QuantumFormalizations.HammingBound.QutritVerifiedFinal
+import QuantumFormalizations.HammingBound.HammingVerifiedFinal
