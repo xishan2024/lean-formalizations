@@ -1,0 +1,18 @@
+'QuantumFormalizations.HammingBound.physicalCode_hamming_nonbinary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutritFiniteChecks_all' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutritMultiplierControls_verified' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+QuantumFormalizations.HammingBound.physicalCode_hamming_nonbinary.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι]
+  [Fintype κ] [DecidableEq ι] [DecidableEq κ] {n d t : ℕ} (U : Matrix (Fin n → ι) κ ℂ) (hq : 3 ≤ Fintype.card ι)
+  (hU : U.conjTranspose * U = 1) (hd : QuantumFormalizations.HammingBound.quantumCodeDistanceAtLeast n d U)
+  (hk : 2 ≤ Fintype.card κ) (ht : 2 * t < d) :
+  ↑(Fintype.card κ) * ↑(QuantumFormalizations.HammingBound.binomialVolume (Fintype.card ι ^ 2 - 1) n t) ≤
+    ↑(Fintype.card ι) ^ n

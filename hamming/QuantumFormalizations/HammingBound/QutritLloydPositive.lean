@@ -1,4 +1,5 @@
 import QuantumFormalizations.HammingBound.JacobiQutritBound
+import QuantumFormalizations.HammingBound.QutritHalfGapMonotonic
 
 namespace QuantumFormalizations.HammingBound
 
@@ -138,4 +139,87 @@ theorem qutrit_long_lloyd_pos (n t s : ℕ) (ht : 1≤t) (hs : 1≤s) (hs' : s�
 
 #print axioms QuantumFormalizations.HammingBound.qutrit_contiguous_ratio
 #print axioms QuantumFormalizations.HammingBound.qutrit_long_lloyd_pos
+
+/-- The discriminant bound (S273) in the core region at or above the
+bridge length, with the same contiguous ratio as the paper. -/
+theorem qutrit_core_discriminant (n t r : ℝ) (ht : 1≤t)
+    (hn : (72/17)*t≤n) (hr : (29/200)*t≤r) :
+    let d := 8*n-25*t+9*r+8
+    0<d ∧ 32*(t-1)*(n-t)≤d^2 ∧ 2*(t-1)<d := by
+  dsimp only
+  let d := 8*n-25*t+9*r+8
+  let y := n-(72/17)*t
+  let A : ℝ := 34637/3400
+  have hy : 0≤y := sub_nonneg.mpr hn
+  have ht0 : 0≤t := by linarith
+  have hd : A*t+8*y≤d := by dsimp [d,A,y]; linarith
+  have hd0 : 0<d := by dsimp [d]; linarith
+  have hh : 0≤A*t+8*y := by dsimp [A]; positivity
+  have hh' := pow_le_pow_left₀ hh hd 2
+  have hprod := mul_nonneg ht0 hy
+  have hsq : 32*t*(n-t)≤(A*t+8*y)^2 := by
+    have h : n=(72/17)*t+y := by dsimp [y]; ring
+    have hid : (A*t+8*y)^2-32*t*(n-t) =
+        (A^2-32*(72/17-1))*t^2+(16*A-32)*t*y+64*y^2 := by
+      rw [h]
+      ring
+    have hp₁ : 0≤A^2-32*(72/17-1) := by norm_num [A]
+    have hp₂ : 0≤16*A-32 := by norm_num [A]
+    apply sub_nonneg.mp
+    rw [hid]
+    positivity
+  have hnt : 0≤n-t := by linarith
+  have hb : 32*(t-1)*(n-t)≤32*t*(n-t) :=
+    mul_le_mul_of_nonneg_right (by linarith) hnt
+  refine ⟨hd0,hb.trans (hsq.trans hh'),?_⟩
+  dsimp [d]
+  linarith
+
+theorem qutrit_core_contiguous_ratio (n t s j : ℕ) (ht : 2≤t)
+    (hlo : 72*t≤17*n) (hs : 2≤s) (hst : s<2*t) (hcore : 29*t≤200*(2*t-s))
+    (hj : j≤t-1) :
+    let k := realBridgeKappa n t (2*(t:ℝ)-s)
+    0<(krawtchoukAt 7 (n-3) (s-2) (j:ℤ):ℝ) ∧
+      (krawtchoukAt 7 (n-3) (s-2) ((j:ℤ)-1):ℝ)≤
+        k*(krawtchoukAt 7 (n-3) (s-2) (j:ℤ):ℝ) := by
+  dsimp only
+  let r := 2*(t:ℝ)-s
+  let d := 8*(n:ℝ)-25*(t:ℝ)+9*r+8
+  let k := realBridgeKappa n t r
+  have htR : (1:ℝ)<t := by exact_mod_cast (show 1<t by omega)
+  have hnR0 : (72:ℝ)*t≤17*(n:ℝ) := by exact_mod_cast hlo
+  have hnR : (72/17:ℝ)*t≤n := by linarith
+  have hrR0 : (29:ℝ)*t≤200*((2*t-s:ℕ):ℝ) := by exact_mod_cast hcore
+  push_cast [Nat.cast_sub (show s≤2*t by omega)] at hrR0
+  have hrR : (29/200:ℝ)*t≤r := by dsimp [r]; linarith
+  obtain ⟨hd,hdisc,hkl⟩ := qutrit_core_discriminant n t r htR.le hnR hrR
+  change 0<d at hd
+  change 32*((t:ℝ)-1)*((n:ℝ)-t)≤d^2 at hdisc
+  change 2*((t:ℝ)-1)<d at hkl
+  have hk : 0<k := div_pos (by linarith) hd
+  have hk1 : k≤1 := (div_le_one hd).2 hkl.le
+  have hN : ((n-3:ℕ):ℝ)=(n:ℝ)-3 := by rw [Nat.cast_sub (by omega)]; norm_num
+  have hS : ((s-2:ℕ):ℝ)=(s:ℝ)-2 := by rw [Nat.cast_sub hs]; norm_num
+  have hL : ((t-1:ℕ):ℝ)=(t:ℝ)-1 := by rw [Nat.cast_sub (by omega)]; norm_num
+  have hNbase : 0≤qutritResidual k (n-3:ℕ) (s-2:ℕ) (t-1:ℕ) := by
+    rw [hN,hS,hL]
+    have hkD : k*d=2*((t:ℝ)-1) := div_mul_cancel₀ _ hd.ne'
+    have hform : qutritResidual k ((n:ℝ)-3) ((s:ℝ)-2) ((t:ℝ)-1) =
+        ((t:ℝ)-1)-8*k^2*((n:ℝ)-t) := by
+      unfold qutritResidual
+      dsimp [d,r] at hkD
+      nlinarith only [hkD]
+    rw [hform]
+    apply (nonneg_of_mul_nonneg_right _ (sq_pos_of_pos hd))
+    have he : (((t:ℝ)-1)-8*k^2*((n:ℝ)-t))*d^2 =
+        ((t:ℝ)-1)*(d^2-32*((t:ℝ)-1)*((n:ℝ)-t)) := by
+      have h : k^2*d^2=(2*((t:ℝ)-1))^2 := by rw [←mul_pow,hkD]
+      linear_combination -8*((n:ℝ)-t)*h
+    rw [mul_comm (d^2),he]
+    exact mul_nonneg (by linarith) (sub_nonneg.mpr hdisc)
+  exact qutrit_cont_frac (n-3) (s-2) (t-1) j k (by omega) (by omega) hj hk
+    (fun l _ h => hNbase.trans (qutritResidual_mono _ _ _ _ _ _ _ hk.le hk1 le_rfl le_rfl (by exact_mod_cast h)))
+
+#print axioms qutrit_core_discriminant
+#print axioms qutrit_core_contiguous_ratio
 end QuantumFormalizations.HammingBound

@@ -20,9 +20,10 @@ noncomputable def overlapRatio (k n s : ℕ) (a : ℤ) : ℝ :=
   (alignedVolume k n a : ℝ) * (overlapAt k n s a a : ℝ) /
     (lloydAt k n s a : ℝ)^2
 
-theorem overlapRatio_first_length (k n j : ℕ) (hn : 4*(j+1)≤n) :
-    overlapRatio k (n+1) 1 ((j+1:ℕ):ℤ) ≤
+theorem overlapRatio_first (k j : ℕ) :
+    overlapRatio k (4*(j+1)+1) 1 ((j+1:ℕ):ℤ) ≤
       4*((k:ℝ)+2)*(((k:ℝ)+2)-1)/(3*((k:ℝ)+2)-4)^2 := by
+  let n := 4*(j+1)
   let a : ℤ := ((j+1:ℕ):ℤ)
   let Q : ℝ := (k:ℝ)+2
   let u : ℝ := (alignedVolume k n (j:ℤ) : ℝ)
@@ -34,7 +35,7 @@ theorem overlapRatio_first_length (k n j : ℕ) (hn : 4*(j+1)≤n) :
   have hq' : 0 < 3*Q-4 := by linarith
   have hu : 0 ≤ u := by dsimp [u]; exact_mod_cast alignedVolume_nonneg k n (j:ℤ)
   have hd : 3*(Q-1)*u ≤ v := by
-    have hb := alignedVolume_decay_critical k n j (by omega)
+    have hb := alignedVolume_decay_critical k n j (by dsimp [n]; omega)
     have hc : (3:ℝ)*((k:ℝ)+1)*(alignedVolume k n (j:ℤ):ℝ) ≤
         (alignedVolume k n ((j+1:ℕ):ℤ):ℝ) := by exact_mod_cast hb
     dsimp [Q,u,v,a]; convert hc using 1 <;> ring
@@ -42,7 +43,7 @@ theorem overlapRatio_first_length (k n j : ℕ) (hn : 4*(j+1)≤n) :
     have h := aligned_weight_int k n j
     have hpos : 0 < binomialWeight (k+1) n (j+1) := by
       unfold binomialWeight
-      exact Nat.mul_pos (Nat.choose_pos (by omega)) (Nat.pow_pos (by omega))
+      exact Nat.mul_pos (Nat.choose_pos (by dsimp [n]; omega)) (Nat.pow_pos (by omega))
     have hr : (alignedVolume k n a : ℝ) - (alignedVolume k n (j:ℤ) : ℝ) =
         (binomialWeight (k+1) n (j+1):ℝ) := by exact_mod_cast h
     dsimp [w,v,u]; rw [hr]; exact_mod_cast hpos
@@ -70,11 +71,6 @@ theorem overlapRatio_first_length (k n j : ℕ) (hn : 4*(j+1)≤n) :
     ring
   rw [hE]
   exact h
-
-theorem overlapRatio_first (k j : ℕ) :
-    overlapRatio k (4*(j+1)+1) 1 ((j+1:ℕ):ℤ) ≤
-      4*((k:ℝ)+2)*(((k:ℝ)+2)-1)/(3*((k:ℝ)+2)-4)^2 :=
-  overlapRatio_first_length k (4*(j+1)) j le_rfl
 
 #print axioms QuantumFormalizations.HammingBound.overlapRatio_first
 end QuantumFormalizations.HammingBound

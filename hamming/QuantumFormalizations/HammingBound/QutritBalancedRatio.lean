@@ -235,3 +235,41 @@ theorem balancedFiniteCheckBlock_eq (start len : ℕ) :
 #print axioms QuantumFormalizations.HammingBound.increment_balanced_sum
 #print axioms QuantumFormalizations.HammingBound.wTerm_cross
 end QuantumFormalizations.HammingBound
+
+namespace QuantumFormalizations.HammingBound
+
+/-- Allocate the overlap table as data, before creating the shell predicate.
+A partially applied function returning the same overlaps need not share them. -/
+@[noinline] private def sharedBalancedOverlapTable (n t start : ℕ) : Array ℤ :=
+  (balancedSuffix n t (2*t+1-start)).toArray
+
+private def sharedBalancedOverlapGet (n start : ℕ) (O : Array ℤ) (r : ℤ) : ℤ :=
+  if 0≤r ∧ r≤(n:ℤ) then O[r.toNat-start]?.getD 0 else 0
+
+def sharedBalancedCheckRadius (t : ℕ) : Bool :=
+  (List.range (5*t+2)).all (fun n => if bridgeValid t n then
+    let j := finiteBridgeStart t
+    let O := sharedBalancedOverlapTable n t j
+    let V : ℤ := fastBinomialVolume 8 n t
+    let L := fastLloydRow n t
+    (List.range (2*t+1)).all (fun s => if finiteShellValid t s then
+      decide (0≤9*((n:ℤ)-(s:ℤ))*(9*(s:ℤ)+(n:ℤ)+7*(t:ℤ)-1)*(L[s]?.getD 0)^2-
+        V*fastQutritGammaNine n t (sharedBalancedOverlapGet n j O) (s:ℤ))
+      else true)
+    else true)
+
+theorem sharedBalancedCheckRadius_eq (t : ℕ) :
+    sharedBalancedCheckRadius t = finiteQutritCheckRadius t := by
+  rw [← balancedCheckRadius_eq]
+  rfl
+
+def sharedBalancedCheckBlock (start len : ℕ) : Bool :=
+  (List.range len).all (fun i => sharedBalancedCheckRadius (start+i))
+
+theorem sharedBalancedCheckBlock_eq (start len : ℕ) :
+    sharedBalancedCheckBlock start len = finiteQutritCheckBlock start len := by
+  unfold sharedBalancedCheckBlock finiteQutritCheckBlock
+  simp only [sharedBalancedCheckRadius_eq]
+
+#print axioms sharedBalancedCheckBlock_eq
+end QuantumFormalizations.HammingBound
