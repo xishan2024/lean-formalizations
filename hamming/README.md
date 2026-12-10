@@ -24,9 +24,13 @@ has length $n\ge 6t-1$.
 [Lean proof](QuantumFormalizations/HammingBound/RainsPhysicalLength.lean) ·
 [Quantum Shadow Enumerators](https://arxiv.org/abs/quant-ph/9611001)
 
-## Proof map
+## Proof structure
 
-[Lean modules by section of the two papers](PROOF-MAP.md)
+- [Common reduction](QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean): quantum weight enumerators and the MacWilliams identity.
+- [Binary case](QuantumFormalizations/HammingBound/BinaryVerifiedFinal.lean): the Lloyd polynomial, length reduction, and node–edge bounds.
+- [Nonbinary case](QuantumFormalizations/HammingBound/QutritVerifiedFinal.lean): Jacobi estimates for $q\ge 4$ and the filtered Lloyd polynomial for $q=3$.
+
+[Proof map by section of the two papers](PROOF-MAP.md)
 
 ## Build
 
