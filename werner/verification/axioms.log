@@ -1,0 +1,16 @@
+Project: werner
+Source commit: 73e9d02ec3fc05aa1609e48b2d0bb03c080f69df
+'WernerThreshold.werner_povm_steering_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.two_copy_critical_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.finite_basis_and_bell_no_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.eq13_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.eq13_negativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.simplexQutrit_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.simplexEffect_not_pvm_postprocess_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.covariantResponse_actualWerner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.werner_critical_finite_ray_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.werner_critical_joint_measurability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.werner_bell_local_all_povms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.critical_qubit_twin_conditionals_separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.bellSigma_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerThreshold.two_copy_steering_robust_below_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]

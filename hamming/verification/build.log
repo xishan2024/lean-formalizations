@@ -1,0 +1,2449 @@
+Project: hamming
+Source commit: 75837f5148b8f15169461500e6ba582b46dc6cc5
+Lean version: 4.19.0
+[1/227] 07:21:14 QuantumFormalizations/HammingBound/BalancedIncrement.lean
+'QuantumFormalizations.HammingBound.intersection_sub_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.eq13_overlapSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.balanced_increment_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.eq12_qutrit' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2/227] 07:21:16 QuantumFormalizations/HammingBound/Fourier.lean
+'QuantumFormalizations.HammingBound.transform_lloyd_product' depends on axioms: [propext, Quot.sound]
+[3/227] 07:21:16 QuantumFormalizations/HammingBound/CoordinateSymmetry.lean
+'QuantumFormalizations.HammingBound.walk_perm' depends on axioms: [propext]
+'QuantumFormalizations.HammingBound.lloyd_shift_of_perm' depends on axioms: [propext]
+[4/227] 07:21:17 QuantumFormalizations/HammingBound/DistanceShells.lean
+'QuantumFormalizations.HammingBound.transform_lloydAt_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapAt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.overlapAt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+[5/227] 07:21:18 QuantumFormalizations/HammingBound/InitialRatios.lean
+QuantumFormalizations/HammingBound/InitialRatios.lean:31:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.initialRatio_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.initialRatio_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.initialConstant_one_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.initialConstant_two_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+[6/227] 07:21:21 QuantumFormalizations/HammingBound/VolumeDecay.lean
+'QuantumFormalizations.HammingBound.alignedVolume_decay_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.binomialVolume_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+[7/227] 07:21:22 QuantumFormalizations/HammingBound/FirstRatio.lean
+QuantumFormalizations/HammingBound/FirstRatio.lean:41:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.overlapRatio_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+[8/227] 07:21:24 QuantumFormalizations/HammingBound/SecondRatio.lean
+QuantumFormalizations/HammingBound/SecondRatio.lean:64:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:69:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:94:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:146:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:200:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:205:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SecondRatio.lean:231:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.overlapRatio_first_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_second_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+[9/227] 07:21:33 QuantumFormalizations/HammingBound/LengthRecurrences.lean
+'QuantumFormalizations.HammingBound.lloydAt_succ_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.overlapAt_succ_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.alignedVolume_decay_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[10/227] 07:21:34 QuantumFormalizations/HammingBound/SeparationRecurrences.lean
+'QuantumFormalizations.HammingBound.krawtchoukAt_separation_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapAt_separation_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[11/227] 07:21:36 QuantumFormalizations/HammingBound/DegreeRecurrence.lean
+'QuantumFormalizations.HammingBound.krawtchoukAt_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+[12/227] 07:21:37 QuantumFormalizations/HammingBound/HighAlphabetPositive.lean
+QuantumFormalizations/HammingBound/HighAlphabetPositive.lean:64:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.krawtchoukAt_high_pos_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[13/227] 07:21:40 QuantumFormalizations/HammingBound/HighAlphabetRatios.lean
+'QuantumFormalizations.HammingBound.krawtchoukAt_ratio_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.krawtchoukAt_ratio_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[14/227] 07:21:42 QuantumFormalizations/HammingBound/LengthPropagation.lean
+'QuantumFormalizations.HammingBound.overlapRatio_high_step_of_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_succ_le_of_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[15/227] 07:21:44 QuantumFormalizations/HammingBound/VolumeComparison.lean
+QuantumFormalizations/HammingBound/VolumeComparison.lean:31:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.alignedVolume_compare_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.priorShellRatio_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+[16/227] 07:21:47 QuantumFormalizations/HammingBound/OverlapComparison.lean
+'QuantumFormalizations.HammingBound.overlapAt_ball_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_high_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[17/227] 07:21:48 QuantumFormalizations/HammingBound/HighAlphabetInitial.lean
+'QuantumFormalizations.HammingBound.overlapRatio_high_length_reduce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_high_second_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[18/227] 07:21:51 QuantumFormalizations/HammingBound/CriticalRatioPolynomial.lean
+QuantumFormalizations/HammingBound/CriticalRatioPolynomial.lean:128:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.critical_kraw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.critical_E_subcertificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[19/227] 07:21:59 QuantumFormalizations/HammingBound/CriticalLloyd.lean
+'QuantumFormalizations.HammingBound.critical_lloyd_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.critical_lloyd_separation_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[20/227] 07:22:01 QuantumFormalizations/HammingBound/CriticalPropagation.lean
+'QuantumFormalizations.HammingBound.overlapRatio_critical_sep_of_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[21/227] 07:22:03 QuantumFormalizations/HammingBound/JacobiScalars.lean
+'QuantumFormalizations.HammingBound.jacobi_scalar_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+[22/227] 07:22:06 QuantumFormalizations/HammingBound/JacobiChain.lean
+'QuantumFormalizations.HammingBound.jacobi_even_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.jacobi_odd_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+[23/227] 07:22:09 QuantumFormalizations/HammingBound/LocalTypes.lean
+'QuantumFormalizations.HammingBound.overlapAt_localTypes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.balancedCoefficient_localTypes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.trueWalk_localTypes' depends on axioms: [propext, Classical.choice, Quot.sound]
+[24/227] 07:22:11 QuantumFormalizations/HammingBound/BalancedNodes.lean
+'QuantumFormalizations.HammingBound.balancedCoefficient_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[25/227] 07:22:12 QuantumFormalizations/HammingBound/JacobiVolumeTail.lean
+'QuantumFormalizations.HammingBound.volume_to_shell_geometric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[26/227] 07:22:14 QuantumFormalizations/HammingBound/JacobiImbalance.lean
+QuantumFormalizations/HammingBound/JacobiImbalance.lean:54:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.imbalanceSum_even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.imbalanceSum_odd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[27/227] 07:22:17 QuantumFormalizations/HammingBound/JacobiLocalBound.lean
+'QuantumFormalizations.HammingBound.localOverlapInner_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[28/227] 07:22:19 QuantumFormalizations/HammingBound/JacobiEdge.lean
+'QuantumFormalizations.HammingBound.edge_local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.edge_ratio_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+[29/227] 07:22:20 QuantumFormalizations/HammingBound/JacobiAssembly.lean
+QuantumFormalizations/HammingBound/JacobiAssembly.lean:28:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.jacobi_node_edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[30/227] 07:22:22 QuantumFormalizations/HammingBound/JacobiParameters.lean
+'QuantumFormalizations.HammingBound.jacobi_tail_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.jacobiTheta_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+[31/227] 07:22:26 QuantumFormalizations/HammingBound/JacobiSupport.lean
+'QuantumFormalizations.HammingBound.overlapRatio_critical_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.terminal_overlap_ratio_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.terminal_overlap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.terminal_balanced_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.localOverlapInner_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapAt_localContribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.balancedCoefficient_nodes_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[32/227] 07:22:31 QuantumFormalizations/HammingBound/JacobiParity.lean
+'QuantumFormalizations.HammingBound.overlap_jacobi_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.increment_jacobi_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+[33/227] 07:22:33 QuantumFormalizations/HammingBound/JacobiCoefficients.lean
+'QuantumFormalizations.HammingBound.jacobiOrdinaryEdge_geom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.jacobiOddBoundary_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.jacobiNode_contribution_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.jacobiEdge_contribution_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[34/227] 07:22:39 QuantumFormalizations/HammingBound/JacobiActualBound.lean
+QuantumFormalizations/HammingBound/JacobiActualBound.lean:93:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.overlap_jacobi_actual_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[35/227] 07:22:42 QuantumFormalizations/HammingBound/JacobiHighBound.lean
+QuantumFormalizations/HammingBound/JacobiHighBound.lean:46:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/JacobiHighBound.lean:89:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/JacobiHighBound.lean:149:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.high_alphabet_half_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_high_half_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlapRatio_critical_high_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.overlap_critical_high_nonterminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.jacobi_boundary_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.jacobiHighTheta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+[36/227] 07:22:47 QuantumFormalizations/HammingBound/QutritFilteredOperator.lean
+'QuantumFormalizations.HammingBound.qutrit_radial_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutritFiltered_exterior_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[37/227] 07:22:50 QuantumFormalizations/HammingBound/QutritAdjoint.lean
+QuantumFormalizations/HammingBound/QutritAdjoint.lean:60:27: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Try this: ring_nf
+'QuantumFormalizations.HammingBound.qutritWeighted_filtered_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.weightedTransform_eigen_adjacency' depends on axioms: [propext, Quot.sound]
+'QuantumFormalizations.HammingBound.maskAdj_radial' depends on axioms: [propext, Quot.sound]
+[38/227] 07:22:52 QuantumFormalizations/HammingBound/QuantumLP.lean
+'QuantumFormalizations.HammingBound.QuantumLPData.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+[39/227] 07:22:54 QuantumFormalizations/HammingBound/RadialTransform.lean
+'QuantumFormalizations.HammingBound.forward_lloyd_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.forward_qutrit_filtered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.weightedTransform_Krawtchouk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[40/227] 07:22:56 QuantumFormalizations/HammingBound/JacobiQutritBound.lean
+'QuantumFormalizations.HammingBound.qutrit_overlap_bound_jacobi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[41/227] 07:22:58 QuantumFormalizations/HammingBound/QutritScalarCertificate.lean
+'QuantumFormalizations.HammingBound.qutrit_scalar_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[42/227] 07:23:56 QuantumFormalizations/HammingBound/QutritHalfGapMonotonic.lean
+QuantumFormalizations/HammingBound/QutritHalfGapMonotonic.lean:47:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritHalfGapMonotonic.lean:72:9: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.realBridgeThreshold_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.realBridgeD_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.realBridgeA_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+[43/227] 07:24:00 QuantumFormalizations/HammingBound/QutritLloydPositive.lean
+QuantumFormalizations/HammingBound/QutritLloydPositive.lean:42:28: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritLloydPositive.lean:42:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_contiguous_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_long_lloyd_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_contiguous_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[44/227] 07:24:10 QuantumFormalizations/HammingBound/QutritEndpoints.lean
+QuantumFormalizations/HammingBound/QutritEndpoints.lean:40:50: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritEndpoints.lean:40:50: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_long_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+[45/227] 07:24:12 QuantumFormalizations/HammingBound/QutritLong.lean
+QuantumFormalizations/HammingBound/QutritLong.lean:47:4: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritLong.lean:184:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_long_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuantumFormalizations.HammingBound.QutritLong.0.QuantumFormalizations.HammingBound.qutrit_contiguous_lloyd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[46/227] 07:24:21 QuantumFormalizations/HammingBound/QutritShort.lean
+'QuantumFormalizations.HammingBound.qutrit_short_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+[47/227] 07:24:23 QuantumFormalizations/HammingBound/LPAssembly.lean
+QuantumFormalizations/HammingBound/LPAssembly.lean:52:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/LPAssembly.lean:60:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/LPAssembly.lean:114:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.hamming_of_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_hamming_of_filtered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[48/227] 07:24:26 QuantumFormalizations/HammingBound/QutritFiniteCore.lean
+QuantumFormalizations/HammingBound/QutritFiniteCore.lean:48:53: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.qutrit_finite_sample_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.finiteQutritCheckRadius_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.fastQutritDefectCached_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.fastQutritDefectNine_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.fastOverlap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.fastLloyd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[49/227] 07:24:30 QuantumFormalizations/HammingBound/BernsteinCertificate.lean
+'QuantumFormalizations.HammingBound.tensorBernstein_polynomial_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.bernstein_polynomial_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[50/227] 07:24:32 QuantumFormalizations/HammingBound/BernsteinRational.lean
+'QuantumFormalizations.HammingBound.bivariate_bernstein_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[51/227] 07:24:35 QuantumFormalizations/HammingBound/BernsteinTensorRational.lean
+QuantumFormalizations/HammingBound/BernsteinTensorRational.lean:44:4: warning: try 'simp at hm' instead of 'simpa using hm'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QuantumFormalizations.HammingBound.tensor_bernstein_rat_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[52/227] 07:24:37 QuantumFormalizations/HammingBound/BernsteinTensorInteger.lean
+'QuantumFormalizations.HammingBound.tensor_bernstein_int_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[53/227] 07:24:39 QuantumFormalizations/HammingBound/BernsteinAffineInteger.lean
+'QuantumFormalizations.HammingBound.bernstein_affine_int_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.affineIntWeight_blend' depends on axioms: [propext, Classical.choice, Quot.sound]
+[54/227] 07:24:41 QuantumFormalizations/HammingBound/DyadicBox.lean
+QuantumFormalizations/HammingBound/DyadicBox.lean:39:8: warning: 'change 0 ≤ y j ∧ y j ≤ 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/DyadicBox.lean:48:12: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/DyadicBox.lean:57:8: warning: 'change 0 ≤ y j ∧ y j ≤ 1' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/DyadicBox.lean:66:12: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/DyadicBox.lean:48:12: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/DyadicBox.lean:66:12: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.unitCube_split_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+[55/227] 07:24:42 QuantumFormalizations/HammingBound/BernsteinDyadicTree.lean
+'QuantumFormalizations.HammingBound.BernsteinSplitTree.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[56/227] 07:24:45 QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:15:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.trace_compression_eq':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:34:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.trace_adjoint_mul_eq_star':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:40:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.compression_trace_cs':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:73:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.trace_projector_of_isometry':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:77:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.isometric_compression_trace':
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalProjectorTrace.lean:81:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.isometric_compression_trace_square':
+  [DecidableEq ι]
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [DecidableEq κ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.exact_projector_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.projector_trace_eq_of_KL' depends on axioms: [propext, Classical.choice, Quot.sound]
+[57/227] 07:24:48 QuantumFormalizations/HammingBound/PhysicalMacWilliams.lean
+QuantumFormalizations/HammingBound/PhysicalMacWilliams.lean:28:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalMacWilliams.0.QuantumFormalizations.HammingBound.localDelta_conj':
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalMacWilliams.lean:33:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalMacWilliams.0.QuantumFormalizations.HammingBound.localCell_conj':
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalMacWilliams.lean:81:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalMacWilliams.0.QuantumFormalizations.HammingBound.localDelta_symm':
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.weighted_frame_macwilliams_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.tensorKernel_inverse_transform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.localFrame_marked_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+[58/227] 07:24:51 QuantumFormalizations/HammingBound/PhysicalFrameWeight.lean
+QuantumFormalizations/HammingBound/PhysicalFrameWeight.lean:13:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.frameWeight_mark':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalFrameWeight.lean:43:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalFrameWeight.0.QuantumFormalizations.HammingBound.frame_sum_swap':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalFrameWeight.lean:97:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalFrameWeight.0.QuantumFormalizations.HammingBound.frame_sum_rotate':
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.frameTraceB_weighted_traces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.frameTraceA_weighted_traces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.markedTensorEntry_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[59/227] 07:24:54 QuantumFormalizations/HammingBound/PhysicalFrameEnumerator.lean
+QuantumFormalizations/HammingBound/PhysicalFrameEnumerator.lean:45:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.canonicalFrame_normalized_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.normalized_frame_zero_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.normalized_frame_nonneg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.normalized_frame_eq_of_KL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[60/227] 07:24:58 QuantumFormalizations/HammingBound/PhysicalMacWilliamsForward.lean
+QuantumFormalizations/HammingBound/PhysicalMacWilliamsForward.lean:11:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.tensorKernel_forward_transform':
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.weighted_frame_macwilliams_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[61/227] 07:25:00 QuantumFormalizations/HammingBound/KrawtchoukPolynomial.lean
+QuantumFormalizations/HammingBound/KrawtchoukPolynomial.lean:37:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QuantumFormalizations.HammingBound.krawtchouk_generating_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[62/227] 07:25:02 QuantumFormalizations/HammingBound/LPEnumCoefficients.lean
+'QuantumFormalizations.HammingBound.enumerator_coeff_macwilliams' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[63/227] 07:25:04 QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean
+QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean:14:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.sum_frame_shells':
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean:35:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.PhysicalFramePolynomial.0.QuantumFormalizations.HammingBound.framePower_recast':
+  [DecidableEq ι]
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean:137:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.normalized_code_macwilliams':
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean:212:19: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean:193:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.frameOperator_supported':
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.physicalCode_hamming_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.physicalCodeLPData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.canonical_frame_poly_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.codeQuantumLPData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.frameTraceA_shell_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.frameTraceB_shell_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+[64/227] 07:25:09 QuantumFormalizations/HammingBound/BinaryAssembly.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_binary_of_shells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[65/227] 07:25:11 QuantumFormalizations/HammingBound/BinaryLloyd.lean
+'QuantumFormalizations.HammingBound.lloydAt_binary_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.krawtchoukAt_binary_ratio_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[66/227] 07:25:13 QuantumFormalizations/HammingBound/BinaryDecrement.lean
+'QuantumFormalizations.HammingBound.krawtchouk_binary_decrement_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.binary_critical_decrement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[67/227] 07:25:18 QuantumFormalizations/HammingBound/BinaryLength.lean
+'QuantumFormalizations.HammingBound.overlapRatio_binary_from_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[68/227] 07:25:19 QuantumFormalizations/HammingBound/BinaryInitial.lean
+'QuantumFormalizations.HammingBound.binary_ratio_sep_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_ratio_sep_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+[69/227] 07:25:23 QuantumFormalizations/HammingBound/SingletonFiberRank.lean
+QuantumFormalizations/HammingBound/SingletonFiberRank.lean:50:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.repeatedMatrix_mulVec':
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonFiberRank.lean:81:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/SingletonFiberRank.lean:93:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.flattenGram_left':
+  [Fintype A]
+  [DecidableEq C]
+  [Fintype K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq C] [Fintype K] [Nonempty K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonFiberRank.lean:101:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.flattenGram_marginal':
+  [Fintype B]
+  [DecidableEq C]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [DecidableEq C] [Nonempty K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.singleton_from_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.repeatedMatrix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rank_le_fibre_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+[70/227] 07:25:27 QuantumFormalizations/HammingBound/SingletonCompression.lean
+QuantumFormalizations/HammingBound/SingletonCompression.lean:21:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.compLeftUnit':
+  [Fintype K]
+  [DecidableEq K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Nonempty K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonCompression.lean:40:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.compMiddleUnit':
+  [Fintype K]
+  [DecidableEq K]
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [DecidableEq K] [Nonempty K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonCompression.lean:60:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.projector_KL_to_code_KL':
+  [Nonempty K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonCompression.lean:112:4: warning: try 'simp at htA' instead of 'simpa using htA'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+QuantumFormalizations/HammingBound/SingletonCompression.lean:116:4: warning: try 'simp at htB' instead of 'simpa using htB'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QuantumFormalizations.HammingBound.singleton_from_erasure_compressions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.compLeftUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.compMiddleUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.projector_KL_to_code_KL' depends on axioms: [propext, Classical.choice, Quot.sound]
+[71/227] 07:25:32 QuantumFormalizations/HammingBound/SingletonPhysical.lean
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:27:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.reindexCodeIsometry':
+  [Fintype κ]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:33:0: warning: automatically included section variable(s) unused in theorem 'QuantumFormalizations.HammingBound.reindexCodeCompression':
+  [Fintype κ]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:49:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.SingletonPhysical.0.QuantumFormalizations.HammingBound.complement_delta':
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:68:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.SingletonPhysical.0.QuantumFormalizations.HammingBound.mem_leftSites':
+  [Fintype B]
+  [Fintype C]
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype C] [DecidableEq A] [DecidableEq B] [DecidableEq C] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:72:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.SingletonPhysical.0.QuantumFormalizations.HammingBound.mem_middleSites':
+  [Fintype A]
+  [Fintype C]
+  [DecidableEq A]
+  [DecidableEq B]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype C] [DecidableEq A] [DecidableEq B] [DecidableEq C] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:76:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.SingletonPhysical.0.QuantumFormalizations.HammingBound.equiv_left_outside':
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+QuantumFormalizations/HammingBound/SingletonPhysical.lean:94:8: warning: automatically included section variable(s) unused in theorem '_private.QuantumFormalizations.HammingBound.SingletonPhysical.0.QuantumFormalizations.HammingBound.equiv_middle_outside':
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'QuantumFormalizations.HammingBound.physicalCode_hamming_high_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.physicalCode_length_from_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.reindexCodeCompression' depends on axioms: [propext, Classical.choice, Quot.sound]
+[72/227] 07:25:37 QuantumFormalizations/HammingBound/BinaryRadiusOne.lean
+QuantumFormalizations/HammingBound/BinaryRadiusOne.lean:12:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.physicalCode_hamming_binary_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[73/227] 07:25:40 QuantumFormalizations/HammingBound/BinaryCritical.lean
+'QuantumFormalizations.HammingBound.binary_shells_of_nodeEdge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[74/227] 07:25:44 QuantumFormalizations/HammingBound/BinaryCharging.lean
+QuantumFormalizations/HammingBound/BinaryCharging.lean:116:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryCharging.lean:133:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.binary_actual_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_charge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_charge_AMGM' depends on axioms: [propext, Classical.choice, Quot.sound]
+[75/227] 07:25:51 QuantumFormalizations/HammingBound/BinaryLoads.lean
+'QuantumFormalizations.HammingBound.binary_critical_tail_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[76/227] 07:25:54 QuantumFormalizations/HammingBound/BinaryChargeAssembly.lean
+'QuantumFormalizations.HammingBound.binary_nodeEdge_of_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+[77/227] 07:25:59 QuantumFormalizations/HammingBound/BinaryTerminal.lean
+'QuantumFormalizations.HammingBound.binary_nodeEdge_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+[78/227] 07:26:02 QuantumFormalizations/HammingBound/BinarySmallSupport.lean
+QuantumFormalizations/HammingBound/BinarySmallSupport.lean:20:189: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinarySmallSupport.lean:27:189: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinarySmallSupport.lean:35:189: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinarySmallSupport.lean:58:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinarySmallSupport.lean:58:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.binary_low_overlap_exact_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.binary_low_increment_exact_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[79/227] 07:26:14 QuantumFormalizations/HammingBound/BinaryLowBounds.lean
+QuantumFormalizations/HammingBound/BinaryLowBounds.lean:38:5: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuantumFormalizations/HammingBound/BinaryLowBounds.lean:38:16: warning: unused variable `ha1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuantumFormalizations/HammingBound/BinaryLowBounds.lean:38:39: warning: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.binary_previous_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_volume_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_small_family_combine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[80/227] 07:26:17 QuantumFormalizations/HammingBound/BinaryLowScalar.lean
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:39:82: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:40:74: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:48:10: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:39:82: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:40:74: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:48:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:44:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:52:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:53:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:92:82: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:93:74: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:101:10: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:92:82: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:93:74: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:101:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:97:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:105:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:106:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:145:82: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:146:74: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:154:10: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:145:82: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:146:74: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:154:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:150:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:158:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryLowScalar.lean:159:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[81/227] 07:26:22 QuantumFormalizations/HammingBound/BinaryLowCharges.lean
+'QuantumFormalizations.HammingBound.binary_small_nodeEdge_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_small_nodeEdge_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_small_nodeEdge_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+[82/227] 07:26:28 QuantumFormalizations/HammingBound/BinaryScalar.lean
+QuantumFormalizations/HammingBound/BinaryScalar.lean:32:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryScalar.lean:146:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryScalar.lean:196:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryScalar.lean:208:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryScalar.lean:226:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.binary_internal_square_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.binary_left_square_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+[83/227] 07:29:42 QuantumFormalizations/HammingBound/BinaryMainCharges.lean
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:8:58: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:9:52: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:10:52: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:8:58: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:9:52: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:10:52: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:13:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:17:58: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:18:52: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:17:58: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:18:52: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:21:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:44:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:58:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:95:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:107:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/BinaryMainCharges.lean:120:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.binary_main_nodeEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_internal_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.binary_left_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+[84/227] 07:29:58 QuantumFormalizations/HammingBound/QutritCoreParitySupport.lean
+QuantumFormalizations/HammingBound/QutritCoreParitySupport.lean:39:43: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.qutrit_minus_one_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_plus_one_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_minus_two_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+[85/227] 07:30:02 QuantumFormalizations/HammingBound/QutritCoreParityTransfer.lean
+'QuantumFormalizations.HammingBound.qutrit_extra_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_extra_plus_one' depends on axioms: [propext, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_node_to_minus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_edge_to_minus_one' depends on axioms: [propext, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_edge_to_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+[86/227] 07:30:04 QuantumFormalizations/HammingBound/QutritCoreParitySums.lean
+'QuantumFormalizations.HammingBound.qutrit_increment_parity_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_one_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_plus_one_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_two_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_one_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_plus_one_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_two_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[87/227] 07:30:13 QuantumFormalizations/HammingBound/QutritCoreEndpointSums.lean
+'QuantumFormalizations.HammingBound.qutrit_plus_one_endpoint_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_minus_one_endpoint_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[88/227] 07:30:16 QuantumFormalizations/HammingBound/QutritCoreEdgeRatios.lean
+'QuantumFormalizations.HammingBound.qutrit_core_edge_two_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_edge_charge_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+QuantumFormalizations/HammingBound/QutritCoreEdgeRatios.lean:109:69: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeRatios.lean:109:69: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_core_edge_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_edge_zero_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_physical_edge_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[89/227] 07:30:21 QuantumFormalizations/HammingBound/QutritCoreMultiplierAlgebra.lean
+'QuantumFormalizations.HammingBound.coreMultiplier_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+[90/227] 07:30:27 QuantumFormalizations/HammingBound/QutritCoreEdgeNormalize.lean
+QuantumFormalizations/HammingBound/QutritCoreEdgeNormalize.lean:14:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeNormalize.lean:23:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeNormalize.lean:32:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[91/227] 07:30:29 QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean
+QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean:35:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean:35:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean:40:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean:60:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeCoefficients.lean:66:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_mult_pminus_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_pplus_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[92/227] 07:30:33 QuantumFormalizations/HammingBound/QutritCoreEdgeBoundary.lean
+QuantumFormalizations/HammingBound/QutritCoreEdgeBoundary.lean:27:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeBoundary.lean:43:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_mult_absent_edge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_right_minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_right_plus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[93/227] 07:30:36 QuantumFormalizations/HammingBound/QutritCoreEdgeProduct.lean
+QuantumFormalizations/HammingBound/QutritCoreEdgeProduct.lean:21:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeProduct.lean:34:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreEdgeProduct.lean:45:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_mult_minus_charge_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_plus_charge_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_left_edge_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[94/227] 07:30:40 QuantumFormalizations/HammingBound/QutritCoreSupportCharge.lean
+QuantumFormalizations/HammingBound/QutritCoreSupportCharge.lean:120:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_sum_charge_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_charge_at_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_physical_edge_as_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_sum_charge_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[95/227] 07:30:44 QuantumFormalizations/HammingBound/QutritCoreChargedIncrements.lean
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_one_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_plus_one_charged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[96/227] 07:30:49 QuantumFormalizations/HammingBound/QutritCoreVirtualSupport.lean
+'QuantumFormalizations.HammingBound.qutrit_minus_virtual_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_plus_virtual_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[97/227] 07:30:52 QuantumFormalizations/HammingBound/QutritCoreCompleteIncrements.lean
+'QuantumFormalizations.HammingBound.qutrit_increment_minus_one_all_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_increment_plus_one_all_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[98/227] 07:30:55 QuantumFormalizations/HammingBound/QutritCoreMultiplierScalar.lean
+QuantumFormalizations/HammingBound/QutritCoreMultiplierScalar.lean:19:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreMultiplierScalar.lean:19:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.coreDelta_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_defect_of_half_gap_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[99/227] 07:30:58 QuantumFormalizations/HammingBound/QutritCoreBaseNormalize.lean
+'QuantumFormalizations.HammingBound.qutrit_core_mult_scalar_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_mult_two_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[100/227] 07:31:02 QuantumFormalizations/HammingBound/QutritCoreMinusTwoLoad.lean
+QuantumFormalizations/HammingBound/QutritCoreMinusTwoLoad.lean:57:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_minus_two_load' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[101/227] 07:31:07 QuantumFormalizations/HammingBound/QutritCoreHalfGapAlgebra.lean
+QuantumFormalizations/HammingBound/QutritCoreHalfGapAlgebra.lean:45:21: warning: unused variable `hu'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.halfGap_charge_le_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.halfGapZ_normalizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+[102/227] 07:31:14 QuantumFormalizations/HammingBound/QutritCoreChargeNormalize.lean
+'QuantumFormalizations.HammingBound.coreEndpointQ_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.halfGapChargeBound_eq_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+[103/227] 07:31:17 QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:23:76: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:35:36: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:39:28: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:23:76: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:35:36: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:39:28: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:30:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:44:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:50:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:52:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritHalfGapPhysicalNormalize.lean:89:5: warning: unused variable `h`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.qutrit_halfGap_threshold_at_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_D_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_physical_edgeZ_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_edge_at_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+[104/227] 07:31:29 QuantumFormalizations/HammingBound/QutritHalfGapTransport.lean
+QuantumFormalizations/HammingBound/QutritHalfGapTransport.lean:40:64: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapTransport.lean:42:72: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapTransport.lean:40:64: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapTransport.lean:42:72: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_halfGap_node_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[105/227] 07:31:41 QuantumFormalizations/HammingBound/QutritHalfGapOverlapCharge.lean
+QuantumFormalizations/HammingBound/QutritHalfGapOverlapCharge.lean:52:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_actual_core_overlap_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[106/227] 07:31:47 QuantumFormalizations/HammingBound/QutritHalfGapShellThreshold.lean
+'QuantumFormalizations.HammingBound.qutrit_halfGap_shell_threshold_of_nodes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[107/227] 07:31:51 QuantumFormalizations/HammingBound/FastAffineThree.lean
+'QuantumFormalizations.HammingBound.fastCheckAffine3_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[108/227] 07:31:54 QuantumFormalizations/HammingBound/QutritCoreHalfGapBoxes.lean
+'QuantumFormalizations.HammingBound.coreHalfGap_box_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+[109/227] 07:32:01 QuantumFormalizations/HammingBound/QutritEarlyGapData.lean
+[110/227] 07:32:06 QuantumFormalizations/HammingBound/QutritEarlyGapChecks.lean
+'QuantumFormalizations.HammingBound.gapEarly_checks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[111/227] 07:32:57 QuantumFormalizations/HammingBound/QutritSparsePolynomial.lean
+QuantumFormalizations/HammingBound/QutritSparsePolynomial.lean:81:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[112/227] 07:32:59 QuantumFormalizations/HammingBound/QutritEarlyGapSparseCertificate.lean
+Try this: ring_nf
+QuantumFormalizations/HammingBound/QutritEarlyGapSparseCertificate.lean:44:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritEarlyGapSparseCertificate.lean:44:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.gapEarly_identity_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.coreHalfGap_early_interior_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[113/227] 07:33:11 QuantumFormalizations/HammingBound/QutritCoreCharts.lean
+QuantumFormalizations/HammingBound/QutritCoreCharts.lean:52:30: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuantumFormalizations/HammingBound/QutritCoreCharts.lean:52:43: warning: unused variable `hs'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuantumFormalizations.HammingBound.qutrit_core_late_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_early_half_gap_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_early_multiplier_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[114/227] 07:33:13 QuantumFormalizations/HammingBound/QutritEarlyGapPhysical.lean
+'QuantumFormalizations.HammingBound.coreHalfGap_early_domain' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[115/227] 07:33:15 QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:202:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:202:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:207:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:207:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:212:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:212:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:217:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:217:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:222:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:222:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:227:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:227:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:232:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:232:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:237:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:237:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:242:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:242:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:247:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:247:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:252:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:252:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:257:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:257:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:262:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:262:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:267:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:267:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:272:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:272:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:277:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:277:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:282:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:282:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:287:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:287:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:292:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:292:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:297:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:297:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:302:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:302:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:307:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:307:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:312:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:312:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:317:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:317:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:322:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:322:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:327:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:327:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:332:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:332:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:337:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:337:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:342:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:342:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:347:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:347:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:352:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:352:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:357:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:357:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:362:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:362:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:367:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:367:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:372:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:372:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:377:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:377:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:382:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:382:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:387:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:387:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:392:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:392:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:397:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:397:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:402:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:402:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:407:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:407:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:412:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:412:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:417:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:417:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:422:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:422:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:427:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:427:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:432:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:432:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:437:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:437:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:442:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:442:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:447:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:447:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:452:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:452:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:457:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:457:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:462:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:462:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:467:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:467:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:472:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:472:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:477:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:477:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:482:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:482:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:487:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:487:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:492:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:492:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:497:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:497:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:502:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:502:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:507:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:507:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:512:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:512:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:517:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:517:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:522:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:522:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:527:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:527:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:532:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:532:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:537:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:537:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:542:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:542:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:547:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:547:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:552:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:552:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:557:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:557:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:562:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:562:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:567:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:567:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:572:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:572:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:577:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:577:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:582:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:582:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:587:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:587:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:592:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:592:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:597:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:597:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:602:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:602:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:607:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:607:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:612:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:612:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:617:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:617:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:622:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:622:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:627:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:627:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:632:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:632:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:637:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:637:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:642:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:642:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:647:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:647:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:652:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:652:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:657:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:657:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:662:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:662:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:667:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:667:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:672:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:672:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:677:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:677:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:682:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:682:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:687:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:687:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:692:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:692:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:697:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:697:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:702:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:702:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:707:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:707:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:712:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:712:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:717:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:717:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:722:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:722:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:727:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:727:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:732:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:732:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:737:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:737:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:742:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:742:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:747:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:747:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:752:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:752:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:757:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:757:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:762:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:762:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:767:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:767:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:772:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:772:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:777:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:777:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:782:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:782:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:787:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:787:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:792:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:792:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:797:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:797:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:802:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:802:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:807:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:807:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:812:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:812:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:817:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:817:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:822:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:822:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:827:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:827:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:832:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:832:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:837:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:837:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:842:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:842:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:847:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:847:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:852:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:852:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:857:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:857:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:862:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:862:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:867:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:867:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:872:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:872:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:877:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:877:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:882:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:882:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:887:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:887:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:892:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:892:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:897:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:897:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:902:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:902:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:907:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:907:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:912:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:912:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:917:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:917:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:922:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:922:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:927:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:927:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:932:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:932:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:937:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:937:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:942:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:942:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:947:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:947:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:952:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:952:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:957:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:957:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:962:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:962:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:967:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapLateInterior.lean:967:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'_private.QuantumFormalizations.HammingBound.QutritHalfGapLateInterior.0.QuantumFormalizations.HammingBound.gapLate_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.coreHalfGap_late_interior_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[116/227] 07:38:14 QuantumFormalizations/HammingBound/QutritLateGapPhysical.lean
+'QuantumFormalizations.HammingBound.coreHalfGap_late_domain' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[117/227] 07:38:25 QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:52:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:52:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:57:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:57:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:62:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:62:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:67:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:67:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:72:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:72:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:77:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:77:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:82:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:82:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:87:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:87:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:92:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:92:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:97:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:97:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.halfGapFaceLate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.coreHalfGap_faceLate_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:148:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:148:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:153:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:153:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:158:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:158:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:163:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:163:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:168:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:168:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:173:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:173:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:178:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:178:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:183:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:183:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:188:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:188:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:193:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:193:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:198:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:198:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:203:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:203:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:208:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:208:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:213:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:213:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritHalfGapFaces.lean:223:2: warning: 'norm_num only [Nat.reduceAdd]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'QuantumFormalizations.HammingBound.halfGapFaceEarly_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.coreHalfGap_faceEarly_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.coreHalfGap_face_charge' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[118/227] 07:39:34 QuantumFormalizations/HammingBound/QutritBridgeInitialDecay.lean
+'QuantumFormalizations.HammingBound.qutrit_binomialVolume_ratio_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_bridge_initial_one_ratio_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_bridge_initial_two_ratio_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[119/227] 07:39:38 QuantumFormalizations/HammingBound/QutritBridgeInitialActual.lean
+QuantumFormalizations/HammingBound/QutritBridgeInitialActual.lean:113:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritBridgeInitialActual.lean:113:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_initial_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_initial_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+[120/227] 07:39:43 QuantumFormalizations/HammingBound/QutritCoreLloydStep.lean
+QuantumFormalizations/HammingBound/QutritCoreLloydStep.lean:50:4: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreLloydStep.lean:123:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreLloydStep.lean:125:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreLloydStep.lean:129:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_contiguous_lloyd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+[121/227] 07:39:51 QuantumFormalizations/HammingBound/QutritBridgeHalfGap.lean
+QuantumFormalizations/HammingBound/QutritBridgeHalfGap.lean:41:70: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritBridgeHalfGap.lean:42:73: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritBridgeHalfGap.lean:41:70: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritBridgeHalfGap.lean:42:73: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_halfGap_core_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_half_gap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[122/227] 07:40:11 QuantumFormalizations/HammingBound/FastAffineFour.lean
+'QuantumFormalizations.HammingBound.fastCheckAffine4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[123/227] 07:40:13 QuantumFormalizations/HammingBound/QutritSparseLateC0Data.lean
+[124/227] 07:40:16 QuantumFormalizations/HammingBound/QutritMultiplierSparseExpr.lean
+Try this: ring_nf
+Try this: ring_nf
+'QuantumFormalizations.HammingBound.sparseMultiplierNum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+[125/227] 07:40:25 QuantumFormalizations/HammingBound/QutritSparseLateC0Identity.lean
+QuantumFormalizations/HammingBound/QutritSparseLateC0Identity.lean:40:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritSparseLateC0Identity.lean:55:2: warning: 'skip' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'QuantumFormalizations.HammingBound.multLateC0Exact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[126/227] 07:40:29 QuantumFormalizations/HammingBound/QutritSparseLateInteriorData.lean
+[127/227] 07:40:53 QuantumFormalizations/HammingBound/QutritSparseFast.lean
+[128/227] 07:40:56 QuantumFormalizations/HammingBound/QutritMultiplierSparseFastExpr.lean
+Try this: ring_nf
+Try this: ring_nf
+'QuantumFormalizations.HammingBound.fastSparseMultiplierNum_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[129/227] 07:41:05 QuantumFormalizations/HammingBound/QutritSparseLateInteriorCalc.lean
+'QuantumFormalizations.HammingBound.multLateInteriorSparseExact' depends on axioms: [propext, Lean.ofReduceBool]
+[130/227] 07:41:15 QuantumFormalizations/HammingBound/QutritSparseLateInteriorIdentity.lean
+QuantumFormalizations/HammingBound/QutritSparseLateInteriorIdentity.lean:14:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritSparseLateInteriorIdentity.lean:30:2: warning: 'skip' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'QuantumFormalizations.HammingBound.multLateInteriorExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[131/227] 07:41:17 QuantumFormalizations/HammingBound/QutritSparseEarlyC0Data.lean
+[132/227] 07:41:20 QuantumFormalizations/HammingBound/QutritSparseEarlyC0Identity.lean
+QuantumFormalizations/HammingBound/QutritSparseEarlyC0Identity.lean:44:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.multEarlyC0Exact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[133/227] 07:41:23 QuantumFormalizations/HammingBound/QutritSparseEarlyInteriorData.lean
+[134/227] 07:41:35 QuantumFormalizations/HammingBound/QutritSparseEarlyInteriorCalc.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorSparseExact' depends on axioms: [propext, Lean.ofReduceBool]
+[135/227] 07:41:40 QuantumFormalizations/HammingBound/QutritSparseEarlyInteriorIdentity.lean
+QuantumFormalizations/HammingBound/QutritSparseEarlyInteriorIdentity.lean:14:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.multEarlyInteriorExact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[136/227] 07:41:43 QuantumFormalizations/HammingBound/QutritMultiplierChartGlue.lean
+'QuantumFormalizations.HammingBound.coreMultiplier_numerator_every_chart_of_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[137/227] 07:41:46 QuantumFormalizations/HammingBound/QutritTailScalars.lean
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:7:56: warning: unused variable `hR`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:22:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:26:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:35:39: warning: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:47:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:47:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:50:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:50:85: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritTailScalars.lean:55:84: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_tail_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_tail_filtered_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[138/227] 07:41:53 QuantumFormalizations/HammingBound/QutritTailReduction.lean
+'QuantumFormalizations.HammingBound.qutrit_filtered_tail_of_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[139/227] 07:41:57 QuantumFormalizations/HammingBound/QutritCoreShellMultiplier.lean
+'QuantumFormalizations.HammingBound.qutrit_core_shell_multiplier_of_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[140/227] 07:42:01 QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:22:59: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:30:61: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:22:59: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:30:61: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_core_local_residual_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:133:68: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:140:70: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:133:68: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreResidualBridge.lean:140:70: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_core_shell_multiplier_of_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[141/227] 07:42:06 QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:35:70: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:36:73: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:37:82: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:35:70: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:36:73: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreAnalyticMultiplier.lean:37:82: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.qutrit_core_multiplier_bridge_of_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[142/227] 07:42:11 QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:34:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:34:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:37:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:37:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:40:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:40:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:43:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:43:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:46:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:46:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:49:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:49:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:52:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:52:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:55:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:55:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:58:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:58:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:61:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:61:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:64:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:64:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:67:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritMultiplierSOne.lean:67:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.HammingBound.coreMultiplier_sone_residual' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'_private.QuantumFormalizations.HammingBound.QutritMultiplierSOne.0.QuantumFormalizations.HammingBound.multSOne_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.coreMultiplier_sone_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[143/227] 07:42:23 QuantumFormalizations/HammingBound/QutritCoreShellOne.lean
+QuantumFormalizations/HammingBound/QutritCoreShellOne.lean:79:69: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritCoreShellOne.lean:79:69: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/HammingBound/QutritCoreShellOne.lean:42:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/HammingBound/QutritCoreShellOne.lean:46:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_core_shell_one_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[144/227] 07:42:28 QuantumFormalizations/HammingBound/QutritSparseLateC0Sound.lean
+'QuantumFormalizations.HammingBound.multLateC0_physical_nonneg_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[145/227] 07:42:31 QuantumFormalizations/HammingBound/QutritSparseLateInteriorSound.lean
+'QuantumFormalizations.HammingBound.multLateInterior_physical_nonneg_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[146/227] 07:42:33 QuantumFormalizations/HammingBound/QutritSparseEarlyC0Sound.lean
+'QuantumFormalizations.HammingBound.multEarlyC0_physical_nonneg_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[147/227] 07:42:35 QuantumFormalizations/HammingBound/QutritSparseEarlyInteriorSound.lean
+'QuantumFormalizations.HammingBound.multEarlyInterior_physical_nonneg_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[148/227] 07:42:38 QuantumFormalizations/HammingBound/QutritTailBinomial.lean
+'QuantumFormalizations.HammingBound.qutrit_tail_weight_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_tail_multinomial_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[149/227] 07:42:40 QuantumFormalizations/HammingBound/QutritTailIncrement.lean
+QuantumFormalizations/HammingBound/QutritTailIncrement.lean:107:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.qutrit_bridge_tail_defect_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_filtered_bridge_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[150/227] 07:42:45 QuantumFormalizations/HammingBound/QutritCoreBridgeDefect.lean
+'QuantumFormalizations.HammingBound.qutrit_core_bridge_defect_of_checks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_full_bridge_of_checks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[151/227] 07:43:00 QuantumFormalizations/HammingBound/QutritPhysicalAssembly.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_nonbinary_of_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.physicalCode_hamming_qutrit_of_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[152/227] 07:43:07 QuantumFormalizations/HammingBound/QutritAnalyticAssembly.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_nonbinary_of_checks' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[153/227] 07:43:17 QuantumFormalizations/HammingBound/QutritFiniteTail.lean
+'QuantumFormalizations.HammingBound.trimmedCheckBlock_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[154/227] 07:43:20 QuantumFormalizations/HammingBound/QutritPascalMemo.lean
+'QuantumFormalizations.HammingBound.memoFiniteCheckBlock_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.memoChoose_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+[155/227] 07:43:22 QuantumFormalizations/HammingBound/QutritFastLloyd.lean
+QuantumFormalizations/HammingBound/QutritFastLloyd.lean:84:2: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/HammingBound/QutritFastLloyd.lean:195:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.HammingBound.roundedFiniteCheckBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.fastLloydRow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.krawtchoukAt_radial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuantumFormalizations.HammingBound.QutritFastLloyd.0.QuantumFormalizations.HammingBound.KP_eigen_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[156/227] 07:43:27 QuantumFormalizations/HammingBound/QutritBalancedRatio.lean
+'QuantumFormalizations.HammingBound.balancedFiniteCheckBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.fastBalancedIncrement_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuantumFormalizations.HammingBound.QutritBalancedRatio.0.QuantumFormalizations.HammingBound.increment_balanced_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.QuantumFormalizations.HammingBound.QutritBalancedRatio.0.QuantumFormalizations.HammingBound.wTerm_cross' depends on axioms: [propext,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.sharedBalancedCheckBlock_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[157/227] 07:43:32 QuantumFormalizations/HammingBound/SharedFiniteCert2x8.lean
+'exactFinitePart2_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[158/227] 07:43:34 QuantumFormalizations/HammingBound/SharedFiniteCert10x8.lean
+'exactFinitePart10_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[159/227] 07:43:36 QuantumFormalizations/HammingBound/SharedFiniteCert18x8.lean
+'exactFinitePart18_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[160/227] 07:43:38 QuantumFormalizations/HammingBound/SharedFiniteCert26x8.lean
+'exactFinitePart26_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[161/227] 07:43:41 QuantumFormalizations/HammingBound/SharedFiniteCert34x8.lean
+'exactFinitePart34_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[162/227] 07:43:43 QuantumFormalizations/HammingBound/SharedFiniteCert42x8.lean
+'exactFinitePart42_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[163/227] 07:43:45 QuantumFormalizations/HammingBound/SharedFiniteCert50x4.lean
+'exactFinitePart50_4' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[164/227] 07:43:48 QuantumFormalizations/HammingBound/SharedFiniteCert54.lean
+'exactFinitePart54_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[165/227] 07:43:50 QuantumFormalizations/HammingBound/SharedFiniteCert56.lean
+'exactFinitePart56_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[166/227] 07:43:52 QuantumFormalizations/HammingBound/SharedFiniteCert58.lean
+'exactFinitePart58_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[167/227] 07:43:54 QuantumFormalizations/HammingBound/SharedFiniteCert60x8.lean
+'exactFinitePart60_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[168/227] 07:43:58 QuantumFormalizations/HammingBound/SharedFiniteCert68x8.lean
+'exactFinitePart68_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[169/227] 07:44:02 QuantumFormalizations/HammingBound/SharedFiniteCert76x8.lean
+'exactFinitePart76_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[170/227] 07:44:07 QuantumFormalizations/HammingBound/SharedFiniteCert84x8.lean
+'exactFinitePart84_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[171/227] 07:44:13 QuantumFormalizations/HammingBound/SharedFiniteCert92x6.lean
+'exactFinitePart92_6' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[172/227] 07:44:18 QuantumFormalizations/HammingBound/SharedFiniteCert98.lean
+'exactFinitePart98_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[173/227] 07:44:22 QuantumFormalizations/HammingBound/SharedFiniteCert100x8.lean
+'exactFinitePart100_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[174/227] 07:44:25 QuantumFormalizations/HammingBound/SharedFiniteCert108x8.lean
+'exactFinitePart108_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[175/227] 07:44:30 QuantumFormalizations/HammingBound/SharedFiniteCert116x8.lean
+'exactFinitePart116_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[176/227] 07:44:35 QuantumFormalizations/HammingBound/SharedFiniteCert124x8.lean
+'exactFinitePart124_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[177/227] 07:44:40 QuantumFormalizations/HammingBound/SharedFiniteCert132x8.lean
+'exactFinitePart132_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[178/227] 07:44:45 QuantumFormalizations/HammingBound/SharedFiniteCert140x8.lean
+'exactFinitePart140_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[179/227] 07:44:51 QuantumFormalizations/HammingBound/SharedFiniteCert148x8.lean
+'exactFinitePart148_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[180/227] 07:44:58 QuantumFormalizations/HammingBound/SharedFiniteCert156x8.lean
+'exactFinitePart156_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[181/227] 07:45:05 QuantumFormalizations/HammingBound/SharedFiniteCert164x8.lean
+'exactFinitePart164_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[182/227] 07:45:13 QuantumFormalizations/HammingBound/SharedFiniteCert172x8.lean
+'exactFinitePart172_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[183/227] 07:45:22 QuantumFormalizations/HammingBound/SharedFiniteCert180x8.lean
+'exactFinitePart180_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[184/227] 07:45:32 QuantumFormalizations/HammingBound/SharedFiniteCert188x8.lean
+'exactFinitePart188_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[185/227] 07:45:43 QuantumFormalizations/HammingBound/SharedFiniteCert196x8.lean
+'exactFinitePart196_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[186/227] 07:45:56 QuantumFormalizations/HammingBound/SharedFiniteCert204x8.lean
+'exactFinitePart204_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[187/227] 07:46:11 QuantumFormalizations/HammingBound/SharedFiniteCert212x8.lean
+'exactFinitePart212_8' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[188/227] 07:46:26 QuantumFormalizations/HammingBound/SharedFiniteCert220x3.lean
+'exactFinitePart220_3' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[189/227] 07:46:34 QuantumFormalizations/HammingBound/SharedFiniteCert223.lean
+'exactFinitePart223_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[190/227] 07:46:39 QuantumFormalizations/HammingBound/QutritFiniteChecksAll.lean
+'QuantumFormalizations.HammingBound.qutritFiniteChecks_all' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[191/227] 07:46:44 QuantumFormalizations/HammingBound/QutritMultiplierCheckLateC0.lean
+'QuantumFormalizations.HammingBound.multLateC0ControlOK_verified' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[192/227] 07:46:48 QuantumFormalizations/HammingBound/QutritCachedAffineWeights.lean
+'QuantumFormalizations.HammingBound.fastCheckSharedWeights4_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[193/227] 07:46:50 QuantumFormalizations/HammingBound/QutritMultiplierCheckLateInterior.lean
+'QuantumFormalizations.HammingBound.multLateInteriorControlOK_verified' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[194/227] 07:46:58 QuantumFormalizations/HammingBound/QutritMultiplierCheckEarlyC0.lean
+'QuantumFormalizations.HammingBound.multEarlyC0ControlOK_verified' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[195/227] 07:47:01 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxesData.lean
+[196/227] 07:47:03 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes00.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[197/227] 07:47:10 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes03.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup3' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[198/227] 07:47:16 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes06.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup6' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[199/227] 07:47:23 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes09.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup9' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[200/227] 07:47:30 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes12.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup12' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[201/227] 07:47:36 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes15.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup15' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[202/227] 07:47:44 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes18.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup18' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[203/227] 07:47:52 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes21.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup21' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[204/227] 07:47:58 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes24.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup24' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[205/227] 07:48:06 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes27.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup27' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[206/227] 07:48:13 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes30.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup30' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[207/227] 07:48:19 QuantumFormalizations/HammingBound/QutritEarlyMultiplierBoxes33.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorGroup33' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[208/227] 07:48:26 QuantumFormalizations/HammingBound/QutritMultiplierCheckEarlyInterior.lean
+'QuantumFormalizations.HammingBound.multEarlyInteriorControlOK_verified' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[209/227] 07:48:28 QuantumFormalizations/HammingBound/QutritVerifiedFinal.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_nonbinary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[210/227] 07:48:41 QuantumFormalizations/HammingBound/HammingAllDimensionsWork.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_of_binary' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[211/227] 07:48:53 QuantumFormalizations/HammingBound/BinaryPhysicalWork.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming_of_binary_charges' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[212/227] 07:49:05 QuantumFormalizations/HammingBound/BinarySpecial.lean
+'QuantumFormalizations.HammingBound.binary_nodeEdge_four_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[213/227] 07:49:17 QuantumFormalizations/HammingBound/BinaryVerifiedFinal.lean
+'QuantumFormalizations.HammingBound.binary_nodeEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+[214/227] 07:49:26 QuantumFormalizations/HammingBound/FiniteCert46_47.lean
+'finitePart46_2' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+[215/227] 07:51:22 QuantumFormalizations/HammingBound/RainsSpinFlipLocal.lean
+'QuantumFormalizations.HammingBound.shadowFlip_trace_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowCross_trace_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFlip_trace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFlip_mul_conjTranspose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFlip_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFlipLocal_trace_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[216/227] 07:51:25 QuantumFormalizations/HammingBound/RainsShadowFrame.lean
+'QuantumFormalizations.HammingBound.shadowFrameTraceB_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFrameTraceB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowBTerm_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFrameTraceA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.shadowFlip_globalFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+[217/227] 07:51:30 QuantumFormalizations/HammingBound/RainsAntiPolynomial.lean
+'QuantumFormalizations.HammingBound.rainsShadow_equality_of_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsReverse_comp_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsExpComp_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsAnti_coeff_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsOneSubX_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+[218/227] 07:51:32 QuantumFormalizations/HammingBound/RainsHomogeneous.lean
+'QuantumFormalizations.HammingBound.rainsOrdinary_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsShadow_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsForm_anti_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsOddMonomial_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsForm_odd_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsForm_change_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsSum_even_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsDiagonal_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsDiagonal_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+[219/227] 07:51:38 QuantumFormalizations/HammingBound/RainsPhysicalData.lean
+'QuantumFormalizations.HammingBound.rainsPhysicalF_low_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsPhysicalF_zero_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsPhysicalF_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsPhysicalF_shadow_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsPhysicalShadow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[220/227] 07:51:43 QuantumFormalizations/HammingBound/RainsPhysicalPadding.lean
+'QuantumFormalizations.HammingBound.rains_pad_relabel_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+[221/227] 07:51:46 QuantumFormalizations/HammingBound/RainsCoefficient.lean
+QuantumFormalizations/HammingBound/RainsCoefficient.lean:63:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'QuantumFormalizations.HammingBound.rains_extractor_off_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsShadowBoundary_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsExpansion_boundary_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsExpansion_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsBasis_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.rainsEvenGeom_pow_coeff_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsEvenGeom_times_geomCube_coeff_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.rainsEvenGeom_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+[222/227] 07:51:52 QuantumFormalizations/HammingBound/RainsBoundaryAssembly.lean
+'QuantumFormalizations.HammingBound.rainsBoundary_antiinvariants_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[223/227] 07:51:54 QuantumFormalizations/HammingBound/RainsAbstractLength.lean
+'QuantumFormalizations.HammingBound.rainsForms_critical_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[224/227] 07:51:56 QuantumFormalizations/HammingBound/RainsPhysicalLength.lean
+'QuantumFormalizations.HammingBound.rains_binary_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+[225/227] 07:51:59 QuantumFormalizations/HammingBound/HammingVerifiedFinal.lean
+'QuantumFormalizations.HammingBound.physicalCode_hamming' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[226/227] 07:52:15 QuantumFormalizations/HammingBound/QutritCoreChargeTransport.lean
+'QuantumFormalizations.HammingBound.qutrit_half_gap_charge_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_proportional_edge_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuantumFormalizations.HammingBound.qutrit_core_charge_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[227/227] 07:52:18 QuantumFormalizations/HammingBound/Regression.lean
+Building public entrypoint
+QuantumFormalizations.HammingBound.rains_binary_length.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι]
+  [DecidableEq ι] [Fintype κ] [DecidableEq κ] {n d t : ℕ} (U : Matrix (Fin n → ι) κ ℂ) (hq : Fintype.card ι = 2)
+  (hU : U.conjTranspose * U = 1) (hd : QuantumFormalizations.HammingBound.quantumCodeDistanceAtLeast n d U)
+  (hK : 2 ≤ Fintype.card κ) (ht : 2 * t < d) : 6 * t - 1 ≤ n
+QuantumFormalizations.HammingBound.physicalCode_hamming.{u, v} {ι : Type u} {κ : Type v} [Fintype ι] [Fintype κ]
+  [DecidableEq ι] [DecidableEq κ] {n d t : ℕ} (U : Matrix (Fin n → ι) κ ℂ) (hq : 2 ≤ Fintype.card ι)
+  (hU : U.conjTranspose * U = 1) (hd : QuantumFormalizations.HammingBound.quantumCodeDistanceAtLeast n d U)
+  (hk : 2 ≤ Fintype.card κ) (ht : 2 * t < d) :
+  ↑(Fintype.card κ) * ↑(QuantumFormalizations.HammingBound.binomialVolume (Fintype.card ι ^ 2 - 1) n t) ≤
+    ↑(Fintype.card ι) ^ n
+'QuantumFormalizations.HammingBound.rains_binary_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumFormalizations.HammingBound.physicalCode_hamming' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+FRESH VERIFIED

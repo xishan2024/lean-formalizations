@@ -1,0 +1,547 @@
+Project: crss
+Source commit: 73e9d02ec3fc05aa1609e48b2d0bb03c080f69df
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+[1/26] QuantumFormalizations/CRSS/OriginalData.lean
+[2/26] QuantumFormalizations/CRSS/OriginalCertificate.lean
+[3/26] QuantumFormalizations/CRSS/Basic.lean
+[4/26] QuantumFormalizations/CRSS/DistanceThreeData.lean
+[5/26] QuantumFormalizations/CRSS/DistanceFourData.lean
+[6/26] QuantumFormalizations/CRSS/DistanceFourLargeData.lean
+[7/26] QuantumFormalizations/CRSS/DistanceFourCubic.lean
+QuantumFormalizations/CRSS/DistanceFourCubic.lean:31:45: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourCubic.lean:36:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[8/26] QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:37:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:43:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:49:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:55:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:61:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:67:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:73:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:79:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:105:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:110:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:115:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:130:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:140:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:145:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:160:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:165:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:170:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:195:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:200:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:205:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:210:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:225:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:230:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:235:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:240:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:250:15: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:105:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:110:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:115:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:130:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:140:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:145:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:160:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:165:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:170:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:195:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:200:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:205:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:210:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:225:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:230:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:235:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:240:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:250:15: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:99:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:100:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:104:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:109:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:114:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:119:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:120:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:124:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:125:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:129:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:134:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:135:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:139:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:144:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:149:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:150:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:154:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:155:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:159:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:164:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:169:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:174:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:175:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:179:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:180:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:184:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:185:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:189:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:190:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:194:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:199:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:204:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:209:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:214:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:215:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:219:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:220:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:224:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:229:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:234:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:239:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:244:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:245:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:249:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:254:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:255:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:270:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:302:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:334:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:366:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:398:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:430:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:462:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:494:8: warning: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:270:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:302:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:334:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:366:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:398:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:430:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:462:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:494:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:267:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:275:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:278:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:283:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:286:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:291:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:294:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:299:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:307:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:310:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:315:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:318:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:323:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:326:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:331:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:339:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:342:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:347:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:350:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:355:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:358:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:363:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:371:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:374:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:379:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:382:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:387:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:390:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:395:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:403:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:406:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:411:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:414:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:419:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:422:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:427:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:435:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:438:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:443:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:446:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:451:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:454:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:459:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:467:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:470:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:475:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:478:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:483:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:486:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:491:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:499:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:502:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:507:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:510:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:515:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFourSymbolicLow.lean:518:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[9/26] QuantumFormalizations/CRSS/Krawtchouk.lean
+[10/26] QuantumFormalizations/CRSS/DistanceFourLargeRows.lean
+QuantumFormalizations/CRSS/DistanceFourLargeRows.lean:104:48: warning: 'nlinarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFourLargeRows.lean:104:48: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+[11/26] QuantumFormalizations/CRSS/Orthogonality.lean
+QuantumFormalizations/CRSS/Orthogonality.lean:52:2: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/Orthogonality.lean:87:4: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+[12/26] QuantumFormalizations/CRSS/Volume.lean
+[13/26] QuantumFormalizations/CRSS/Edges.lean
+QuantumFormalizations/CRSS/Edges.lean:124:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[14/26] QuantumFormalizations/CRSS/DistanceFourHigh.lean
+QuantumFormalizations/CRSS/DistanceFourHigh.lean:15:37: warning: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+[15/26] QuantumFormalizations/CRSS/DistanceFourShort.lean
+[16/26] QuantumFormalizations/CRSS/DistanceThreeDual.lean
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:72:55: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:72:55: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:23:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:28:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:34:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:39:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:45:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:50:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:56:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:61:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:67:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:78:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:83:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:89:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:94:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:100:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:105:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:115:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:121:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:125:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:130:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:134:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:139:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:143:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:148:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:152:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:157:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:161:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:166:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:170:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:175:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:179:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:184:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:188:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeDual.lean:196:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[17/26] QuantumFormalizations/CRSS/DistanceThree.lean
+QuantumFormalizations/CRSS/DistanceThree.lean:66:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThree.lean:90:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThree.lean:126:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceThree.lean:126:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceThree.lean:227:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[18/26] QuantumFormalizations/CRSS/DistanceFour.lean
+QuantumFormalizations/CRSS/DistanceFour.lean:70:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFour.lean:93:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFour.lean:125:70: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFour.lean:125:70: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/DistanceFour.lean:168:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceFour.lean:223:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/DistanceFour.lean:223:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.CRSS.distance_four_exact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[19/26] QuantumFormalizations/CRSS/DistanceThreeLargeData.lean
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+Try this: ring_nf
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:40:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:40:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:50:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:50:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:60:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:60:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:70:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:70:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:80:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:80:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:90:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:90:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:100:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:100:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:110:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/DistanceThreeLargeData.lean:110:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[20/26] QuantumFormalizations/CRSS/DistanceThreeLarge.lean
+QuantumFormalizations/CRSS/DistanceThreeLarge.lean:91:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'QuantumFormalizations.CRSS.distance_three_exact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[21/26] QuantumFormalizations/CRSS/DistanceThreeNonunique.lean
+'QuantumFormalizations.CRSS.distance_three_nonunique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[22/26] QuantumFormalizations/CRSS/DistanceThreeTable.lean
+QuantumFormalizations/CRSS/DistanceThreeTable.lean:31:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[23/26] QuantumFormalizations/CRSS/Downward.lean
+QuantumFormalizations/CRSS/Downward.lean:111:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/Downward.lean:185:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/Downward.lean:203:8: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/Downward.lean:239:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/Downward.lean:255:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[24/26] QuantumFormalizations/CRSS/Original.lean
+Try this: ring_nf
+QuantumFormalizations/CRSS/Original.lean:75:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+QuantumFormalizations/CRSS/Original.lean:75:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[25/26] QuantumFormalizations/CRSS/OriginalMaximum.lean
+QuantumFormalizations/CRSS/OriginalMaximum.lean:87:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/OriginalMaximum.lean:87:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+QuantumFormalizations/CRSS/OriginalMaximum.lean:102:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuantumFormalizations/CRSS/OriginalMaximum.lean:102:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'QuantumFormalizations.CRSS.original_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+[26/26] QuantumFormalizations.lean
+Build complete.

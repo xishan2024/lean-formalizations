@@ -1,0 +1,19 @@
+Project: crss
+Source commit: 73e9d02ec3fc05aa1609e48b2d0bb03c080f69df
+'QuantumFormalizations.CRSS.original_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.CRSS.distance_three_exact_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.CRSS.distance_three_nonunique' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.CRSS.distance_four_exact' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Quot.sound]
+'QuantumFormalizations.CRSS.distance_four_short' depends on axioms: [propext, Classical.choice, Quot.sound]
