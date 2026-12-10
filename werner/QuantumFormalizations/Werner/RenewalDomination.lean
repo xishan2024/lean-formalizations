@@ -131,9 +131,8 @@ private theorem frame_sign_dominated {n : ℕ} {L : Type*} [Fintype L]
     Measure.le_iff.mpr (fun s hs => by rw [Measure.add_apply]; exact le_add_self)
   exact ⟨(smul_le_same hl _).trans hbase, (smul_le_same hr _).trans hbase⟩
 
-/-- The finite-step renewal covariance equals its initial seed covariance
-plus the exact scalar geometric drift. All analytic hypotheses of the
-individual drift steps are discharged against the verified common marginal. -/
+/-- The finite-step renewal covariance is the seed covariance plus the
+scalar geometric drift. The common marginal gives the drift at each step. -/
 theorem gaussianRenewal_covariance_from_seed {n : ℕ} {L : Type*} [Fintype L]
     (h : ℝ) (hh : 0 < h) (w : L → ℝ≥0∞) (hw : ∑ a, w a = 1)
     (hwpos : ∀ a, w a ≠ 0) (u : L → (Fin (n+1) → ℂ))

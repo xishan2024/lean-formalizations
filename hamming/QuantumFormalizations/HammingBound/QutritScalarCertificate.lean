@@ -1,8 +1,7 @@
 import QuantumFormalizations.HammingBound.JacobiQutritBound
 
-/-! Exact rational certificates for the qutrit long-range comparison.
-Using the lower bound `sqrt 2 ≥ 7/5` removes the quadratic extension
-from the certificates. The coefficient expansions below are verified by Lean. -/
+/-! Rational polynomial bounds for the qutrit long-range comparison.
+The estimate `7/5 ≤ sqrt 2` reduces the inequalities to rational coefficients. -/
 namespace QuantumFormalizations.HammingBound
 
 private def Qr (r : ℝ) := 42*r

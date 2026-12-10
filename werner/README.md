@@ -1,5 +1,7 @@
 # Exact POVM Steering Bound for High-Dimensional Werner States
 
+Yu-Xuan Zhang and Jing-Ling Chen, [Exact POVM Steering Bound for High-Dimensional Werner States](https://arxiv.org/abs/2612.03902v1).
+
 [Proof map](ProofMap.md)
 
 ## Theorem 1: The single-copy threshold
@@ -32,7 +34,3 @@ With Lean 4.19.0 and the pinned Mathlib revision:
 lake exe cache get
 lake build
 ```
-
-## Reference
-
-Yu-Xuan Zhang and Jing-Ling Chen, [Exact POVM Steering Bound for High-Dimensional Werner States](https://arxiv.org/abs/2612.03902v1).

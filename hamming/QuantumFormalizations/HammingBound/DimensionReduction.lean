@@ -1,4 +1,4 @@
-import QuantumFormalizations.HammingBound.QutritVerifiedFinal
+import QuantumFormalizations.HammingBound.NonbinaryCodeBound
 
 namespace QuantumFormalizations.HammingBound
 open Matrix
@@ -6,8 +6,7 @@ open scoped Matrix
 
 variable {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ]
 
-/-- Common physical-code interface. The remaining input is precisely
-the qubit branch, to be discharged by the binary proof. -/
+/-- The binary bound and the nonbinary bound imply the bound for all local dimensions. -/
 theorem physicalCode_hamming_of_binary {n d t : ℕ}
     (U : Matrix (Fin n → ι) κ ℂ) (hq : 2 ≤ Fintype.card ι) (hU : Uᴴ*U=1)
     (hd : quantumCodeDistanceAtLeast n d U) (hk : 2≤Fintype.card κ) (ht : 2*t<d)

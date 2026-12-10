@@ -5,8 +5,7 @@ import Mathlib.Tactic.Ring
 namespace QuantumFormalizations.HammingBound
 open scoped BigOperators
 
-/-- Charge each edge to its adjacent nodes using any already-verified
-proportional weight. The operation is an equality, not a relaxation. -/
+/-- Summing the edge charges or summing their contributions at the nodes gives the same total. -/
 theorem qutrit_finite_edge_charge {V E : Type*} [Fintype V] [Fintype E]
     (D : V → ℝ) (B X : E → ℝ) (W : E → V → ℝ)
     (hB : ∀ e, B e = ∑ v, W e v * D v) :

@@ -1,4 +1,4 @@
-import QuantumFormalizations.HammingBound.QutritMultiplierChartGlue
+import QuantumFormalizations.HammingBound.QutritMultiplierCharts
 import QuantumFormalizations.HammingBound.QutritCoreResidualBridge
 
 namespace QuantumFormalizations.HammingBound

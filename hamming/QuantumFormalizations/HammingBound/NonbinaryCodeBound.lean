@@ -9,9 +9,9 @@ namespace QuantumFormalizations.HammingBound
 open Matrix
 open scoped Matrix BigOperators
 
-theorem qutritMultiplierControls_verified : QutritMultiplierControls :=
-  ⟨multLateC0ControlOK_verified, multLateInteriorControlOK_verified,
-    multEarlyC0ControlOK_verified, multEarlyInteriorControlOK_verified⟩
+theorem qutritMultiplierControls_nonneg : QutritMultiplierControls :=
+  ⟨multLateC0_controls_nonneg, multLateInterior_controls_nonneg,
+    multEarlyC0_controls_nonneg, multEarlyInterior_controls_nonneg⟩
 
 variable {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ]
 
@@ -22,7 +22,7 @@ theorem physicalCode_hamming_nonbinary {n d t : ℕ}
     (Fintype.card κ:ℝ) *
       (binomialVolume ((Fintype.card ι)^2-1) n t:ℝ) ≤ (Fintype.card ι:ℝ)^n :=
   physicalCode_hamming_nonbinary_of_checks U hq hU hd hk ht
-    qutritMultiplierControls_verified qutritFiniteChecks_all
+    qutritMultiplierControls_nonneg qutritFiniteChecks_all
 
 #print axioms physicalCode_hamming_nonbinary
 end QuantumFormalizations.HammingBound

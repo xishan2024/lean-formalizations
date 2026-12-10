@@ -1,1 +1,1 @@
-import QuantumFormalizations.HammingBound.HammingVerifiedFinal
+import QuantumFormalizations.HammingBound.HammingTheorem

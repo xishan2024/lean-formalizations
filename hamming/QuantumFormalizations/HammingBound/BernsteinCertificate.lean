@@ -1,7 +1,7 @@
 import QuantumFormalizations.HammingBound.QutritFiniteCore
 import Mathlib.Algebra.BigOperators.Ring.Finset
 
-/-! Kernel lemmas for exact coefficient-positivity certificates on boxes. -/
+/-! Bernstein coefficient criteria for polynomial nonnegativity on boxes. -/
 namespace QuantumFormalizations.HammingBound
 open scoped BigOperators
 
@@ -55,8 +55,7 @@ theorem bernstein_monomial (d k : ℕ) (hk : k≤d) (x : ℝ) :
   intro i _
   field_simp [hpos.ne']
 
-/-- Input coefficient arrays may be exact rationals coerced into reals.
-The conclusion does not require the verifier to trust a sampled grid. -/
+/-- A polynomial with nonnegative Bernstein coefficients is nonnegative on the unit interval. -/
 theorem bernstein_polynomial_nonneg (d : ℕ) (a : ℕ → ℝ) (x : ℝ) (hx : 0≤x) (hx' : x≤1)
     (hcert : ∀ i≤d, 0≤∑ k ∈ Finset.range (d+1), a k*((i.choose k:ℝ)/(d.choose k:ℝ))) :
     0≤∑ k ∈ Finset.range (d+1), a k*x^k := by

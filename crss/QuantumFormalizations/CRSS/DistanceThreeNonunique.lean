@@ -75,8 +75,7 @@ private theorem alt_feasible : FeasibleQ 10 3 (q3 10) altA := by
     simp only [↓reduceIte] at h
     linarith
 
-/-- At n=10 the distance-three optimum is not unique. This contradicts the
-uniqueness sentence in the first draft, not the value or strong purity. -/
+/-- At length ten and distance three, two distinct pure enumerators attain the optimum. -/
 theorem distance_three_nonunique :
     ∃ a b : Coefficients 10, a ≠ b ∧
       FeasibleQ 10 3 (128/3) a ∧ FeasibleQ 10 3 (128/3) b ∧

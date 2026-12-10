@@ -1,8 +1,7 @@
 # The Quantum Hamming Bound in Arbitrary Local Dimension
 
-Yu-Xuan Zhang and Jing-Ling Chen:
-[Degeneracy Cannot Violate the Quantum Hamming Bound](https://arxiv.org/abs/2606.15558v1) and
-[The Quantum Hamming Bound in Arbitrary Local Dimension](https://arxiv.org/abs/2606.22538v2).
+- Yu-Xuan Zhang and Jing-Ling Chen, [Degeneracy Cannot Violate the Quantum Hamming Bound](https://arxiv.org/abs/2606.15558v1).
+- Yu-Xuan Zhang and Jing-Ling Chen, [The Quantum Hamming Bound in Arbitrary Local Dimension](https://arxiv.org/abs/2606.22538v2).
 
 ## Quantum Hamming bound
 
@@ -14,7 +13,7 @@ K\sum_{j=0}^{t}\binom{n}{j}(q^2-1)^j \le q^n.
 $$
 The code need not be pure or additive.
 
-[Lean proof](QuantumFormalizations/HammingBound/HammingVerifiedFinal.lean)
+[Lean proof](QuantumFormalizations/HammingBound/HammingTheorem.lean)
 
 ## Rains's length bound
 
@@ -27,8 +26,8 @@ has length $n\ge 6t-1$.
 ## Proof structure
 
 - [Common reduction](QuantumFormalizations/HammingBound/PhysicalFramePolynomial.lean): quantum weight enumerators and the MacWilliams identity.
-- [Binary case](QuantumFormalizations/HammingBound/BinaryVerifiedFinal.lean): the Lloyd polynomial, length reduction, and node–edge bounds.
-- [Nonbinary case](QuantumFormalizations/HammingBound/QutritVerifiedFinal.lean): Jacobi estimates for $q\ge 4$ and the filtered Lloyd polynomial for $q=3$.
+- [Binary case](QuantumFormalizations/HammingBound/BinaryShellBounds.lean): the Lloyd polynomial, length reduction, and node–edge bounds.
+- [Nonbinary case](QuantumFormalizations/HammingBound/NonbinaryCodeBound.lean): Jacobi estimates for $q\ge 4$ and the filtered Lloyd polynomial for $q=3$.
 
 [Proof map by section of the two papers](PROOF-MAP.md)
 

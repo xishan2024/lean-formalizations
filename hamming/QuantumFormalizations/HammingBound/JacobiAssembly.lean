@@ -1,7 +1,6 @@
 import QuantumFormalizations.HammingBound.JacobiEdge
 
-/-! Assemble a nonnegative node/edge majorant using the already verified
-finite-chain inequalities. This does not require a matrix eigenvalue API. -/
+/-! A nonnegative node–edge majorant for the finite Jacobi chain. -/
 namespace QuantumFormalizations.HammingBound
 
 open scoped BigOperators

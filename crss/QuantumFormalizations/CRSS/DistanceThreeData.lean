@@ -87,7 +87,7 @@ def d3LocalCheck (n : Nat) : Bool :=
     0 ≤ d3W n j ∧ 0 ≤ d3H n j ∧ 0 ≤ d3Slack n j ∧
     ((0 < j ∧ j < 3) → 0 < d3Slack n j))) && d3PrimalCheck n
 
-/- This proves only the finite range used beside the infinite-length argument. -/
+/- Finite-length part of the distance-three bound. -/
 set_option maxHeartbeats 0 in
 theorem d3_small_certificates :
     (List.range 251).all (fun k => d3LocalCheck (k+5)) = true := by native_decide

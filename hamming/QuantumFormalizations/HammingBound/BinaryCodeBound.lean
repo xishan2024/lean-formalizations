@@ -1,5 +1,5 @@
 import QuantumFormalizations.HammingBound.BinaryCritical
-import QuantumFormalizations.HammingBound.HammingAllDimensionsWork
+import QuantumFormalizations.HammingBound.DimensionReduction
 
 namespace QuantumFormalizations.HammingBound
 
@@ -8,8 +8,8 @@ open scoped Matrix
 
 variable {ι κ : Type*} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ]
 
-/-- Isolate the Rains length result and the exact node--edge estimates
-from the unified physical-code formulation. -/
+/-- The binary length bound and node–edge inequalities give the binary case
+of the quantum Hamming bound. -/
 theorem physicalCode_hamming_of_binary_charges {n d t : ℕ}
     (U : Matrix (Fin n → ι) κ ℂ) (hq : 2 ≤ Fintype.card ι) (hU : Uᴴ*U=1)
     (hd : quantumCodeDistanceAtLeast n d U) (hk : 2≤Fintype.card κ) (ht : 2*t<d)

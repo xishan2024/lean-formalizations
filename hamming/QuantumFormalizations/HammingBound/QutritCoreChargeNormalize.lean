@@ -3,8 +3,7 @@ import QuantumFormalizations.HammingBound.QutritCoreHalfGapAlgebra
 
 namespace QuantumFormalizations.HammingBound
 
-/-- Re-identify the numerator certificate's left-hand rational expression
-with the A(q*) + B(q*) local shell-charge bound at the endpoint. -/
+/-- The half-gap charge equals the local shell bound in terms of A(q*) and B(q*). -/
 theorem halfGapChargeBound_eq_AB (x u w : ℝ) (hu : 0≤u) :
     let z₁ := coreHalfGapZ x u (w-x)
     let z₂ := coreHalfGapZ x u (w+x)

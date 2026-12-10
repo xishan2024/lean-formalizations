@@ -1,5 +1,5 @@
-import QuantumFormalizations.HammingBound.BinaryPhysicalWork
-import QuantumFormalizations.HammingBound.BinaryVerifiedFinal
+import QuantumFormalizations.HammingBound.BinaryCodeBound
+import QuantumFormalizations.HammingBound.BinaryShellBounds
 import QuantumFormalizations.HammingBound.RainsPhysicalLength
 
 namespace QuantumFormalizations.HammingBound
@@ -11,9 +11,8 @@ universe u v
 
 variable {ι : Type u} {κ : Type v} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ]
 
-/-- The quantum Hamming bound for exact nontrivial subspace codes of every
-local dimension at least two. The binary length consequence of the shadow
-enumerator is established in this project. -/
+/-- The quantum Hamming bound for exact subspace codes with local dimension
+and code dimension at least two. -/
 theorem physicalCode_hamming {n d t : ℕ}
     (U : Matrix (Fin n → ι) κ ℂ) (hq : 2≤Fintype.card ι) (hU : Uᴴ*U=1)
     (hd : quantumCodeDistanceAtLeast n d U) (hk : 2≤Fintype.card κ) (ht : 2*t<d) :

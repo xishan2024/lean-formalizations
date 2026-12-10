@@ -3,8 +3,7 @@ import QuantumFormalizations.HammingBound.QutritCoreHalfGapBoxes
 import QuantumFormalizations.HammingBound.QutritCoreHalfGapAlgebra
 import Mathlib.Tactic
 
-/-! Exact tensor Bernstein verification of the early half-gap
-interior from the supplement of Zhang--Chen v2. -/
+/-! Bernstein coefficients for the interior of the early half-gap region. -/
 namespace QuantumFormalizations.HammingBound
 open scoped BigOperators Matrix
 set_option maxHeartbeats 0

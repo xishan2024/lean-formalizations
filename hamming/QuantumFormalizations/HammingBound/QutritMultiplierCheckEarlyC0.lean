@@ -4,9 +4,9 @@ namespace QuantumFormalizations.HammingBound
 set_option maxHeartbeats 0
 set_option maxRecDepth 16000
 
-theorem multEarlyC0ControlOK_verified : multEarlyC0ControlOK := by
+theorem multEarlyC0_controls_nonneg : multEarlyC0ControlOK := by
   unfold multEarlyC0ControlOK
   native_decide
 
-#print axioms multEarlyC0ControlOK_verified
+#print axioms multEarlyC0_controls_nonneg
 end QuantumFormalizations.HammingBound

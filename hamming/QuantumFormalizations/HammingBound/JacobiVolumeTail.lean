@@ -1,8 +1,7 @@
 import QuantumFormalizations.HammingBound.BalancedNodes
 
-/-! Geometric bound on the volume/shell quotient (S127).
-Instead of comparing individual weights, iterate the already verified
-volume recurrence (S46). -/
+/-! Iterating the volume recurrence (S46) gives the geometric bound (S127)
+on the ratio of ball volume to shell size. -/
 namespace QuantumFormalizations.HammingBound
 
 private noncomputable def V (b n j : ℕ) : ℝ := binomialVolume b n j

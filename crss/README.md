@@ -1,6 +1,6 @@
 # Purity in the CRSS Linear Program
 
-Lean proofs accompanying [Purity in the CRSS Linear Program](https://doi.org/10.5281/zenodo.25009587), by Yu-Xuan Zhang. The results concern formal weight enumerators of the CRSS linear program, not their realization by quantum codes.
+Yu-Xuan Zhang, [Purity in the CRSS Linear Program](https://doi.org/10.5281/zenodo.25009587). Here purity and optimality refer to the formal weight enumerators in the linear program.
 
 ## Theorems
 

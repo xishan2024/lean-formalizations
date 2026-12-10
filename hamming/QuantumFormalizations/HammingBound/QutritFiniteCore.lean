@@ -273,7 +273,7 @@ theorem finiteQutritCheckRadius_sound (t n s : ℕ)
   rw [if_pos hs,decide_eq_true_eq,fastQutritDefectCached_eq] at hh'
   exact hh'
 
-/-- The smallest bridge radius is verified by kernel computation. -/
+/-- The qutrit bridge inequality at the smallest radius. -/
 theorem qutrit_finite_radius_two : finiteQutritCheckRadius 2 = true := by decide
 
 def finiteQutritCheckBlock (start len : ℕ) : Bool :=
