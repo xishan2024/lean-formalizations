@@ -1,5 +1,7 @@
 module
 
+public import QuantumFormalizations.Werner.StatementDefinitions
+
 public import Mathlib.Data.Complex.Basic
 public import Mathlib.LinearAlgebra.Matrix.Trace
 public import Mathlib.Tactic
@@ -17,27 +19,6 @@ noncomputable section
 namespace WernerThreshold
 
 open scoped BigOperators ComplexConjugate
-
-abbrev Local (d : ℕ) := Matrix (Fin d) (Fin d) ℂ
-abbrev Bipartite (d : ℕ) := Matrix (Fin d × Fin d) (Fin d × Fin d) ℂ
-
-/-- Exchange operator on the tensor product in the common local basis. -/
-def exchange (d : ℕ) : Bipartite d :=
-  fun p q => if p.1 = q.2 then if p.2 = q.1 then 1 else 0 else 0
-
-noncomputable def whiteWeight (d : ℕ) (η : ℂ) : ℂ :=
-  (1 - η) / (d : ℂ)^2
-
-noncomputable def antisymmetricWeight (d : ℕ) (η : ℂ) : ℂ :=
-  η / ((d : ℂ)*((d : ℂ)-1))
-
-/-- Equation (2); η is the weight of the normalized antisymmetric state. -/
-noncomputable def state (d : ℕ) (η : ℂ) : Bipartite d :=
-  whiteWeight d η • 1 + antisymmetricWeight d η • (1 - exchange d)
-
-/-- Partial trace of (M ⊗ I)ρ over Alice, written in coordinates. -/
-noncomputable def conditional {d : ℕ} (M : Local d) (ρ : Bipartite d) : Local d :=
-  fun b b' => ∑ i : Fin d, ∑ j : Fin d, M i j * ρ (j,b) (i,b')
 
 /-- The matrix partial trace of a bipartite operator over Alice. -/
 noncomputable def partialTraceAlice {d : ℕ} (ρ : Bipartite d) : Local d :=
@@ -92,8 +73,6 @@ theorem conditional_state {d : ℕ} (M : Local d) (η : ℂ) :
       antisymmetricWeight d η • (Matrix.trace M • 1 - M) := by
   rw [state, conditional_add, conditional_smul, conditional_smul, conditional_sub,
     conditional_identity, conditional_exchange]
-
-noncomputable def critical (d : ℕ) : ℂ := 1 - 1 / (d : ℂ)
 
 /-- Equation (4) at critical visibility, without any restriction on effect rank. -/
 theorem conditional_critical {d : ℕ} (hd : 2 ≤ d) (M : Local d) :

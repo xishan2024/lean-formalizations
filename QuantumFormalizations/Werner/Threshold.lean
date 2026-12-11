@@ -1,5 +1,7 @@
 module
 
+public import QuantumFormalizations.Werner.StatementDefinitions
+
 public import QuantumFormalizations.Werner.BorelCritical
 public import QuantumFormalizations.Werner.ProjectiveUpper
 public import QuantumFormalizations.Werner.FiniteBorel
@@ -13,20 +15,6 @@ noncomputable section
 open MeasureTheory ProbabilityTheory Matrix
 open scoped BigOperators ComplexOrder
 namespace WernerThreshold
-
-/-- A single probability law of density matrices with a Markov response for
-each POVM on a nonempty standard Borel outcome space. The measurable outcome
-event identities reproduce Alice's physical assemblage on Bob's system. -/
-def HasCommonWernerLHS (d : ℕ) (η : ℝ) : Prop :=
-  ∃ (Ω : Type) (mΩ : MeasurableSpace Ω) (μ : Measure Ω) (τ : Ω → Local d),
-    IsProbabilityMeasure μ ∧
-    @Measurable Ω (Fin d → Fin d → ℂ) _ _ τ ∧
-    (∀ x, (τ x).PosSemidef) ∧ (∀ x, (τ x).trace = 1) ∧
-    ∀ (O : Type) [MeasurableSpace O] [StandardBorelSpace O] [Nonempty O]
-      (M : BorelPOVM d O), ∃ κ : Kernel Ω O, IsMarkovKernel κ ∧
-      ∀ S, MeasurableSet S → ∀ i j,
-        (∫ x, (κ x S).toReal • τ x i j ∂μ) =
-          conditional (M.effect S) (state d (η : ℂ)) i j
 
 /-- In every local dimension d≥2, the exact single-copy steering threshold
 for all POVMs, including standard Borel outcomes, is 1−1/d.

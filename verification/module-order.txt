@@ -1,3 +1,4 @@
+QuantumFormalizations/Werner/StatementDefinitions.lean
 QuantumFormalizations/Werner/PortCompatibility.lean
 QuantumFormalizations/Werner/CompactMoments.lean
 QuantumFormalizations/Werner/CompactRayMeasures.lean

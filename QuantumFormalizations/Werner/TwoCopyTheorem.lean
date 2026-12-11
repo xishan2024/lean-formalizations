@@ -1,5 +1,7 @@
 module
 
+public import QuantumFormalizations.Werner.StatementDefinitions
+
 public import QuantumFormalizations.Werner.TwinFinite
 public import QuantumFormalizations.Werner.QubitSteering
 public import QuantumFormalizations.Werner.Threshold
@@ -13,19 +15,6 @@ open MeasureTheory ProbabilityTheory Matrix
 open scoped BigOperators Matrix ComplexOrder
 namespace WernerThreshold
 open WernerProjective
-
-def IsPhysicalPVM {J L : Type*} [Fintype J] [DecidableEq J] [Fintype L]
-    (A : L → Matrix J J ℂ) : Prop :=
-  (∀ a, (A a).PosSemidef) ∧ (∀ a, A a*A a=A a) ∧ (∑ a, A a) = 1
-
-def HasTwinProjectiveLHS {d : ℕ} (ρ : TwinState d) : Prop :=
-  ∃ (Ω : Type) (mΩ : MeasurableSpace Ω) (μ : Measure Ω) (τ : Ω → Bipartite d),
-    IsProbabilityMeasure μ ∧ @Measurable Ω (Twin d → Twin d → ℂ) _ _ τ ∧
-    (∀ x, (τ x).PosSemidef) ∧ (∀ x, (τ x).trace=1) ∧
-    ∀ (L : Type) [Fintype L] [MeasurableSpace L] [MeasurableSingletonClass L]
-      (A : L → Bipartite d), IsPhysicalPVM A →
-      ∃ κ : Kernel Ω L, IsMarkovKernel κ ∧
-        ∀ a i j, (∫ x, (κ x {a}).toReal • τ x i j ∂μ) = twinConditional (A a) ρ i j
 
 theorem basisProjector_pvm {d : ℕ} (U : UnitaryMatrices d) :
     IsPhysicalPVM (basisProjector U) :=

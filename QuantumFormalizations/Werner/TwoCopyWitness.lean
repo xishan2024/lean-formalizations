@@ -1,5 +1,7 @@
 module
 
+public import QuantumFormalizations.Werner.StatementDefinitions
+
 public import QuantumFormalizations.Werner.Algebra
 public import Mathlib.Analysis.Matrix.Order
 public import Mathlib.LinearAlgebra.Matrix.PosDef
@@ -13,16 +15,6 @@ noncomputable section
 
 namespace WernerThreshold
 open scoped BigOperators ComplexConjugate Matrix ComplexOrder
-
-abbrev Twin (d : ℕ) := Fin d × Fin d
-abbrev TwinState (d : ℕ) := Matrix (Twin d × Twin d) (Twin d × Twin d) ℂ
-
-/-- Tensor product of the two independent Werner-pair states, reordered as A₁A₂:B₁B₂. -/
-noncomputable def twinState {d : ℕ} (ρ : Bipartite d) : TwinState d :=
-  fun p q => ρ (p.1.1,p.2.1) (q.1.1,q.2.1) * ρ (p.1.2,p.2.2) (q.1.2,q.2.2)
-
-noncomputable def twinConditional {d : ℕ} (M : Bipartite d) (ρ : TwinState d) : Bipartite d :=
-  fun b b' => ∑ a : Twin d, ∑ a' : Twin d, M a a' * ρ (a',b) (a,b')
 
 noncomputable def localTensor {d : ℕ} (M N : Local d) : Bipartite d :=
   fun p q => M p.1 q.1 * N p.2 q.2

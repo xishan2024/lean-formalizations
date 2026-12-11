@@ -1,5 +1,7 @@
 module
 
+public import QuantumFormalizations.Werner.StatementDefinitions
+
 public import Mathlib.LinearAlgebra.Matrix.PosDef
 public import Mathlib.Analysis.Matrix.PosDef
 public import Mathlib.MeasureTheory.Measure.MeasureSpace
@@ -14,17 +16,6 @@ noncomputable section
 namespace WernerThreshold
 open MeasureTheory Set Function
 open scoped ENNReal BigOperators ComplexConjugate ComplexOrder Matrix
-
-/-- A finite-dimensional POVM on an arbitrary outcome measurable space.
-Countable additivity is entrywise on measurable disjoint unions. -/
-structure BorelPOVM (d : ℕ) (O : Type*) [MeasurableSpace O] where
-  effect : Set O → Matrix (Fin d) (Fin d) ℂ
-  effect_empty : effect ∅ = 0
-  effect_univ : effect univ = 1
-  positive : ∀ S, MeasurableSet S → (effect S).PosSemidef
-  additive : ∀ (S : ℕ → Set O), (∀ k, MeasurableSet (S k)) →
-    Pairwise (Disjoint on S) → ∀ i j : Fin d,
-      HasSum (fun k => effect (S k) i j) (effect (⋃ k, S k) i j)
 
 noncomputable def borelQuadratic {d : ℕ} (A : Matrix (Fin d) (Fin d) ℂ) (v : Fin d → ℂ) : ℝ :=
   (dotProduct (star v) (A *ᵥ v)).re
