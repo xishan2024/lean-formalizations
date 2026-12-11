@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "quantum_formalizations",
+  "name": "qutrit_pr",
   "lakeDir": ".lake",
   "fixedToolchain": true
 }

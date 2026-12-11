@@ -1,0 +1,8 @@
+Challenge.lean:28:8: warning: declaration uses `sorry`
+Challenge.lean:39:8: warning: declaration uses `sorry`
+'QutritPR.Palomar.exactQutritPRValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.Palomar.perfectQutritProjectiveStrategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.Wiring.resourceWeight_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.everyWiringLoses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.anOptimalWiring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.randomizedScore_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'QutritPR.basis_integral_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.alice_projector_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.max_entangled_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.quantum_value_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QutritPR.quantum_projective_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

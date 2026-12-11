@@ -1,24 +1,52 @@
 module
 
-public import QuantumFormalizations.Werner.Threshold
-public import QuantumFormalizations.Werner.TwoCopyTheorem
+public import BellValue
+
+/-!
+# Exact binary PR box cost of the explicit qutrit incidence game
+
+The referee samples one of the 93 context–ray incidences uniformly. Alice
+selects a slot in her three-outcome context; Bob reports whether his ray was
+selected. The named winning probability is computed by the projective Born
+formula on a maximally entangled pair of qutrits.
+
+A wiring may query each of the k independent boxes once on each side, in an
+adaptive, party-specific order. Stopping early only pads the transcript, and
+random seeds have an arbitrary probability law. The score is the uniform
+game average with the product PR law; for these binary PR resources this law
+is uniform on the compatible transcripts.
+-/
 
 @[expose] public section
+open MeasureTheory
+open scoped BigOperators Matrix
 
-open WernerThreshold
+namespace QutritPR.Palomar
 
-namespace WernerPalomar
+/-- The same finite game has quantum value one and exact adaptive PR value
+1 - 1/(93·2^k) for every budget k, even under arbitrary seed mixtures. -/
+theorem exactQutritPRValue :
+    quantumWinningProbability = 1 ∧
+      (∀ k : Nat, IsGreatest (Set.range (fun W : PRWiring k => score W))
+        (1 - 1 / (93 * (2^k : Nat)))) ∧
+      (∀ (k : Nat) (Ω : Type*) [MeasurableSpace Ω] (μ : Measure Ω)
+        [IsProbabilityMeasure μ] (W : Ω → PRWiring k),
+        randomizedScore μ W ≤ 1 - 1 / (93 * (2^k : Nat))) := by
+  exact exact_qutrit_pr_value
 
-/-- Exact single-copy POVM steering threshold for standard Borel outcomes. -/
-theorem singleCopy {d : ℕ} (hd : 2 ≤ d) (η : ℝ) (hη0 : 0 ≤ η) (hη1 : η ≤ 1) :
-    HasCommonWernerLHS d η ↔ η ≤ 1 - 1 / (d : ℝ) := by
-  exact WernerThreshold.werner_povm_steering_threshold hd η hη0 hη1
+/-- A normalized maximally entangled qutrit state and local projective
+measurements realize the unit quantum score in the stated game. -/
+theorem perfectQutritProjectiveStrategy :
+    (∑ i, ∑ j, ((starRingEnd ℂ) (maxEntangled i j)) * maxEntangled i j = 1) ∧
+    ∃ (A : Context → Outcome → Matrix Outcome Outcome ℂ)
+      (B : Ray → Matrix Outcome Outcome ℂ),
+      (∀ c, ∑ a, A c a = 1) ∧
+      (∀ c a, (A c a)ᴴ = A c a ∧ A c a * A c a = A c a) ∧
+      (∀ r, (B r)ᴴ = B r ∧ B r * B r = B r) ∧
+      (∀ r, (1 - B r)ᴴ = 1 - B r ∧ (1 - B r) * (1 - B r) = 1 - B r) ∧
+      (∀ c j, (∑ a, (bornExpectation (A c a)
+        (if a = j then B (ray c j) else 1 - B (ray c j))).re) = 1) := by
+  exact ⟨max_entangled_normalized, quantum_projective_witness⟩
 
-/-- The critical Werner state is unsteerable at one copy but steerable by projective
-measurements at two copies, including at local dimension two. -/
-theorem twoCopies {d : ℕ} (hd : 2 ≤ d) :
-    HasCommonWernerLHS d (1 - 1 / (d : ℝ)) ∧
-      ¬ HasTwinProjectiveLHS (twinState (state d (critical d))) := by
-  exact WernerThreshold.two_copy_critical_minimum hd
-
-end WernerPalomar
+end QutritPR.Palomar
+end

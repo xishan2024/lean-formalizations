@@ -1,2 +1,0 @@
-'WernerThreshold.werner_povm_steering_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
-'WernerThreshold.two_copy_critical_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
