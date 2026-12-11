@@ -75,7 +75,3 @@ theorem affineKernelLite_memo_check4_eq (D L W d : Fin 4 → ℕ) (a : (Fin 4 �
 
 #print axioms affineKernelLite_memo_check4_eq
 end QuantumFormalizations.HammingBound
-AffineKernelLiteMemoEqualityProbe pid=76 first=0.97 last=8.66 peak_rss_kib=1473088
-elapsed=8.81 leaf_concurrency=1 lean_concurrency=1 concurrent_leaf_peak_kib=1473088 exit=0
-AffineKernelLiteMemoSignProbe pid=77 first=0.92 last=3.28 peak_rss_kib=683364
-elapsed=3.43 leaf_concurrency=1 lean_concurrency=1 concurrent_leaf_peak_kib=683364 exit=0
