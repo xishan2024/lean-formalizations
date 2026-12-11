@@ -1,0 +1,14 @@
+Challenge.lean:67:16: warning: Variable name `mΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Challenge.lean:97:16: warning: Variable name `mΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _mΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Challenge.lean:112:8: warning: declaration uses `sorry`
+Challenge.lean:118:8: warning: declaration uses `sorry`

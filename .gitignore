@@ -1,4 +1,1 @@
-.lake/
-*.olean
-*.ilean
-__pycache__/
+/.lake/

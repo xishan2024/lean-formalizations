@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: Exact POVM Steering Bound for High-Dimensional Werner States
+  description: >-
+    For local dimension d at least two, a Werner state has a common local
+    hidden-state model for all POVMs on nonempty standard Borel outcome spaces
+    exactly up to visibility 1−1/d. At that visibility the tensor square is
+    steerable by finite-outcome projective measurements despite the single-copy
+    model. Both conclusions include local dimension two.
+  authors: ["Yu-Xuan Zhang"]
+  license: MIT
+  responsible_maintainers: ["Yu-Xuan Zhang"]
+classification:
+  arxiv: ["quant-ph"]
+  msc2020: ["81P40", "81P45"]
+sources:
+  - title: Exact POVM Steering Bound for High-Dimensional Werner States
+    authors: ["Yu-Xuan Zhang", "Jing-Ling Chen"]
+    id: "arXiv:2612.03902v1"
+    type: paper
+    location: "https://arxiv.org/abs/2612.03902v1"
+    relationship: formalizes
+    note: "Theorem 1 and Theorem 2; the source also contains the discussion results formalized in the underlying project."
+status:
+  scope: >-
+    Comparator targets the two principal theorems. The proof development also
+    includes auxiliary and discussion results summarized in ProofMap.md; these
+    are not separate Comparator targets.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: ChatGPT
+      tool_setup: Lean and Mathlib with AI-assisted proof development and checking.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: cloud computer
+      prompting_notes: Mathematical scope and source interpretation were guided by the maintainer.
+  spend_usd: not tracked
+  notes: The source paper and the automated Lean formalization are distinct.
+fidelity:
+  divergences: >-
+    Theorem 1 uses arbitrary nonempty standard Borel outcome spaces. Theorem 2
+    proves the projective-measurement obstruction in both dimension regimes;
+    the qubit proof is self-contained rather than invoking the cited separate
+    qubit result.
+review:
+  status: self-assessed
+  reviewers: ["none"]
+  notes: No independent human review of the formalization is claimed.
+alignment:
+  namespace: WernerPalomar
+  statements:
+    - source: Theorem 1
+      lean: WernerPalomar.singleCopy
+      module: Solution
+      status: proved
+      note: One common hidden-state law for all standard Borel POVMs, with the exact upper threshold.
+    - source: Theorem 2
+      lean: WernerPalomar.twoCopies
+      module: Solution
+      status: proved
+      note: Critical one-copy unsteerability and two-copy projective steerability.
+acknowledgements: Lean and Mathlib contributors.
