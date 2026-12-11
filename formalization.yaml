@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "The Quantum Hamming Bound in Arbitrary Local Dimension"
+  description: >-
+    The quantum Hamming bound holds for every exact quantum subspace code of local
+    dimension at least two and code dimension at least two, including degenerate
+    and nonadditive codes.
+  authors: ["Yu-Xuan Zhang"]
+  license: "MIT"
+  responsible_maintainers: ["Yu-Xuan Zhang"]
+classification:
+  arxiv: ["quant-ph", "cs.IT"]
+  msc2020: ["81P70", "03B35"]
+sources:
+  - title: "Degeneracy Cannot Violate the Quantum Hamming Bound"
+    authors: ["Yu-Xuan Zhang", "Jing-Ling Chen"]
+    id: "arXiv:2606.15558v1"
+    type: "paper"
+    location: "https://arxiv.org/abs/2606.15558v1"
+    relationship: "formalizes"
+    note: "Binary dimension, including the finite-length overlap argument."
+  - title: "The Quantum Hamming Bound in Arbitrary Local Dimension"
+    authors: ["Yu-Xuan Zhang", "Jing-Ling Chen"]
+    id: "arXiv:2606.22538v2"
+    type: "paper"
+    location: "https://arxiv.org/abs/2606.22538v2"
+    relationship: "formalizes"
+    note: "Nonbinary dimensions, including the qutrit case."
+  - title: "Quantum Shadow Enumerators"
+    authors: ["Eric M. Rains"]
+    id: "arXiv:quant-ph/9611001"
+    type: "paper"
+    location: "https://arxiv.org/abs/quant-ph/9611001"
+    relationship: "formalizes"
+    note: "Only the binary length inequality used in the Hamming proof is included."
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000090&version=1"
+    relationship: "independent"
+    note: "Mar Allen P. Sugui formalized overlap inequalities and binary Hamming bounds from weight enumerators, assuming the Rains condition in the all-radius theorem. The present statement derives the binary length condition for exact codes and includes all local dimensions."
+status:
+  scope: >-
+    The statement assumes an exact quantum subspace code, q and K at least two,
+    and an integer correction radius t with 2t < d. No purity, additivity, or
+    length hypothesis is imposed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: ChatGPT
+      tool_setup: Lean and Mathlib with AI-assisted proof development and checking.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: cloud computer
+      prompting_notes: Mathematical scope and source interpretation were guided by the maintainer.
+  spend_usd: not tracked
+  notes: The source paper and the automated Lean formalization are distinct.
+fidelity:
+  divergences: "None known in the target theorem; exact distance is stated by scalar compression."
+review:
+  status: maintainer-reviewed
+  notes: Reviewed by the maintainer.
+alignment:
+  namespace: "PalomarHamming"
+  statements:
+    - source: "Binary and nonbinary quantum Hamming bound theorems"
+      lean: "PalomarHamming.physicalCode_hamming"
+      module: "Challenge"
+      status: "partial"
+      note: "Toolchain migration and mechanical preflight are pending."
+acknowledgements: "Lean and Mathlib contributors."

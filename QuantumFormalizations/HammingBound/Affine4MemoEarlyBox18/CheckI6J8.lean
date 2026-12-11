@@ -1,0 +1,19 @@
+module
+
+import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox18.CheckI6J7
+public import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox05.TableI6
+public import QuantumFormalizations.HammingBound.AffineKernelLiteEarlyGeometry
+
+@[expose] public section
+namespace HammingKernelLite
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 16000
+
+theorem earlyBox18MemoCheckI6J8 :
+    checkAffineSlab3Skip (dropFin4 earlyBox18D) (dropFin4 earlyBox18L) (fun _ => 1)
+      (dropFin4 affineEarlyDegree) (affineMemoRead earlyBox05MemoI6) 8 = true := by
+  decide +kernel
+
+#print axioms earlyBox18MemoCheckI6J8
+end HammingKernelLite
