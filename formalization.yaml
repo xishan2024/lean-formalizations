@@ -50,9 +50,8 @@ fidelity:
     the qubit proof is self-contained rather than invoking the cited separate
     qubit result.
 review:
-  status: self-assessed
-  reviewers: ["none"]
-  notes: No independent human review of the formalization is claimed.
+  status: maintainer-reviewed
+  notes: Reviewed by the maintainer.
 alignment:
   namespace: WernerPalomar
   statements:
