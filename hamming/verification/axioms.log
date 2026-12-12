@@ -1,7 +1,0 @@
-Project: hamming
-Source commit: d6bdb7f223f850aaf499235cac797cada3e4d65f
-'QuantumFormalizations.HammingBound.rains_binary_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-'QuantumFormalizations.HammingBound.physicalCode_hamming' depends on axioms: [propext,
- Classical.choice,
- Lean.ofReduceBool,
- Quot.sound]

@@ -1,8 +1,0 @@
-import QuantumFormalizations
-import QuantumFormalizations.CRSS.DistanceFourShort
-
-#print axioms QuantumFormalizations.CRSS.original_counterexample
-#print axioms QuantumFormalizations.CRSS.distance_three_exact_dimension
-#print axioms QuantumFormalizations.CRSS.distance_three_nonunique
-#print axioms QuantumFormalizations.CRSS.distance_four_exact
-#print axioms QuantumFormalizations.CRSS.distance_four_short
