@@ -1,5 +1,9 @@
-import PrefixAssembly
-import PhysicalTriplePencil
+module
+
+public import PrefixAssembly
+public import PhysicalTriplePencil
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -279,7 +283,7 @@ theorem exists_next_fresh {k : ℕ} {S : Finset (Fin n)} {a b : Fin n}
   by_contra! H
   have HF : insert b S = Finset.univ := Finset.eq_univ_of_forall H
   have HC := congrArg Finset.card HF
-  rw [Finset.card_insert_of_not_mem hb,W.visited_card,Finset.card_univ,Fintype.card_fin] at HC
+  rw [Finset.card_insert_of_notMem hb,W.visited_card,Finset.card_univ,Fintype.card_fin] at HC
   omega
 
 end RayPatch

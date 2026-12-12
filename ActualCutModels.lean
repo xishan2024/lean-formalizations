@@ -1,5 +1,9 @@
-import SingleCopyGisin
-import FiniteModels
+module
+
+public import SingleCopyGisin
+public import FiniteModels
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

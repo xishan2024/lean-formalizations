@@ -1,5 +1,9 @@
-import PencilOutputBasis
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import PencilOutputBasis
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix

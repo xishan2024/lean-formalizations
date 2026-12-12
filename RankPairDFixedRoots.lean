@@ -1,4 +1,8 @@
-import RankPairDReverse
+module
+
+public import RankPairDReverse
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

@@ -1,5 +1,9 @@
-import RankEq7Embed
-import RankBornTotal
+module
+
+public import RankEq7Embed
+public import RankBornTotal
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

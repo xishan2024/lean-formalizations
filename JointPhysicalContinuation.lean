@@ -1,4 +1,8 @@
-import BraLiftAtExisting
+module
+
+public import BraLiftAtExisting
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix Filter SingleCopyGisin.QubitOpening

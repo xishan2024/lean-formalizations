@@ -1,5 +1,9 @@
-import SourceCoordinatesWake
-import Mathlib.Data.Real.Sqrt
+module
+
+public import SourceCoordinatesWake
+public import Mathlib.Data.Real.Sqrt
+
+@[expose] public section
 
 open scoped Matrix
 namespace SingleCopyGisin.PairPencil
@@ -29,7 +33,7 @@ theorem positive_rank_one_factor (a d : ℝ) (z : ℂ)
     · field_simp
     · field_simp
     · field_simp
-      rw [hA,mul_comm (d:ℂ) (a:ℂ),hD]
+      rw [pow_two,hA,mul_comm (d:ℂ) (a:ℂ),hD]
       rfl
   · have ha0 : a = 0 := by
       by_cases hn : a = 0

@@ -1,4 +1,9 @@
-import LocalAction
+module
+
+public import LocalAction
+
+@[expose] public section
+
 open scoped BigOperators
 namespace SingleCopyGisin
 open Aligned

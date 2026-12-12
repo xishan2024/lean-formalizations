@@ -1,6 +1,10 @@
-import RankSpectral
-import RankEq7Cost
-import RankEq7Embed
+module
+
+public import RankSpectral
+public import RankEq7Cost
+public import RankEq7Embed
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix ComplexOrder
@@ -54,7 +58,7 @@ theorem rank_two_support_indices (ψ : PureState d) (i : Fin n)
   have hS : S.card ≤ 2 := by
     have hcard : S.card = Fintype.card {j : Fin (d i) // gramEigenvalues ψ i j ≠ 0} := by
       exact (Fintype.card_subtype (fun j : Fin (d i) => gramEigenvalues ψ i j ≠ 0)).symm
-    simpa only [hcard] using hr
+    simpa only [hcard] using! hr
   have hd' : 2 ≤ (Finset.univ : Finset (Fin (d i))).card := by simpa using hd
   obtain ⟨T,hST,_,hT⟩ := Finset.exists_subsuperset_card_eq S.subset_univ hS hd'
   obtain ⟨a,b,hab,ht⟩ := Finset.card_eq_two.mp hT

@@ -1,6 +1,10 @@
-import FinishTaggedFit
-import ReorderPhysicalTriple
-import ReductionToRayAdvance
+module
+
+public import FinishTaggedFit
+public import ReorderPhysicalTriple
+public import ReductionToRayAdvance
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

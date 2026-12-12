@@ -1,4 +1,8 @@
-import Faithful
+module
+
+public import Faithful
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

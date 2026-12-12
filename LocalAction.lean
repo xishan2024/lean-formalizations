@@ -1,5 +1,9 @@
-import BasisTransfer
-import SignSupport
+module
+
+public import BasisTransfer
+public import SignSupport
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin
@@ -69,7 +73,7 @@ theorem act_liftTensor_intertwine (V : Fin n → Mat) (i : Fin n)
   funext j a b
   by_cases hj : j = i
   · subst j
-    simpa only [oneSite,if_pos rfl,mul] using congrFun (congrFun hMN a) b
+    simpa only [oneSite,ite_true,mul] using congrFun (congrFun hMN a) b
   · simp [oneSite,hj,Finset.sum_ite_eq,Finset.sum_ite_eq']
 
 theorem act_basis_sign_intertwine (V : (i : Fin n) → Basis 2) (i : Fin n)
@@ -154,7 +158,7 @@ theorem signInBasis_trace (V : Basis 2) :
     simpa using V.inner i i
   simp [Fin.sum_univ_two] at h
   simp [signInBasis, mul,Fin.sum_univ_two,adj,diagonal,sign]
-  linear_combination (h 0) - (h 1)
+  linear_combination h.1 - h.2
 
 #print axioms signInBasis_square
 #print axioms signInBasis_trace

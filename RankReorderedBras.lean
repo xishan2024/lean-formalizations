@@ -1,5 +1,9 @@
-import RankTailBras
-import Mathlib.Topology.MetricSpace.Pseudo.Pi
+module
+
+public import RankTailBras
+public import Mathlib.Topology.MetricSpace.Pseudo.Pi
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

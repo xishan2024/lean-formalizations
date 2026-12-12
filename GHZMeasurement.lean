@@ -1,6 +1,10 @@
-import SingleCopyGisin
-import AlgebraicGHZ
-import GHZFinite
+module
+
+public import SingleCopyGisin
+public import AlgebraicGHZ
+public import GHZFinite
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

@@ -1,5 +1,8 @@
+module
 
-import SingleCopyGisin
+public import SingleCopyGisin
+
+@[expose] public section
 
 namespace SingleCopyGisin
 section Coarsening

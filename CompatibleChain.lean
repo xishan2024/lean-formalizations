@@ -1,5 +1,9 @@
-import FiniteErrorCuts
-import RankCommonMenu
+module
+
+public import FiniteErrorCuts
+public import RankCommonMenu
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

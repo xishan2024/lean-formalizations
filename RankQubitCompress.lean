@@ -1,4 +1,8 @@
-import RankTwoSupport
+module
+
+public import RankTwoSupport
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

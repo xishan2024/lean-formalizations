@@ -1,4 +1,8 @@
-import PhysicalContinuationSeed
+module
+
+public import PhysicalContinuationSeed
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

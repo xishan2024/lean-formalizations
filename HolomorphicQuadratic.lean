@@ -1,5 +1,9 @@
-import DoubleRootDet
-import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+module
+
+public import DoubleRootDet
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 
@@ -20,11 +24,12 @@ theorem locally_split_quadratic
         a x*(r x)^2 + b x*r x + c x = 0 ∧
         a x*(s x)^2 + b x*s x + c x = 0 := by
   let δ (x : E) := b x ^ 2 - 4*a x*c x
-  have hδ : DifferentiableOn ℂ δ U := (hb.pow 2).sub (((differentiableOn_const (4:ℂ)).mul ha).mul hc)
+  have hδ : DifferentiableOn ℂ δ U := by
+    simpa only [δ,pow_two] using! (hb.mul hb).sub (((differentiableOn_const (4:ℂ)).mul ha).mul hc)
   let q : ℂ := δ x₀
   have hq : q ≠ 0 := hdisc
   let w (x : E) := δ x / q
-  have hw : DifferentiableOn ℂ w U := by simpa only [w, div_eq_mul_inv] using hδ.mul (differentiableOn_const q⁻¹)
+  have hw : DifferentiableOn ℂ w U := by simpa only [w, div_eq_mul_inv] using! hδ.mul (differentiableOn_const q⁻¹)
   have hw₀ : w x₀ ∈ Complex.slitPlane := by simp [w,q,hq,Complex.mem_slitPlane_iff]
   have hA : ∀ᶠ x in nhds x₀, a x ≠ 0 :=
     (ha.continuousOn.continuousAt (ho.mem_nhds hx₀)).eventually_mem (isOpen_ne.mem_nhds ha₀)
@@ -50,8 +55,8 @@ theorem locally_split_quadratic
   have hDen : DifferentiableOn ℂ (fun x => 2*a x) V := (differentiableOn_const _).mul (ha.mono hV)
   refine ⟨V,hV,Metric.isOpen_ball, (convex_ball x₀ ε).isPreconnected,
     Metric.mem_ball_self hε,r,s,?_,?_,?_⟩
-  · simpa only [r,div_eq_mul_inv] using (((hb.mono hV).neg).add hd).mul (hDen.inv hden)
-  · simpa only [s,div_eq_mul_inv] using (((hb.mono hV).neg).sub hd).mul (hDen.inv hden)
+  · simpa only [r,div_eq_mul_inv] using! (((hb.mono hV).neg).add hd).mul (hDen.inv hden)
+  · simpa only [s,div_eq_mul_inv] using! (((hb.mono hV).neg).sub hd).mul (hDen.inv hden)
   intro x hx
   have hdne : d x ≠ 0 := by
     intro hh
@@ -68,11 +73,11 @@ theorem locally_split_quadratic
   · change a x*((-b x + d x)/(2*a x))^2 + b x*((-b x+d x)/(2*a x))+c x = 0
     have Hd : d x ^ 2 = b x ^ 2 - 4*a x*c x := hd2 x
     field_simp [hVa x hx]
-    linear_combination 2 * a x ^ 2 * Hd
+    linear_combination Hd
   · change a x*((-b x - d x)/(2*a x))^2 + b x*((-b x-d x)/(2*a x))+c x = 0
     have Hd : d x ^ 2 = b x ^ 2 - 4*a x*c x := hd2 x
     field_simp [hVa x hx]
-    linear_combination 2 * a x ^ 2 * Hd
+    linear_combination Hd
 
 end SingleCopyGisin.PairPencil
 #print axioms SingleCopyGisin.PairPencil.locally_split_quadratic

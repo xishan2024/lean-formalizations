@@ -1,4 +1,8 @@
-import SingleCopyGisin
+module
+
+public import SingleCopyGisin
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

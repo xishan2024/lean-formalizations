@@ -1,7 +1,12 @@
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Convex.Caratheodory
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Convex.Caratheodory
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.Tactic
+
+@[expose] public section
+
 namespace SingleCopyGisin.FiniteModels
 open scoped BigOperators
 
@@ -56,7 +61,7 @@ theorem compact_mixture_tables {S T : Type} [TopologicalSpace S] [CompactSpace S
     have hchoose (j : J) : ∃ x, g x = z j := hU (Set.mem_range_self j)
     choose k hk using hchoose
     have hne : Nonempty S := by
-      by_contra! hno
+      by_contra hno
       have hJ0 : IsEmpty J := ⟨fun j => hno ⟨k j⟩⟩
       simpa using hsum
     let k₀ : S := Classical.choice hne
@@ -202,7 +207,7 @@ theorem compact_normalized_marginal_tables {X A J : Type} [Fintype X] [Fintype A
       refine ⟨fun xa => hB xa.1 xa.2, ?_⟩
       intro j
       cases j with
-      | inl x => simpa only [hNorm] using hN x
+      | inl x => simpa only [hNorm,rhs,Sum.elim_inl] using hN x
       | inr j => simp [rhs, hMarg, hM j]
     · rintro ⟨hB,h⟩
       refine ⟨fun x a => hB (x,a), fun x => ?_, fun j => ?_⟩

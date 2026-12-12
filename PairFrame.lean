@@ -1,6 +1,10 @@
-import ChainEvents
-import DirectedChain
-import RankCutDelete
+module
+
+public import ChainEvents
+public import DirectedChain
+public import RankCutDelete
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

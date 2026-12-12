@@ -1,4 +1,8 @@
-import RankRelabel
+module
+
+public import RankRelabel
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -46,7 +50,7 @@ private theorem reindex_left_restrict (D : I → Type) (S : Finset I) (i : I) (h
       fun j : Apart (⟨i,hi⟩ : S) => x ⟨j.val.val, fun E => j.property (Subtype.ext E)⟩ := by
   funext j
   obtain ⟨k,rfl⟩ := (leftEq S i hi).surjective j
-  rw [reindexConfig, Equiv.piCongrLeft_apply_apply]
+  erw [reindexConfig, Equiv.piCongrLeft_apply_apply]
   rfl
 
 private theorem restrict_join_left (D : I → Type) (S : Finset I) (i : I) (hi : i ∈ S)
@@ -74,7 +78,7 @@ private theorem restrict_join_right (D : I → Type) (S : Finset I) (i : I) (hi 
         (restrict (awayCut S i)ᶜ x) := by
   funext j
   obtain ⟨k,rfl⟩ := (rightEq S i hi).surjective j
-  rw [reindexConfig,Equiv.piCongrLeft_apply_apply]
+  erw [reindexConfig,Equiv.piCongrLeft_apply_apply]
   exact joinAt_other i a x k.val
 
 /-- Every non-singleton cut component whose left side contains the deleted

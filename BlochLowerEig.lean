@@ -1,4 +1,8 @@
-import ActualPencilOpen
+module
+
+public import ActualPencilOpen
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix
@@ -24,7 +28,6 @@ theorem lowerBloch_is_light (s : Fin 3 → ℝ) (hs : s ≠ 0) : traceLightCone 
   change (∑ j, (-(s j) / (2*blochRadius s))^2) = (1/2:ℝ)^2
   simp only [div_pow,neg_sq,← Finset.sum_div,← H]
   field_simp [hp.ne']
-  ring
 
 theorem exact_lower_bloch_projector (s : Fin 3 → ℝ) (hs : s ≠ 0) :
     ∃ u : Fin 2 → ℂ, ∀ i j, hermEntry (blochToHerm (lowerBloch s)) i j = u i * star (u j) :=
@@ -52,7 +55,7 @@ theorem lower_bloch_eigen_relation (r : ℝ) (s : Fin 3 → ℝ) (hs : s ≠ 0) 
     ring_nf <;>
     skip
   all_goals simp only [Complex.I_sq]
-  all_goals linear_combination (8*(t:ℂ)^3)*htC
+  all_goals linear_combination htC
 
 end SingleCopyGisin.PairPencil
 #print axioms SingleCopyGisin.PairPencil.lower_bloch_eigen_relation

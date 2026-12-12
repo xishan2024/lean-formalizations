@@ -1,4 +1,8 @@
-import ActualDoubleRoot
+module
+
+public import ActualDoubleRoot
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix
@@ -31,7 +35,7 @@ theorem pivotUnitary_unitary (t : ℂ) : (pivotUnitary t)ᴴ * pivotUnitary t = 
   fin_cases i <;> fin_cases j <;>
     simp only [Matrix.mul_apply,Matrix.conjTranspose_apply,Fin.sum_univ_two,pivotUnitary,
       Matrix.one_apply,Fin.zero_eta,Fin.mk_one,zero_ne_one,one_ne_zero,
-      if_pos,if_neg,star_div₀,hstar,star_one,star_neg,star_star] <;>
+      ite_true,ite_false,if_pos,if_neg,star_div₀,hstar,star_one,star_neg,star_star] <;>
     field_simp [hz]
   all_goals ring_nf at hh ⊢
   all_goals first | exact hh.symm | rfl

@@ -1,5 +1,9 @@
-import OrthogonalRootFrames
-import PencilOutputBasis
+module
+
+public import OrthogonalRootFrames
+public import PencilOutputBasis
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix
@@ -68,9 +72,12 @@ theorem unitary_sends_to_first (a : Fin 2 → ℂ) (hn : a ≠ 0) :
     ring
   obtain ⟨V, hV⟩ := orthogonal_normalized_root_frame A hA hG
   let U : Mat2 := fun i j => star (V.coef j i)
-  refine ⟨U, Matrix.mul_eq_one_comm.mpr ?_, (rootRayLength A 0 : ℂ), ?_,?_⟩
+  refine ⟨U, mul_eq_one_comm.mpr ?_, (rootRayLength A 0 : ℂ), ?_,?_⟩
   · ext i j
-    simpa [U,Matrix.mul_apply,Matrix.conjTranspose_apply,Matrix.one_apply] using V.inner i j
+    rw [Matrix.mul_apply,Matrix.one_apply]
+    change (∑ z, star (V.coef z i) * star (star (V.coef z j))) = _
+    simp only [star_star]
+    exact V.inner i j
   · exact_mod_cast (rootRayLength_pos A hA 0).ne'
   · intro i
     simpa [U,A] using hV i 0

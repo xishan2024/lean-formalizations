@@ -1,4 +1,8 @@
-import RankCutDelete
+module
+
+public import RankCutDelete
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -52,7 +56,7 @@ theorem Component.factor_left_singleton (c : Cut I) (Q : Component X A c)
           reindexConfig (fun j : (c.valᶜ : Finset I) => D j.val) e f := by
       funext j
       obtain ⟨k,rfl⟩ := e.surjective j
-      rw [reindexConfig, Equiv.piCongrLeft_apply_apply]
+      erw [reindexConfig, Equiv.piCongrLeft_apply_apply]
       exact joinAt_other i v f k
     unfold Component.prob
     rw [H X u x xRef,H A b a aRef,H₂ X u x,H₂ A b a]

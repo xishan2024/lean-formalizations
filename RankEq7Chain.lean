@@ -1,4 +1,8 @@
-import RankEq7Unit
+module
+
+public import RankEq7Unit
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

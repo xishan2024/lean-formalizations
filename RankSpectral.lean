@@ -1,7 +1,11 @@
-import RankSchmidt
-import RankSuppression
-import BasisTransfer
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import RankSchmidt
+public import RankSuppression
+public import BasisTransfer
+public import Mathlib.Analysis.Matrix.PosDef
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix ComplexOrder
@@ -88,9 +92,11 @@ theorem gram_local_schmidt (ψ : PureState d) (i : Fin n) (a b : Fin (d i)) :
       change star (U k a) * U j b * (A k j) = star (U k a) * A k j * U j b
       ring
     _ = _ := by
-      have H := congrFun (congrFun hA.star_mul_self_mul_eq_diagonal a) b
+      have hdiag := hA.conjStarAlgAut_star_eigenvectorUnitary
+      rw [Unitary.conjStarAlgAut_star_apply] at hdiag
+      have H := congrFun (congrFun hdiag a) b
       change (Uᴴ * A * U) a b = _ at H
-      simpa [Matrix.diagonal_apply,gramEigenvalues,hA] using H
+      simpa [Matrix.diagonal_apply,gramEigenvalues,hA] using! H
 
 theorem gram_rank_three_has_three_positive (ψ : PureState d) (i : Fin n)
     (h : 3 ≤ (gramMatrix ψ i).rank) :

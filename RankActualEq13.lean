@@ -1,4 +1,8 @@
-import RankPhysicalCrossed
+module
+
+public import RankPhysicalCrossed
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

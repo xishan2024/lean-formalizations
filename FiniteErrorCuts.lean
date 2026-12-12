@@ -1,4 +1,9 @@
-import SingleCopyGisin
+module
+
+public import SingleCopyGisin
+
+@[expose] public section
+
 namespace SingleCopyGisin
 open scoped BigOperators
 
@@ -14,7 +19,7 @@ theorem extend_approx_cut_table {T : Finset I} {a b : I} (ha : a ∈ T)
     ∀ c : Cut I, Splits c.val (insert b T) → next c ≤ E+ε := by
   intro c h
   rcases (splits_insert_iff ha).mp h with ho | hl
-  · exact (htransfer c).trans (add_le_add_right (hold c ho) ε)
+  · exact (htransfer c).trans (add_le_add_left (hold c ho) ε)
   · exact (hlocal c hl).trans (le_add_of_nonneg_left hE)
 
 /-- For a fixed event p, small per-cut estimates on all cuts contradict

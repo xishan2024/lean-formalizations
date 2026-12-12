@@ -1,4 +1,8 @@
-import RankContraction
+module
+
+public import RankContraction
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

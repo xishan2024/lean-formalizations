@@ -1,4 +1,8 @@
-import LocalBlochOpenness
+module
+
+public import LocalBlochOpenness
+
+@[expose] public section
 
 namespace SingleCopyGisin.QubitOpening
 open Filter
@@ -52,7 +56,7 @@ theorem jointly_open_rank_one_sources
     (continuous_fst.continuousAt.comp hf) (continuous_fst.continuousAt.comp hv)
     (fun j => ((continuous_apply j).comp continuous_snd).continuousAt.comp hf)
     (fun j => ((continuous_apply j).comp continuous_snd).continuousAt.comp hv)
-    (by simpa only [hf0] using hnull)
+    (by simpa only [hf0] using! hnull)
     (by simpa only [hf0] using htrans) W hW
   have hr' : ∀ᶠ z in nhds z₀, ∀ x, L z.1 (J z.1 x) = x := continuous_fst.continuousAt (x := z₀) hright
   filter_upwards [H,hr'] with z hz hR

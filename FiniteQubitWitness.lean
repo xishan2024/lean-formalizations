@@ -1,4 +1,8 @@
-import StageAssembly
+module
+
+public import StageAssembly
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

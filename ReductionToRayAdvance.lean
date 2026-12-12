@@ -1,8 +1,12 @@
-import RayPatchTerminal
-import RankAllDComplete
-import RankBipartite
-import RankProductNS2
-import RankForwardReduction
+module
+
+public import RayPatchTerminal
+public import RankAllDComplete
+public import RankBipartite
+public import RankProductNS2
+public import RankForwardReduction
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

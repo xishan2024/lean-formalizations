@@ -1,6 +1,10 @@
-import PhysicalBloch
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import PhysicalBloch
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix
@@ -67,8 +71,8 @@ theorem hermEntry_of_matrixToBloch (X : Mat2) (h : Xᴴ = X) :
 
 noncomputable def reducedBloch (K : Fin 2 → Fin 2 → Fin 2 → ℂ) : RealBloch →ₗ[ℝ] RealBloch where
   toFun z := matrixToBloch (reduceMatrix K (hermEntry (blochToHerm z)))
-  map_add' z w := by rw [hermEntry_bloch_add,reduceMatrix_add,matrixToBloch_add]
-  map_smul' r z := by rw [hermEntry_bloch_smul,reduceMatrix_smul,matrixToBloch_realMul,RingHom.id_apply]
+  map_add' z w := by erw [hermEntry_bloch_add,reduceMatrix_add,matrixToBloch_add]
+  map_smul' r z := by erw [hermEntry_bloch_smul,reduceMatrix_smul,matrixToBloch_realMul,RingHom.id_apply]
 
 theorem reducedBloch_injective (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
     (h : Function.Injective (reducedB K)) : Function.Injective (reducedBloch K) := by
@@ -77,7 +81,6 @@ theorem reducedBloch_injective (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
       (reduceMatrix K (hermEntry (blochToHerm y))) := by
     change matrixToBloch _ = matrixToBloch _ at hxy
     have hh := congrArg (fun z : RealBloch => (hermEntry (blochToHerm z) : Mat2)) hxy
-    dsimp only at hh
     rwa [hermEntry_of_matrixToBloch _ (reduced_matrix_hermitian K _ (hermEntry_isHermitian _)),
       hermEntry_of_matrixToBloch _ (reduced_matrix_hermitian K _ (hermEntry_isHermitian _))] at hh
   have G := (hermitianInjective_reduce_iff K).mpr h _ _ (hermEntry_isHermitian _) (hermEntry_isHermitian _) H

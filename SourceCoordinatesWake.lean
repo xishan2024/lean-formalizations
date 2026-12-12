@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
-import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 
@@ -371,8 +375,9 @@ open Matrix
 
 theorem hermEntry_isHermitian (X : Herm2) : (hermEntry X)ᴴ = hermEntry X := by
   funext i j
+  change star (hermEntry X j i) = hermEntry X i j
   fin_cases i <;> fin_cases j <;>
-    norm_num [Matrix.conjTranspose_apply, hermEntry, Complex.conj_ofReal]
+    norm_num [hermEntry]
 
 theorem hermEntry_injective : Function.Injective hermEntry := by
   rintro ⟨a,b,c⟩ ⟨d,e,f⟩ h
@@ -414,7 +419,7 @@ theorem hermitianInjective_changePencil (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
   have hr' : Nᴴ * Pᴴ = 1 := by
     simpa only [Matrix.conjTranspose_mul, Matrix.conjTranspose_one] using
       congrArg Matrix.conjTranspose hr
-  have rec (X : Mat2) : P * (N * X * Nᴴ) * Pᴴ = X := by
+  have recover (X : Mat2) : P * (N * X * Nᴴ) * Pᴴ = X := by
     calc
       _ = (P * N) * X * (Nᴴ * Pᴴ) := by simp only [mul_assoc]
       _ = X := by rw [hr,hr',one_mul,mul_one]
@@ -422,12 +427,12 @@ theorem hermitianInjective_changePencil (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
   · intro h X Y hX hY hxy
     have h' : reduceMatrix (changePencil K P) (N * X * Nᴴ) =
         reduceMatrix (changePencil K P) (N * Y * Nᴴ) := by
-      simpa only [reduceMatrix_changePencil, rec] using hxy
+      simpa only [reduceMatrix_changePencil, recover] using hxy
     have E := h _ _ (congruence_hermitian N X hX) (congruence_hermitian N Y hY) h'
     calc
-      X = P * (N * X * Nᴴ) * Pᴴ := (rec X).symm
+      X = P * (N * X * Nᴴ) * Pᴴ := (recover X).symm
       _ = P * (N * Y * Nᴴ) * Pᴴ := by rw [E]
-      _ = Y := rec Y
+      _ = Y := recover Y
   · intro h X Y hX hY hxy
     apply congruence_injective_of_left_inverse P N hl
     exact h _ _ (congruence_hermitian P X hX) (congruence_hermitian P Y hY)

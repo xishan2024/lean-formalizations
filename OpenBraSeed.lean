@@ -1,4 +1,8 @@
-import TaggedSpectatorCoordinates
+module
+
+public import TaggedSpectatorCoordinates
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

@@ -1,5 +1,10 @@
-import RankBorn
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+module
+
+public import RankBorn
+public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+
+@[expose] public section
+
 open scoped BigOperators Matrix
 
 namespace SingleCopyGisin
@@ -57,9 +62,13 @@ theorem rank_basis_row_inner (V : Basis k) (a b : Fin k) :
   let M : Matrix (Fin k) (Fin k) ℂ := V.coef
   have h : Mᴴ * M = 1 := by
     ext i j
-    simpa [M,Matrix.mul_apply,Matrix.one_apply,Matrix.conjTranspose_apply] using V.inner i j
-  have hh : M * Mᴴ = 1 := Matrix.mul_eq_one_comm.mp h
-  simpa [M,Matrix.mul_apply,Matrix.one_apply,Matrix.conjTranspose_apply] using congrFun (congrFun hh a) b
+    rw [Matrix.mul_apply,Matrix.one_apply]
+    simp only [Matrix.conjTranspose_apply]
+    exact V.inner i j
+  have hh : M * Mᴴ = 1 := mul_eq_one_comm.mp h
+  have hrow := congrArg (fun N : Matrix (Fin k) (Fin k) ℂ => N a b) hh
+  simp only [Matrix.mul_apply,Matrix.one_apply,Matrix.conjTranspose_apply] at hrow
+  exact hrow
 
 variable {n : ℕ} {d : Fin n → ℕ}
 

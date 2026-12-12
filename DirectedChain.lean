@@ -1,5 +1,9 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin
@@ -47,7 +51,7 @@ theorem ghz_directed_chain (b a : ℕ → ℝ) (m : ℕ)
   calc
     b 0 ≤ ∑ k ∈ Finset.range (m+2), f k := by
       rw [show m+2 = (m+1)+1 by omega, Finset.sum_range_succ]
-      exact (hprefix (m+1)).trans (add_le_add_left hlast _)
+      exact (hprefix (m+1)).trans (add_le_add_right hlast _)
     _ ≤ _ := by
       apply Finset.sum_le_sum
       intro k _

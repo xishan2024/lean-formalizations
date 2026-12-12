@@ -1,5 +1,9 @@
-import OrientedChartFromRaw
-import TaggedSpectatorCoordinates
+module
+
+public import OrientedChartFromRaw
+public import TaggedSpectatorCoordinates
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open PairPencil
@@ -32,7 +36,7 @@ theorem taggedPair_from_raw {n r : ℕ} (e : Fin (3+r) ≃ Fin n) (ψ : QubitSta
   calc
     _ = pencilContract (F.triplePencil ψ (sourceSite e))
         (fun t => star ((x (sourceSite e)).coef t 1)) a b := by
-      rw [← F.pairAmplitude_eq_pencil,hF]
+      erw [← F.pairAmplitude_eq_pencil,hF]
     _ = _ := by
       rw [show F.triplePencil ψ (sourceSite e) =
         fun k a b => C * actualThreePencil e ψ η k a b from taggedTriplePencil_scale e ψ x η c hct]

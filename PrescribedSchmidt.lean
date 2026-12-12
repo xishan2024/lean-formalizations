@@ -1,4 +1,8 @@
-import OutsidePairBridge
+module
+
+public import OutsidePairBridge
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix

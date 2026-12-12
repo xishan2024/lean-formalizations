@@ -1,4 +1,8 @@
-import OpenReducedPencil
+module
+
+public import OpenReducedPencil
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open PairPencil SingleCopyGisin.QubitOpening

@@ -1,4 +1,8 @@
-import RankSingleton
+module
+
+public import RankSingleton
+
+@[expose] public section
 
 namespace SingleCopyGisin.HighRank
 open scoped BigOperators

@@ -1,7 +1,10 @@
+module
 
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 namespace SingleCopyGisin.GHZ
 open scoped BigOperators

@@ -1,5 +1,9 @@
-import RankPhysicalOverlap
-import RankEq7Menu
+module
+
+public import RankPhysicalOverlap
+public import RankEq7Menu
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

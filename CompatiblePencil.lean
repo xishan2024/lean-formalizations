@@ -1,6 +1,10 @@
-import SourceCoordinatesWake
-import HolomorphicPair
-import PencilGlobal
+module
+
+public import SourceCoordinatesWake
+public import HolomorphicPair
+public import PencilGlobal
+
+@[expose] public section
 
 open scoped BigOperators Matrix
 namespace SingleCopyGisin.PairPencil

@@ -1,5 +1,9 @@
-import RankAllDAlign
-import PencilOutputBasis
+module
+
+public import RankAllDAlign
+public import PencilOutputBasis
+
+@[expose] public section
 
 open scoped BigOperators Matrix
 namespace SingleCopyGisin
@@ -39,7 +43,7 @@ theorem PairD.rotated_pair_zero {n : ℕ} {ψ : PureState (fun _ : Fin n => 2)}
   have he := mul_right_cancel₀ hne hh
   have hinj : Function.Injective sign := by
     intro u v hv
-    fin_cases u <;> fin_cases v <;> norm_num [sign] at hv ⊢
+    fin_cases u <;> fin_cases v <;> first | rfl | norm_num [sign] at hv
   exact hz (hinj he)
 
 theorem basisAdj_unit (V : Basis 2) : (Matrix.of (adj V.coef))ᴴ * (Matrix.of (adj V.coef)) = 1 := by

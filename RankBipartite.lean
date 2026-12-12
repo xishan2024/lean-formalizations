@@ -1,4 +1,8 @@
-import RankTwoPositive
+module
+
+public import RankTwoPositive
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank

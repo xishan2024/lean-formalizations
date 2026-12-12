@@ -1,4 +1,8 @@
-import RankEq7Hidden
+module
+
+public import RankEq7Hidden
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank
@@ -35,7 +39,7 @@ theorem eq7_finite_chain_tests {k : ℕ} (p : Fin k → ℝ) (a b : Fin k) (hab 
   have hDiff : (R 0).2 ≠ (R N).2 := by simpa [hR₀,hRN,schmidtEndpoint] using hab.symm
   have hB := eq7_hidden_bound_actual_cost w hw A (fun j => (R j).1) R p id N hSame hDiff
     (fun _ => rfl) (fun j hj v hv => hT _ (mem_chainTests R j hj v hv))
-  exact (by simpa only [hR₀] using hB.trans hcost.le)
+  exact (by simpa only [hR₀] using! hB.trans hcost.le)
 
 theorem eq7_finite_tests_all_nonleading {k : ℕ} (p : Fin k → ℝ) (a : Fin k) (ε : ℝ)
     (hε : 0 < ε) (hle : ∀ j, p j ≤ p a) (h₀ : ∀ j, 0 ≤ p j) :

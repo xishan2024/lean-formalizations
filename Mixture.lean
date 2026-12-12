@@ -1,5 +1,9 @@
-import SingleCopyGisin
-import DirectedChain
+module
+
+public import SingleCopyGisin
+public import DirectedChain
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

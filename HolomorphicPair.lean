@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
-import Mathlib.Analysis.Calculus.FDeriv.Comp
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.FDeriv.RestrictScalars
+public import Mathlib.Analysis.Calculus.FDeriv.Comp
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Filter
@@ -51,7 +55,6 @@ theorem holomorphic_orthogonal_coordinates_constant
     simpa [h] using horth z hz
   have hconj (z : E) (hz : z ∈ U) : -(g z)⁻¹ = star (f z) := by
     field_simp [hgn z hz]
-    change -1 = star (f z) * g z
     linear_combination -(horth z hz)
   have hdiff z (hz : z ∈ U) : fderiv ℂ f z = 0 := by
     apply fderiv_zero_of_holomorphic_conjugate f (fun w => -(g w)⁻¹) z
@@ -105,7 +108,7 @@ theorem holomorphic_two_roots
     intro x hx
     have hlog := (Complex.differentiableAt_log hx.2).comp x (hv x)
     exact ((differentiableAt_const j).mul
-      (Complex.differentiable_exp.differentiableAt.comp x (by simpa only [div_eq_mul_inv] using hlog.mul_const ((2:ℂ)⁻¹)))).differentiableWithinAt
+      (Complex.differentiable_exp.differentiableAt.comp x (by simpa only [div_eq_mul_inv] using! hlog.mul_const ((2:ℂ)⁻¹)))).differentiableWithinAt
   have hqD (x : E) (hx : x ∈ U) : (q x)^2 = D x := by
     have hn : v x ≠ 0 := Complex.slitPlane_ne_zero hx.2
     dsimp [q]
@@ -117,9 +120,9 @@ theorem holomorphic_two_roots
   let s x := (-b x-q x)/(2*a x)
   have hd (x : E) (hx : x ∈ U) : 2*a x ≠ 0 := mul_ne_zero (by norm_num) hx.1
   refine ⟨U,r,s,hU,hx₀,?_,?_,?_⟩
-  · simpa only [r,div_eq_mul_inv] using ((hb.differentiableOn.neg.add hq).mul
+  · simpa only [r,div_eq_mul_inv] using! ((hb.differentiableOn.neg.add hq).mul
       (((differentiableOn_const (2:ℂ)).mul ha.differentiableOn).inv hd))
-  · simpa only [s,div_eq_mul_inv] using ((hb.differentiableOn.neg.sub hq).mul
+  · simpa only [s,div_eq_mul_inv] using! ((hb.differentiableOn.neg.sub hq).mul
       (((differentiableOn_const (2:ℂ)).mul ha.differentiableOn).inv hd))
   · intro x hx
     refine ⟨?_,?_,?_⟩
@@ -132,12 +135,12 @@ theorem holomorphic_two_roots
       have hA : a x ≠ 0 := hx.1
       have hD' : q x^2 = b x ^ 2 - 4*a x*c x := hqD x hx
       field_simp [hA]
-      linear_combination (2 * (a x)^2)*hD'
+      linear_combination hD'
     · change a x*((-b x-q x)/(2*a x))^2+b x*((-b x-q x)/(2*a x))+c x = 0
       have hA : a x ≠ 0 := hx.1
       have hD' : q x^2 = b x ^ 2 - 4*a x*c x := hqD x hx
       field_simp [hA]
-      linear_combination (2 * (a x)^2)*hD'
+      linear_combination hD'
 
 #print axioms holomorphic_two_roots
 
@@ -154,8 +157,8 @@ theorem rank_one_root_factor_chart
     ∃ f g : E → ℂ, DifferentiableOn ℂ f U ∧ DifferentiableOn ℂ g U ∧
       ∀ x ∈ U, b x=a x*g x ∧ c x=a x*f x ∧ d x=a x*f x*g x := by
   refine ⟨fun x => c x/a x,fun x => b x/a x,?_,?_,?_⟩
-  · simpa only [div_eq_mul_inv] using hc.mul (ha.inv hn)
-  · simpa only [div_eq_mul_inv] using hb.mul (ha.inv hn)
+  · simpa only [div_eq_mul_inv] using! hc.mul (ha.inv hn)
+  · simpa only [div_eq_mul_inv] using! hb.mul (ha.inv hn)
   intro x hx
   have hax := hn x hx
   refine ⟨?_,?_,?_⟩

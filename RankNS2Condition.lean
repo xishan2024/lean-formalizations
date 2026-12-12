@@ -1,5 +1,9 @@
-import RankRemainder
-import Coarsening
+module
+
+public import RankRemainder
+public import Coarsening
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

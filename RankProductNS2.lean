@@ -1,4 +1,8 @@
-import RankProductBorn
+module
+
+public import RankProductBorn
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

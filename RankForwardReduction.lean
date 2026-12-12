@@ -1,6 +1,10 @@
-import RankHighComplete
-import RankQubitCompress
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import RankHighComplete
+public import RankQubitCompress
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

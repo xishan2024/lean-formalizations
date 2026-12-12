@@ -1,4 +1,8 @@
-import RankConditionCut
+module
+
+public import RankConditionCut
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -9,7 +13,7 @@ def flipCut (c : Cut I) : Cut I :=
   ⟨c.valᶜ, Finset.nonempty_iff_ne_empty.mpr (by simpa using c.property.2),
     by simpa using c.property.1.ne_empty⟩
 
-private def castCutBox {S T : Finset I} (h : S = T)
+def castCutBox {S T : Finset I} (h : S = T)
     (q : Box (fun j : S => X j.val) (fun j : S => A j.val)) :
     Box (fun j : T => X j.val) (fun j : T => A j.val) := h ▸ q
 
@@ -26,7 +30,7 @@ def Component.flip {c : Cut I} (q : Component X A c) : Component X A (flipCut c)
 theorem Component.flip_prob {c : Cut I} (q : Component X A c) (x : Config X) (a : Config A) :
     q.flip.prob x a = q.prob x a := by
   unfold Component.prob Component.flip
-  rw [castCutBox_prob,mul_comm]
+  erw [castCutBox_prob,mul_comm]
   rfl
 
 private def remainingEqRight (S : Finset I) (i : I) (hi : i ∈ S)
@@ -58,7 +62,7 @@ theorem conditioned_component_left_singleton (c : Cut I) (q : Component X A c)
         reindexConfig (fun j : (c.valᶜ : Finset I) => D j.val) e f := by
     funext j
     obtain ⟨k,rfl⟩ := e.surjective j
-    rw [reindexConfig, Equiv.piCongrLeft_apply_apply]
+    erw [reindexConfig, Equiv.piCongrLeft_apply_apply]
     exact joinAt_other i v f k
   unfold Component.prob
   rw [H X u x xRef,H A b a aRef,H₂ X u x,H₂ A b a]

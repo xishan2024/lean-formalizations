@@ -1,4 +1,8 @@
-import QubitSchmidt
+module
+
+public import QubitSchmidt
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

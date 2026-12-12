@@ -1,6 +1,10 @@
-import ActualPencilOpen
-import JointBlochFibre
-import Mathlib.Topology.Instances.Matrix
+module
+
+public import ActualPencilOpen
+public import JointBlochFibre
+public import Mathlib.Topology.Instances.Matrix
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix Filter
@@ -19,8 +23,8 @@ theorem continuous_blochFin : Continuous blochFin := by
   apply continuous_pi
   intro i
   refine Fin.cases ?_ (fun j => ?_) i
-  · simpa only [blochFin,LinearEquiv.coe_mk,Fin.cons_zero] using (continuous_fst : Continuous (Prod.fst : RealBloch → ℝ))
-  · simpa only [blochFin,LinearEquiv.coe_mk,Fin.cons_succ] using (continuous_apply j).comp
+  · simpa only [blochFin,LinearEquiv.coe_mk,Fin.cons_zero] using! (continuous_fst : Continuous (Prod.fst : RealBloch → ℝ))
+  · simpa only [blochFin,LinearEquiv.coe_mk,Fin.cons_succ] using! (continuous_apply j).comp
       (continuous_snd : Continuous (Prod.snd : RealBloch → Fin 3 → ℝ))
 
 theorem continuous_blochFin_symm : Continuous blochFin.symm := by
@@ -32,7 +36,7 @@ noncomputable def blochMat (K : Fin 2 → Fin 2 → Fin 2 → ℂ) : Matrix (Fin
 theorem continuous_blochMat : Continuous blochMat := by
   apply continuous_matrix
   intro i j
-  let x := blochFin.symm (fun l => if l=j then 1 else 0)
+  let x := blochFin.symm (Pi.single j (1:ℝ))
   simp only [blochMat,LinearMap.toMatrix'_apply,LinearMap.comp_apply,LinearEquiv.coe_coe]
   change Continuous (fun K => blochFin (reducedBloch K x) i)
   have C : Continuous (fun K => reducedBloch K x) := by
@@ -119,7 +123,7 @@ theorem inverse_near_pencil {E : Type*} [TopologicalSpace E]
       ((continuous_fst.matrix_elem i j).mul ((continuous_apply j).comp continuous_snd))
   have V := H.continuousAt.comp (h₁.prodMk h₂)
   have R := continuous_blochFin_symm.continuousAt.comp V
-  simpa only [inverseReducedBloch,LinearMap.comp_apply,LinearEquiv.coe_coe,Matrix.toLin'_apply] using R
+  simpa only [inverseReducedBloch,LinearMap.comp_apply,LinearEquiv.coe_coe,Matrix.toLin'_apply] using! R
 
 end SingleCopyGisin.PairPencil
 #print axioms SingleCopyGisin.PairPencil.inverse_near_pencil

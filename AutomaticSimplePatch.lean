@@ -1,5 +1,9 @@
-import CompatiblePencil
-import SimpleRootIndependence
+module
+
+public import CompatiblePencil
+public import SimpleRootIndependence
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix
@@ -70,13 +74,13 @@ theorem singular_simple_root_patch_actual
   have bg (j : Fin 2) (x : E) (hx : x ∈ U) : gram (B x) j j ≠ 0 :=
     determinant_nonzero_gram_diagonal _ (hin x hx).2 j
   have hf : DifferentiableOn ℂ f U := by
-    simpa only [f,div_eq_mul_inv] using (hdR 1 0).mul ((hdR 0 0).inv (fun x hx => (hpiv x hx).1))
+    simpa only [f,div_eq_mul_inv] using! (hdR 1 0).mul ((hdR 0 0).inv (fun x hx => (hpiv x hx).1))
   have hg : DifferentiableOn ℂ g U := by
-    simpa only [g,div_eq_mul_inv] using (hdS 1 0).mul ((hdS 0 0).inv (fun x hx => (hpiv x hx).2))
+    simpa only [g,div_eq_mul_inv] using! (hdS 1 0).mul ((hdS 0 0).inv (fun x hx => (hpiv x hx).2))
   have hb : DifferentiableOn ℂ b U := by
-    simpa only [b,div_eq_mul_inv] using (hdR 0 1).mul ((hdR 0 0).inv (fun x hx => (hpiv x hx).1))
+    simpa only [b,div_eq_mul_inv] using! (hdR 0 1).mul ((hdR 0 0).inv (fun x hx => (hpiv x hx).1))
   have hd : DifferentiableOn ℂ d U := by
-    simpa only [d,div_eq_mul_inv] using (hdS 0 1).mul ((hdS 0 0).inv (fun x hx => (hpiv x hx).2))
+    simpa only [d,div_eq_mul_inv] using! (hdS 0 1).mul ((hdS 0 0).inv (fun x hx => (hpiv x hx).2))
   have hconst := singular_patch_fixed_factor_frames U ho hc K r s f g b d c hf hg hb hd
     hprod hsep (fun x hx => (hin x hx).1) (fun x hx => (hin x hx).2) hn
     (fun x hx j => ag j x hx) (fun x hx j => bg j x hx) hsing hx₀

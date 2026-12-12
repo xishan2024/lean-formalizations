@@ -1,4 +1,8 @@
-import OrthogonalRootFrames
+module
+
+public import OrthogonalRootFrames
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

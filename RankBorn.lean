@@ -1,4 +1,8 @@
-import RankNormalize
+module
+
+public import RankNormalize
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -65,8 +69,9 @@ theorem born_eq_weight_mul_normalizedContraction (ψ : PureState d) (i : Fin n)
   change ‖F‖^2 = contractionWeight ψ i x * ‖_‖^2
   rw [hsum]
   simp only [norm_div,Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (Real.sqrt_nonneg _),
-    div_pow,Real.sq_sqrt h.le]
-  field_simp [h.ne']
+    div_pow]
+  rw [Real.sq_sqrt (show 0 ≤ contractionWeight ψ i x from h.le)]
+  field_simp [show contractionWeight ψ i x ≠ 0 from h.ne']
 
 end SingleCopyGisin
 #print axioms SingleCopyGisin.born_eq_weight_mul_normalizedContraction

@@ -1,4 +1,8 @@
-import RankEq7Equal
+module
+
+public import RankEq7Equal
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank
@@ -31,7 +35,7 @@ theorem eq7_one_step_hidden {X : Type*}
     · simp [hj,eq_comm]
     · simp [hj]
   rw [B] at A
-  exact A.trans (add_le_add_left (Finset.sum_le_sum fun b hb => H b (Finset.ne_of_mem_erase hb)) _)
+  exact A.trans (add_le_add_right (Finset.sum_le_sum fun b hb => H b (Finset.ne_of_mem_erase hb)) _)
 
 /-- The bound is on the whole nonleading outcome, not merely a comparison
 to the leading one. The initial and final events are disjoint because they

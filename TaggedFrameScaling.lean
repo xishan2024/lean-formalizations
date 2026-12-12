@@ -1,4 +1,8 @@
-import RayPatchAssembly
+module
+
+public import RayPatchAssembly
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix
@@ -26,9 +30,10 @@ theorem taggedFrame_equiv_ray_scale {a b : Fin n} (hab : a ≠ b)
     field_simp [hd i] <;> ring
   have hSpect (q : Fin n → Fin 2) : F.spectatorProd q = scalar * G.spectatorProd q := by
     rw [F.spectatorProd_eq,G.spectatorProd_eq]
-    have h (i : F.Spectators) := spect i (q i.val)
-    simp_rw [h,Finset.prod_mul_distrib]
-    rfl
+    change (∏ i : OutsideQubits a b, F.spectatorBras i (q i.val)) =
+      (∏ i : OutsideQubits a b, ratio i) * ∏ i : OutsideQubits a b, G.spectatorBras i (q i.val)
+    rw [← Finset.prod_mul_distrib]
+    exact Finset.prod_congr rfl fun i _ => spect i (q i.val)
   refine ⟨scalar,hn,fun U V s t => ?_⟩
   change F.pairAmplitude ψ U V s t = scalar * G.pairAmplitude ψ U V s t
   unfold PairFrame.pairAmplitude

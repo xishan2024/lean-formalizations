@@ -1,4 +1,8 @@
-import RankHighComplete
+module
+
+public import RankHighComplete
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank

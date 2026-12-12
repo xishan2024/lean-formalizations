@@ -1,7 +1,11 @@
-import Eq7Target
-import StageAssembly
-import BasisTransfer
-import RankAllDAlign
+module
+
+public import Eq7Target
+public import StageAssembly
+public import BasisTransfer
+public import RankAllDAlign
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -211,7 +215,7 @@ theorem comparison_path (W : Basis 2) (b : Fin 2) (ε : ℝ) (hε : 0 < ε) :
     change (V.Event N).Matches (F.event S.left (basisComp S.right U) b) at H
     rwa [basisComp_relative_qubit] at H
   · simpa only [show ∀ j, V.nextMismatch P j = (R j).cost S.weight (R (j+1)) from
-        S.path_cost _ _] using hc
+        S.path_cost _ _] using! hc
 
 def rotatedEvent : OpenEvent (I := I) (fun _ => Basis 2) (fun _ => Fin 2) :=
   ⟨F.second,F.inputAt S.left S.right,F.outcomeAt 1 1⟩

@@ -1,5 +1,9 @@
+module
 
-import Coarsening
+public import Coarsening
+
+@[expose] public section
+
 namespace SingleCopyGisin
 open scoped BigOperators
 

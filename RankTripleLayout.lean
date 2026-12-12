@@ -1,4 +1,8 @@
-import RankReorderedBras
+module
+
+public import RankReorderedBras
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

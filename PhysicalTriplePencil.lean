@@ -1,5 +1,9 @@
-import PrescribedSchmidt
-import ActualPencilOpen
+module
+
+public import PrescribedSchmidt
+public import ActualPencilOpen
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix
@@ -117,7 +121,7 @@ theorem braNorm_pos (u : Fin 2 → ℂ) (hu : u ≠ 0) : 0 < braNorm u := by
   have h1 : ‖u 1‖ = 0 := by nlinarith
   exact hu (by funext i; fin_cases i; exact norm_eq_zero.mp h0; exact norm_eq_zero.mp h1)
 
-private theorem normed_bra_dual_unit (u : Fin 2 → ℂ) (hu : u ≠ 0) :
+theorem normed_bra_dual_unit (u : Fin 2 → ℂ) (hu : u ≠ 0) :
     ‖star (u 0) / (braNorm u : ℂ)‖^2 + ‖star (u 1) / (braNorm u : ℂ)‖^2 = 1 := by
   have hp := braNorm_pos u hu
   simp only [norm_div,norm_star,div_pow,← add_div,Complex.norm_real,Real.norm_of_nonneg hp.le]

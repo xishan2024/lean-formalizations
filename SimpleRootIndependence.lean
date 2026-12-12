@@ -1,4 +1,8 @@
-import DoubleRootDet
+module
+
+public import DoubleRootDet
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix

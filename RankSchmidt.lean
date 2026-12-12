@@ -1,4 +1,8 @@
-import RankBorn
+module
+
+public import RankBorn
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

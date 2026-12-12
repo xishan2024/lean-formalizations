@@ -1,5 +1,10 @@
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Tactic
+
+@[expose] public section
+
 open scoped BigOperators
 namespace SingleCopyGisin
 section UnequalChart
@@ -13,7 +18,7 @@ theorem chart_cost_zero (p q : ℝ) (hq : q ≠ 0) (z : ℂ) :
   have hq' : (q : ℂ) ≠ 0 := by exact_mod_cast hq
   have h : (p : ℂ)*z - (q : ℂ)*((p/q : ℝ)*z) = 0 := by
     push_cast
-    field_simp [hq']
+    field_simp [hq'] <;> ring
   unfold chartCost
   rw [h, norm_zero, zero_pow (by decide : (2:ℕ) ≠ 0), zero_div]
 
@@ -27,7 +32,7 @@ theorem chart_path_finite_target (p q : ℝ) (hq : 0 < q) (hp : q < p)
   have ha : 0 ≤ q/p := by positivity
   have ha1 : q/p < 1 := (div_lt_one hp0).mpr hp
   have ht : Tendsto (fun n : ℕ => (((q/p : ℝ)^n : ℝ) : ℂ)*z) atTop (nhds 0) := by
-    simpa only [Complex.ofReal_zero, zero_mul] using
+    simpa only [Complex.ofReal_zero, zero_mul, Function.comp_apply] using
       ((Complex.continuous_ofReal.continuousAt.tendsto.comp
         (tendsto_pow_atTop_nhds_zero_of_lt_one ha ha1)).mul_const z)
   have hc : ContinuousAt (chartCost p q 0) 0 := by
@@ -53,7 +58,6 @@ theorem chart_path_finite_target (p q : ℝ) (hq : 0 < q) (hp : q < p)
       have hp' : (p : ℂ) ≠ 0 := by exact_mod_cast hp0.ne'
       have hq' : (q : ℂ) ≠ 0 := by exact_mod_cast hq.ne'
       field_simp [hp',hq']
-      ring
     rw [hz]
     exact chart_cost_zero p q hq.ne' _
 

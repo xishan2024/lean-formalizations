@@ -1,4 +1,8 @@
-import ContinuousBraLift
+module
+
+public import ContinuousBraLift
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix SingleCopyGisin.QubitOpening Filter
@@ -84,7 +88,7 @@ theorem targetBloch_lower_projector (s : ℝ) (u : Fin 2 → ℂ) (hu : u ≠ 0)
     lowerBloch (targetBlochVector s u) = ((2*(braBloch u).1)⁻¹ : ℝ) • braBloch u := by
   let z := braBloch u
   have hR := targetBlochVector_radius s u hu hs
-  have hZ := (braBloch_trace_pos u hu).ne'
+  have hZ : z.1 ≠ 0 := (braBloch_trace_pos u hu).ne'
   apply Prod.ext
   · change (1:ℝ)/2 = (2*z.1)⁻¹*z.1
     field_simp [hZ]

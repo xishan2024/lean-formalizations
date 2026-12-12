@@ -1,4 +1,8 @@
-import RefitPhysicalChart
+module
+
+public import RefitPhysicalChart
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

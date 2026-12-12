@@ -1,5 +1,8 @@
+module
 
-import Conditioning
+public import Conditioning
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

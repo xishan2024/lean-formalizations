@@ -1,4 +1,8 @@
-import SingleCopyGisin
+module
+
+public import SingleCopyGisin
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -116,13 +120,13 @@ theorem conditioned_total_eq (q : Box X A) (i : I) (x₀ : X i) (a₀ : A i)
       ∑ a, conditionedProb q i x₀ a₀ y a := by
   classical
   let S : Finset (Apart i) := ∅
-  let b : (j : S) → A j := fun j => False.elim (Finset.not_mem_empty j.val j.2)
+  let b : (j : S) → A j := fun j => False.elim (Finset.notMem_empty j.val j.2)
   have hab (a : (j : Apart i) → A j) : restrict S a = b := by
     funext j
-    exact False.elim (Finset.not_mem_empty j.val j.2)
+    exact False.elim (Finset.notMem_empty j.val j.2)
   have hxy : restrict S x = restrict S y := by
     funext j
-    exact False.elim (Finset.not_mem_empty j.val j.2)
+    exact False.elim (Finset.notMem_empty j.val j.2)
   simpa only [hab, if_true] using conditioned_prob_nonsignalling q i x₀ a₀ S x y b hxy
 
 noncomputable def conditionedWeight (q : Box X A) (i : I) (x₀ : X i) (a₀ : A i)

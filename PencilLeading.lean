@@ -1,5 +1,9 @@
-import ActualSimpleRoot
-import ActualPencilOpen
+module
+
+public import ActualSimpleRoot
+public import ActualPencilOpen
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix

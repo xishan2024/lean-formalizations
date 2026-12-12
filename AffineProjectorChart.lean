@@ -1,4 +1,8 @@
-import AffineBlochGood
+module
+
+public import AffineBlochGood
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix BigOperators
@@ -23,12 +27,12 @@ theorem affineProjector_chart (z : ℂ) :
     fin_cases j
     · change (1 * star z).re =
         ((1+Complex.normSq z)/2)*(2*z.re/(1+z.re^2+(-z.im)^2))
-      simp only [one_mul,Complex.conj_re,Complex.conj_im,Complex.normSq_apply,neg_sq]
+      simp only [one_mul,Complex.star_def,Complex.conj_re,Complex.conj_im,Complex.normSq_apply,neg_sq]
       field_simp [hden,hden']
       ring
     · change (1 * star z).im =
         ((1+Complex.normSq z)/2)*(2*(-z.im)/(1+z.re^2+(-z.im)^2))
-      simp only [one_mul,Complex.conj_re,Complex.conj_im,Complex.normSq_apply,neg_sq]
+      simp only [one_mul,Complex.star_def,Complex.conj_re,Complex.conj_im,Complex.normSq_apply,neg_sq]
       field_simp [hden,hden']
       ring
     · change ((affineProjector z 0 0).re - (affineProjector z 1 1).re)/2 =

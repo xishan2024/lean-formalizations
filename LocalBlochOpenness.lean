@@ -1,4 +1,8 @@
-import QubitOpening
+module
+
+public import QubitOpening
+
+@[expose] public section
 
 namespace SingleCopyGisin.QubitOpening
 open scoped BigOperators
@@ -43,7 +47,7 @@ theorem exists_nearby_physical_source_for_output
     (continuous_fst.comp hfc).continuousAt continuousAt_const
     (fun j => ((continuous_apply j).comp (continuous_snd.comp hfc)).continuousAt)
     (fun _ => continuousAt_const)
-    (by simpa only [hf0] using hnull) (by simpa only [hf0] using hv) W hW
+    (by simpa only [hf0] using! hnull) (by simpa only [hf0] using! hv) W hW
   filter_upwards [hR] with y Hy
   obtain ⟨t,ht,hEq⟩ := Hy
   refine ⟨F (y,t), ht.1,ht.2,hEq,?_⟩

@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Normed.Module.Multilinear.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Normed.Module.Multilinear.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators

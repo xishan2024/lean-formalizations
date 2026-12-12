@@ -1,6 +1,10 @@
-import RankOneFiber
-import RankNormalize
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import RankOneFiber
+public import RankNormalize
+public import Mathlib.Data.Fin.Tuple.Basic
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

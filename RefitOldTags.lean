@@ -1,4 +1,8 @@
-import TaggedActualPair
+module
+
+public import TaggedActualPair
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

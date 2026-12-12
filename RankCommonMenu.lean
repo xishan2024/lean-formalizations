@@ -1,4 +1,8 @@
-import RankVaryingMenu
+module
+
+public import RankVaryingMenu
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

@@ -1,4 +1,8 @@
-import BlochRayTarget
+module
+
+public import BlochRayTarget
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix SingleCopyGisin.QubitOpening Filter
@@ -37,7 +41,6 @@ theorem braLiftExistsAt (u : Fin 2 → ℂ) (hu : u 0 ≠ 0) :
     · change (u 0/A)*(star c/A)=u 1
       rw [H1,StarMul.star_mul,star_star,div_mul_div_comm,hAsq]
       field_simp [hu,star_ne_zero.mpr hu]
-      ring
 
 theorem lowerBloch_trace (s : Fin 3 → ℝ) : (lowerBloch s).1=1/2 := rfl
 

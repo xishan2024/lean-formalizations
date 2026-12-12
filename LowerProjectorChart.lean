@@ -1,5 +1,9 @@
-import TaggedFrameScaling
-import BlochLowerEig
+module
+
+public import TaggedFrameScaling
+public import BlochLowerEig
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix ComplexOrder
@@ -12,7 +16,7 @@ theorem physical_basis_left_matrix (V : Basis 2) :
 
 theorem physical_basis_right_matrix (V : Basis 2) :
     Matrix.of V.coef * (Matrix.of V.coef)ᴴ = 1 := by
-  exact Matrix.mul_eq_one_comm.mp (physical_basis_left_matrix V)
+  exact mul_eq_one_comm.mp (physical_basis_left_matrix V)
 
 theorem physical_basis_det_nezero (V : Basis 2) : (Matrix.of V.coef).det ≠ 0 := by
   have H := congrArg Matrix.det (physical_basis_left_matrix V)

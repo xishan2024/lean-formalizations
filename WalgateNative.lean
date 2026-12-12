@@ -1,4 +1,8 @@
-import SingleCopyGisin
+module
+
+public import SingleCopyGisin
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 open scoped BigOperators
@@ -98,7 +102,7 @@ theorem AdaptiveTree.normalization (box : Box X A)
   rw [leafMass_eq]
   have he (a : Config A) : cylinder ∅ a b := by
     funext j
-    exact (Finset.not_mem_empty _ j.property).elim
+    exact (Finset.notMem_empty _ j.property).elim
   simpa [prefixMass, he] using box.total x
 
 theorem prefixMass_univ (box : Box X A) (x : Config X) (b : Config A) :
@@ -328,10 +332,14 @@ theorem Basis.row_inner {k : ℕ} (U : Basis k) (b c : Fin k) :
   let M : Matrix (Fin k) (Fin k) ℂ := U.coef
   have h : M.conjTranspose * M = 1 := by
     ext i j
-    simpa [M, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply] using U.inner i j
-  have h' := Matrix.mul_eq_one_comm.mp h
+    rw [Matrix.mul_apply,Matrix.one_apply]
+    simp only [Matrix.conjTranspose_apply]
+    exact U.inner i j
+  have h' := mul_eq_one_comm.mp h
   have hb := congrArg (fun W : Matrix (Fin k) (Fin k) ℂ => W b c) h'
-  simpa [M, Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply] using hb
+  simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply] at hb
+  simp only [star_star]
+  exact hb
 
 #print axioms branchMeasurement_complete
 #print axioms Basis.row_inner
@@ -1032,7 +1040,7 @@ theorem LocalProjectiveTree.sum_freeze_of_prefixNS {ks : List ℕ} (T : LocalPro
   induction T generalizing m with
   | leaf =>
     change (∑ a : Unit, p () a) = m
-    simpa only [Fintype.sum_unique] using h
+    exact (Fintype.sum_unique (fun a : Unit => p () a)).trans h
   | @branch k ks U next ih =>
     obtain ⟨w, hw, hbranch⟩ := h U
     change (∑ a : Fin k × LocalWord ks, p (U, (next a.1).freeze a.2) a) = m

@@ -1,5 +1,9 @@
-import LowerProjectorChart
-import JointDetContinuation
+module
+
+public import LowerProjectorChart
+public import JointDetContinuation
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped Matrix BigOperators
@@ -63,14 +67,14 @@ noncomputable def chartOfRawSecond (F : QubitFrame n) (ψ : QubitState n)
     exact reduced_matrix_hermitian K _ (braOuter_hermitian u)
   have hp : (F.reducedSecond ψ).det ≠ 0 := by
     apply F.reducedSecond_det_nezero
-    rw [Matrix.det_fin_two]
+    erw [Matrix.det_fin_two]
     simp only [hPair]
     rw [show c*pencilContract K u 0 0*(c*pencilContract K u 1 1)-
       c*pencilContract K u 0 1*(c*pencilContract K u 1 0) =
       c^2*minor2 (pencilContract K u) by simp [minor2];ring]
     exact mul_ne_zero (pow_ne_zero 2 hc) hMinor
   exact F.chartOfLowerBlochSecond ψ R m.1 m.2 hs (Complex.normSq c) (Complex.normSq_pos.mpr hc)
-    (by rw [reducedSecond_of_raw_scale F ψ K u c hPair]; change _ = _ • (hermEntry (blochToHerm m) : Mat2); rw [hm]) hp
+    (by rw [reducedSecond_of_raw_scale F ψ K u c hPair]; change _ = _ • (hermEntry (blochToHerm m) : Mat2); rw [hm]; rfl) hp
     (normalized_dual_bra_projector v R d hV m.2 hL)
 
 @[simp] theorem chartOfRawSecond_right (F : QubitFrame n) (ψ : QubitState n)

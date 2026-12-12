@@ -1,6 +1,10 @@
-import RankSingletonFactor
-import RankRefinement
-import RankNS2Condition
+module
+
+public import RankSingletonFactor
+public import RankRefinement
+public import RankNS2Condition
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

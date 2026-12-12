@@ -1,4 +1,8 @@
-import RankCutDelete
+module
+
+public import RankCutDelete
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -66,7 +70,7 @@ theorem close_ns2_of_small_singleton_remainder {k : ℕ}
       · apply nonneg_of_mul_nonneg_right _ hG
         rw [qG]
         exact Finset.sum_nonneg fun u _ => mul_nonneg (by cases H : good u <;> simp [v,H,hw]) (hr u x a).1
-      · apply (mul_le_mul_right hG).mp
+      · apply (mul_le_mul_iff_left₀ hG).mp
         rw [mul_comm (Q x a) G, one_mul, qG]
         exact Finset.sum_le_sum fun u _ => mul_le_of_le_one_right (by cases H : good u <;> simp [v,H,hw]) (hr u x a).2
     let z := ∑ u, b u * r u x a

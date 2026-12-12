@@ -1,6 +1,10 @@
-import RankPairDPencil
-import SingularPatchBridge
-import RankSuppression
+module
+
+public import RankPairDPencil
+public import SingularPatchBridge
+public import RankSuppression
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

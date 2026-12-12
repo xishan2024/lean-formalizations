@@ -1,5 +1,10 @@
-import RankNormalize
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import RankNormalize
+public import Mathlib.Data.Fin.Tuple.Basic
+
+@[expose] public section
+
 open scoped BigOperators
 namespace SingleCopyGisin
 
@@ -95,7 +100,7 @@ theorem choose_tail_bras_in_product_patch {m r : ℕ} (hm : 2 ≤ m)
     refine ⟨w,?_,φ,hφ,N*c,mul_ne_zero hNzero hc,?_⟩
     · intro j
       induction j using Fin.lastCases with
-      | last => simpa [w] using hxU
+      | last => simpa [w] using! hxU
       | cast j => simpa [w] using hu j
     · intro z
       rw [show w = Fin.snoc u x from rfl,tailBraContract_snoc]

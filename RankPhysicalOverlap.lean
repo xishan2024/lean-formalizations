@@ -1,5 +1,9 @@
-import RankActualEq13
-import LocalMenus
+module
+
+public import RankActualEq13
+public import LocalMenus
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

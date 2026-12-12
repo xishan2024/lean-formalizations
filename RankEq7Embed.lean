@@ -1,5 +1,9 @@
-import RankSuppression
-import EqualEndpoint
+module
+
+public import RankSuppression
+public import EqualEndpoint
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

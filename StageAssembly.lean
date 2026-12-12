@@ -1,4 +1,8 @@
-import PairPaths
+module
+
+public import PairPaths
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -93,7 +97,7 @@ theorem QubitStage.transfer {p : BinTable X} (M : NS2 p) (c : Cut I)
     f.mass (M.cutWeight c) ≤ e.mass (M.cutWeight c) + ε := by
   rw [← S.finishNew.cut_mass M c,← OpenEvent.cut_mass_matches M c S.sameStart,
       ← OpenEvent.cut_mass_matches M c S.finishOld]
-  exact (S.comparePath.transfer M c S.compareZero).trans (add_le_add_left S.compareCost _)
+  exact (S.comparePath.transfer M c S.compareZero).trans (add_le_add_right S.compareCost _)
 
 theorem QubitStage.separate {p : BinTable X} (M : NS2 p) (c : Cut I)
     {e f : OpenEvent X A} {b : I} {ε : ℝ} (S : QubitStage p e f b ε)

@@ -1,5 +1,9 @@
-import RankBasisBridge
-import RankSchmidt
+module
+
+public import RankBasisBridge
+public import RankSchmidt
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators InnerProductSpace ComplexConjugate

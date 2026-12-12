@@ -1,5 +1,9 @@
-import BlochLinearMap
-import PairTransversality
+module
+
+public import BlochLinearMap
+public import PairTransversality
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

@@ -1,5 +1,9 @@
-import RefitOldTags
-import PhysicalContinuationSeed
+module
+
+public import RefitOldTags
+public import PhysicalContinuationSeed
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open PairPencil SingleCopyGisin.QubitOpening

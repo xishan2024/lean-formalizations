@@ -1,4 +1,8 @@
-import RankEq7Menu
+module
+
+public import RankEq7Menu
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank

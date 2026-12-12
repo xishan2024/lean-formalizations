@@ -1,5 +1,10 @@
-import RankPairDFixedRoots
-import PencilLeading
+module
+
+public import RankPairDFixedRoots
+public import PencilLeading
+
+@[expose] public section
+
 open scoped BigOperators Matrix
 
 namespace SingleCopyGisin
@@ -9,9 +14,9 @@ theorem actualThreePencil_differentiable {n r : ℕ} (e : Fin (3+r) ≃ Fin n)
     (ψ : PureState (fun _ : Fin n => 2)) (k a b : Fin 2) :
     Differentiable ℂ (fun x => actualThreePencil e ψ x k a b) := by
   unfold actualThreePencil
-  apply Differentiable.sum
+  apply Differentiable.fun_sum
   intro w _
-  apply Differentiable.mul _ (differentiable_const _)
+  apply Differentiable.fun_mul _ (differentiable_const _)
   let g (i : Fin r) (x : Fin r → Fin 2 → ℂ) : ℂ := x i (w i)
   have dg (i : Fin r) : Differentiable ℂ (g i) := by
     have D : Differentiable ℂ (fun x : Fin r → Fin 2 → ℂ => x i) := differentiable_apply i

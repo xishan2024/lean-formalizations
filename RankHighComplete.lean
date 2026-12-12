@@ -1,5 +1,9 @@
-import RankEq13Assembly
-import RankSpectral
+module
+
+public import RankEq13Assembly
+public import RankSpectral
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

@@ -1,5 +1,9 @@
-import RankGeometric
-import RankBorn
+module
+
+public import RankGeometric
+public import RankBorn
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators InnerProductSpace ComplexConjugate
@@ -28,7 +32,7 @@ theorem exists_basis_of_nonzero_ray {k : ℕ} (z : Fin k → ℂ) (hz : z ≠ 0)
   have hn := unitRay_norm (ec_ne_zero hz)
   obtain ⟨I,B,b,hb,_⟩ := exists_basis_zero_alternatives hn (s := 0) (y := 0) (by simp)
   obtain ⟨U,e,hU⟩ := basisOfFiniteOrthonormal B
-  exact ⟨U,e b,fun j => (hU b j).trans (congrFun hb j)⟩
+  exact ⟨U,e b,fun j => (hU b j).trans (congrArg (fun v : EuclideanSpace ℂ (Fin k) => v j) hb)⟩
 
 theorem rankContractGenuine_scale (ψ : PureState d) (i : Fin n) (u : Fin (d i) → ℂ)
     (c : ℂ) (hc : c ≠ 0) (h : rankContractGenuine ψ i u) :

@@ -1,28 +1,32 @@
-import RankRelabel
+module
+
+public import RankRelabel
+
+@[expose] public section
 
 namespace SingleCopyGisin
 variable {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]
 variable {X A : I → Type} [∀ i, Fintype (A i)]
 
-private def pullSet (e : J ≃ I) (S : Finset I) : Finset J := S.map e.symm.toEmbedding
+def pullSet (e : J ≃ I) (S : Finset I) : Finset J := S.map e.symm.toEmbedding
 
-private theorem mem_pullSet (e : J ≃ I) (S : Finset I) (j : J) :
+theorem mem_pullSet (e : J ≃ I) (S : Finset I) (j : J) :
     j ∈ pullSet e S ↔ e j ∈ S := by
   unfold pullSet
   simpa using (Finset.mem_map' e.symm.toEmbedding (s := S) (a := e j))
 
-private def pullCut (e : J ≃ I) (c : Cut I) : Cut J :=
+def pullCut (e : J ≃ I) (c : Cut I) : Cut J :=
   ⟨pullSet e c.val,c.property.1.map,fun h => c.property.2 (Finset.eq_univ_of_forall fun i =>
       (mem_pullSet e c.val (e.symm i)).mp (h ▸ Finset.mem_univ _) |> fun H => e.apply_symm_apply i ▸ H)⟩
 
-private def liftCutLeft (e : J ≃ I) (c : Cut I) :
+def liftCutLeft (e : J ≃ I) (c : Cut I) :
     (↑(pullCut e c).val : Type) ≃ (↑c.val : Type) :=
   ⟨fun j => ⟨e j.val,(mem_pullSet e c.val j.val).mp j.property⟩,
    fun i => ⟨e.symm i.val,(mem_pullSet e c.val (e.symm i.val)).mpr (by simpa using i.property)⟩,
    fun j => Subtype.ext (e.symm_apply_apply j.val),
    fun i => Subtype.ext (e.apply_symm_apply i.val)⟩
 
-private def liftCutRight (e : J ≃ I) (c : Cut I) :
+def liftCutRight (e : J ≃ I) (c : Cut I) :
     (↑((pullCut e c).valᶜ : Finset J) : Type) ≃ (↑(c.valᶜ : Finset I) : Type) :=
   ⟨fun j => ⟨e j.val,Finset.mem_compl.mpr fun H =>
       Finset.mem_compl.mp j.property ((mem_pullSet e c.val j.val).mpr H)⟩,
@@ -37,7 +41,7 @@ private theorem liftCutLeft_reindex (D : I → Type) (e : J ≃ I) (c : Cut I)
     restrict c.val (reindexConfig D e x) := by
   funext i
   obtain ⟨j,rfl⟩ := (liftCutLeft e c).surjective i
-  rw [reindexConfig,Equiv.piCongrLeft_apply_apply]
+  erw [reindexConfig,Equiv.piCongrLeft_apply_apply]
   change x j.val = Equiv.piCongrLeft D e x (e j.val)
   rw [Equiv.piCongrLeft_apply_apply]
 
@@ -47,11 +51,11 @@ private theorem liftCutRight_reindex (D : I → Type) (e : J ≃ I) (c : Cut I)
       (restrict (pullCut e c).valᶜ x) = restrict c.valᶜ (reindexConfig D e x) := by
   funext i
   obtain ⟨j,rfl⟩ := (liftCutRight e c).surjective i
-  rw [reindexConfig,Equiv.piCongrLeft_apply_apply]
+  erw [reindexConfig,Equiv.piCongrLeft_apply_apply]
   change x j.val = Equiv.piCongrLeft D e x (e j.val)
   rw [Equiv.piCongrLeft_apply_apply]
 
-private def Component.reindexParties {c : Cut I} (q : Component X A c) (e : J ≃ I) :
+def Component.reindexParties {c : Cut I} (q : Component X A c) (e : J ≃ I) :
     Component (fun j : J => X (e j)) (fun j : J => A (e j)) (pullCut e c) :=
   ⟨q.left.reindexParties (liftCutLeft e c),q.right.reindexParties (liftCutRight e c)⟩
 

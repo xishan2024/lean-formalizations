@@ -1,6 +1,10 @@
-import RankPairDPencil
-import OutsidePairBridge
-import TaggedFrameScaling
+module
+
+public import RankPairDPencil
+public import OutsidePairBridge
+public import TaggedFrameScaling
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

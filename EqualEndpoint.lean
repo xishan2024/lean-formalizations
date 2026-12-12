@@ -1,4 +1,8 @@
-import Eq7Chart
+module
+
+public import Eq7Chart
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

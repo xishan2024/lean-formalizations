@@ -1,7 +1,11 @@
-import RankEq13Cost
-import RankActualSingleton
-import RankHighInterface
-import RankCommonMenu
+module
+
+public import RankEq13Cost
+public import RankActualSingleton
+public import RankHighInterface
+public import RankCommonMenu
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

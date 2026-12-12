@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace SingleCopyGisin.HighRank
 
@@ -38,7 +42,6 @@ theorem normalize_remaining_equation (A Lz Lw B : ℂ) (t c : ℝ)
       (-A * (t : ℂ) * (Lz/Lw) + B/(Lw*D)) * ((Lw*D)/(A*Lz)) =
         -(t : ℂ)*D + B/(A*Lz) := by
     field_simp [hA,hz,hw,hD]
-    ring
   rw [step _ hdC]
   push_cast
   ring
@@ -91,7 +94,6 @@ theorem gamma_is_real (p n A K : ℝ) (x L : ℂ) (hA : A ≠ 0) (hL : L ≠ 0) 
   simp only [star_div₀, star_mul, Complex.star_def, Complex.conj_ofReal, Complex.ofReal_mul,
     Complex.ofReal_div, Complex.ofReal_pow, Complex.normSq_eq_conj_mul_self]
   field_simp [hAc,hL,hLs]
-  ring
 
 end SingleCopyGisin.HighRank
 #print axioms SingleCopyGisin.HighRank.gamma_is_real

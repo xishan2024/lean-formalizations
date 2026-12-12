@@ -1,4 +1,8 @@
-import ActualPencilOpen
+module
+
+public import ActualPencilOpen
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix BigOperators Polynomial
@@ -15,24 +19,24 @@ theorem sourceBlochChart_positive_cover (x : RealBloch)
   have h1 : 1 + (x.2 0/q)^2 + (x.2 1/q)^2 = 2*x.1/q := by
     field_simp [hq]
     dsimp only [q]
-    linear_combination (x.1+x.2 2)*hL
+    linear_combination hL
   have h2 : 1 - (x.2 0/q)^2 - (x.2 1/q)^2 = 2*x.2 2/q := by
     field_simp [hq]
     dsimp only [q]
-    linear_combination -(x.1+x.2 2)*hL
+    linear_combination -hL
   apply Prod.ext
   · simp [sourceBlochChart]
   · funext i
     fin_cases i
     · change x.2 0 = x.1 * (2*(x.2 0/q)/(1+(x.2 0/q)^2+(x.2 1/q)^2))
       rw [h1]
-      field_simp [hq,hp.ne']; ring
+      field_simp [hq,hp.ne']
     · change x.2 1 = x.1 * (2*(x.2 1/q)/(1+(x.2 0/q)^2+(x.2 1/q)^2))
       rw [h1]
-      field_simp [hq,hp.ne']; ring
+      field_simp [hq,hp.ne']
     · change x.2 2 = x.1 * ((1-(x.2 0/q)^2-(x.2 1/q)^2)/(1+(x.2 0/q)^2+(x.2 1/q)^2))
       rw [h1,h2]
-      field_simp [hq,hp.ne']; ring
+      field_simp [hq,hp.ne']
 
 theorem sourceBlochChart_injective : Function.Injective sourceBlochChart := by
   intro u v h

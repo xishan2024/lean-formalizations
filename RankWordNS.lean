@@ -1,6 +1,10 @@
-import RankWordBridge
-import RankRelabel
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import RankWordBridge
+public import RankRelabel
+public import Mathlib.Logic.Equiv.Fin.Basic
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -44,7 +48,7 @@ theorem joinAt_rankZero_reindex {n : ℕ} {D : Fin (n+1) → Type}
   · have h := joinAt_other (D := D) (0 : Fin (n+1)) s
         (reindexConfig (fun j : Apart (0 : Fin (n+1)) => D j.val) (rankZeroApart n) x)
         (rankZeroApart n k)
-    simpa only [reindexConfig, Equiv.piCongrLeft_apply_apply] using h
+    simpa only [reindexConfig, Equiv.piCongrLeft_apply_apply] using! h
 
 theorem rankWord_prefix_zero {ks : List ℕ} :
     PrefixNoSignalling (fun (_ : LocalBasisTuple ks) (_ : LocalWord ks) => (0:ℝ)) 0 := by
@@ -74,7 +78,7 @@ theorem rankWord_prefix_of_box {n : ℕ} (d : Fin n → ℕ)
   induction n with
   | zero =>
     change Q.prob _ _ = 1
-    simpa [Fintype.sum_unique] using Q.total (rankBasisConfig d ())
+    simpa [Fintype.sum_unique] using! Q.total (rankBasisConfig d ())
   | succ n ih =>
     intro U
     let z : Fin (n+1) := 0

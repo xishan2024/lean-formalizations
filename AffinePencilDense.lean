@@ -1,6 +1,10 @@
-import ActualPencilOpen
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Topology.Perfect
+module
+
+public import ActualPencilOpen
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Topology.Perfect
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix BigOperators
@@ -36,7 +40,7 @@ theorem affineMinorPolynomial_nonzero (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
     rw [affineMinorPolynomial_eval,eval_zero] at hc
     have eq (a b : Fin 2) : pencilContract K u a b =
         u 0 * pencilContract K (affineSourceRay (u 1/u 0)) a b := by
-      simp only [pencilContract,Fin.sum_univ_two,affineSourceRay,if_pos rfl,
+      simp only [pencilContract,Fin.sum_univ_two,affineSourceRay,ite_true,
         if_neg (show (1 : Fin 2) ≠ 0 by decide),mul_one]
       field_simp [h]
     have he : minor2 (pencilContract K u) =

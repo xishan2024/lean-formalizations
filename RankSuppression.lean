@@ -1,5 +1,9 @@
-import RankActualPair
-import RankRefinement
+module
+
+public import RankActualPair
+public import RankRefinement
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank

@@ -1,5 +1,9 @@
-import GHZPath
-import Global
+module
+
+public import GHZPath
+public import Global
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

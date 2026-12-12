@@ -1,5 +1,9 @@
-import Conditioning
-import RankOneFiber
+module
+
+public import Conditioning
+public import RankOneFiber
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

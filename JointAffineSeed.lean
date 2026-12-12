@@ -1,5 +1,9 @@
-import JointPhysicalContinuation
-import AffineProjectorChart
+module
+
+public import JointPhysicalContinuation
+public import AffineProjectorChart
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix Filter SingleCopyGisin.QubitOpening

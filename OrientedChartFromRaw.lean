@@ -1,4 +1,8 @@
-import ActualChartFromRaw
+module
+
+public import ActualChartFromRaw
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open PairPencil SingleCopyGisin.QubitOpening

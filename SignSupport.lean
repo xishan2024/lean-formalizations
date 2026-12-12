@@ -1,4 +1,9 @@
-import Aligned
+module
+
+public import Aligned
+
+@[expose] public section
+
 open scoped BigOperators
 namespace SingleCopyGisin
 theorem mismatch_word_zero {n : ℕ} (f : (Fin n → Fin 2) → ℂ) (i j : Fin n)
@@ -9,7 +14,7 @@ theorem mismatch_word_zero {n : ℕ} (f : (Fin n → Fin 2) → ℂ) (i j : Fin 
       ∑ w, if w i ≠ w j then ‖f w‖^2 else 0 :=
     Finset.single_le_sum
       (f := fun w : Fin n → Fin 2 => if w i ≠ w j then ‖f w‖^2 else 0)
-      (fun w _ => by dsimp only; split <;> positivity) (Finset.mem_univ z)
+      (fun w _ => by split <;> positivity) (Finset.mem_univ z)
   rw [if_pos hz,h] at hh
   by_contra hn
   exact (not_le_of_gt (pow_pos (norm_pos_iff.mpr hn) _)) hh

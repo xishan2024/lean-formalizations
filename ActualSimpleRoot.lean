@@ -1,4 +1,8 @@
-import UnrotateFrames
+module
+
+public import UnrotateFrames
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix Filter
@@ -36,10 +40,10 @@ theorem simultaneous_singular_patch_fixed_roots
   let R x : Mat2 := fun i j => K x 0 i j + r x*K x 1 i j
   let S x : Mat2 := fun i j => K x 0 i j + s x*K x 1 i j
   have hR x (hx' : x ∈ W) : minor2 (R x) = 0 := by
-    rw [show R x = _ by rfl,pencil_minor_quad]
+    rw [show R x = _ by rfl,pencil_minor_quad (K x 0) (K x 1) (r x)]
     exact (he x hx').2.1
   have hS x (hx' : x ∈ W) : minor2 (S x) = 0 := by
-    rw [show S x = _ by rfl,pencil_minor_quad]
+    rw [show S x = _ by rfl,pencil_minor_quad (K x 0) (K x 1) (s x)]
     exact (he x hx').2.2
   obtain ⟨M,N,hM,hN,hPr,hPs⟩ := common_unitary_pivot (R x₀) (S x₀) (hR x₀ hWx)
     (hS x₀ hWx) (hn (r x₀)) (hn (s x₀))
@@ -94,7 +98,7 @@ theorem simultaneous_singular_patch_fixed_roots
     have H0 := HH 0
     have H1 := HH 1
     have H2 := HH (-1)
-    rw [pencil_minor_quad] at H0 H1 H2
+    rw [pencil_minor_quad (L x 0) (L x 1)] at H0 H1 H2
     apply haa
     linear_combination (H1+H2)/2-H0
   have bothSing (x : E) (h : x ∈ V) : ¬ Function.Injective (reducedB (L x)) ∧

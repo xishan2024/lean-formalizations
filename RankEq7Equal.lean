@@ -1,12 +1,16 @@
-import RankEq7Chain
+module
+
+public import RankEq7Chain
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank
 open scoped BigOperators
 
-private def complexPair (u : Fin 2 → ℝ) (j : Fin 2) : ℂ := u j
+def complexPair (u : Fin 2 → ℝ) (j : Fin 2) : ℂ := u j
 
-private theorem complexPair_norm_eq (u : Fin 2 → ℝ) (h : (u 0)^2+(u 1)^2 = 1) :
+theorem complexPair_norm_eq (u : Fin 2 → ℝ) (h : (u 0)^2+(u 1)^2 = 1) :
     ‖complexPair u 0‖^2+‖complexPair u 1‖^2 = 1 := by
   simpa only [complexPair,Complex.norm_real,Real.norm_eq_abs,sq_abs] using h
 

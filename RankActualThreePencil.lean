@@ -1,5 +1,9 @@
-import RankReorderedBras
-import RankThreePencil
+module
+
+public import RankReorderedBras
+public import RankThreePencil
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

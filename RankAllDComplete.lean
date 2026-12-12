@@ -1,5 +1,9 @@
-import RankAllDWitness
-import GHZWitness
+module
+
+public import RankAllDWitness
+public import GHZWitness
+
+@[expose] public section
 
 namespace SingleCopyGisin
 theorem allD_original_projective_witness {n : ℕ} (hn : 3 ≤ n)

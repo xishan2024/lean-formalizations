@@ -1,6 +1,10 @@
-import LocalBlochOpenness
-import RankOneBloch
-import PencilOutputBasis
+module
+
+public import LocalBlochOpenness
+public import RankOneBloch
+public import PencilOutputBasis
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

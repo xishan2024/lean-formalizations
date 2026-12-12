@@ -1,5 +1,9 @@
-import WalgateNative
-import RankBorn
+module
+
+public import WalgateNative
+public import RankBorn
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

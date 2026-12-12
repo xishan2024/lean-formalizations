@@ -1,5 +1,9 @@
-import NormalizeRankOne
-import HolomorphicQuadratic
+module
+
+public import NormalizeRankOne
+public import HolomorphicQuadratic
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix
@@ -64,20 +68,20 @@ theorem double_root_original_injective
   have e0 : K' 0 = fun i j => K 0 i j+r*K 1 i j := (double_input_eval K r).1
   have e1 : K' 1 = K 1 := (double_input_eval K r).2
   have er : minor2 (K' 0) = 0 := by
-    rw [e0,pencil_minor_quad]
+    rw [e0,pencil_minor_quad (K 0) (K 1) r]
     change a*(-b/(2*a))^2+b*(-b/(2*a))+c=0
     field_simp [A]
-    linear_combination -(2*a^2)*D
+    linear_combination -D
   have eSum : minor2 (K' 0+K' 1) = minor2 (K' 1) := by
     rw [e0,e1]
     have E : (fun i j => K 0 i j+r*K 1 i j)+K 1 = fun i j => K 0 i j+(r+1)*K 1 i j := by
       funext i j
       simp only [Pi.add_apply]
       ring
-    rw [E,pencil_minor_quad]
+    rw [E,pencil_minor_quad (K 0) (K 1) (r+1)]
     change a*(-b/(2*a)+1)^2+b*(-b/(2*a)+1)+c=a
     field_simp [A]
-    linear_combination -(2*a^2)*D
+    linear_combination -D
   obtain ⟨U,V,hU,hV,α,hα,hUV⟩ := unitary_normalize_rank_one (K' 0) er (by rw [e0]; apply hn)
   let K'' := rotateFirst (rotateSecond K' V) U
   have e'' (i j : Fin 2) : K'' 0 i j = if i=0 ∧ j=0 then α else 0 := by

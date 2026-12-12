@@ -1,4 +1,8 @@
-import Conditioning
+module
+
+public import Conditioning
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -54,9 +58,9 @@ theorem reindex_box_marginal (q : Box X A) (e : J ≃ I)
   have ha : restrict (S.map e.toEmbedding) (reindexConfig A e a) = R (restrict S a) := by
     funext j
     obtain ⟨k,rfl⟩ := (reindexSubset e S).surjective j
-    rw [Equiv.piCongrLeft_apply_apply]
-    change Equiv.piCongrLeft A e a (e k.val) = a k.val
-    exact Equiv.piCongrLeft_apply_apply A e a k.val
+    exact (Equiv.piCongrLeft_apply_apply A e a k.val).trans
+      (Equiv.piCongrLeft_apply_apply (fun j : (↑(S.map e.toEmbedding) : Type) => A j.val)
+        (reindexSubset e S) (restrict S a) k).symm
   rw [ha]
   exact R.injective.eq_iff.symm
 

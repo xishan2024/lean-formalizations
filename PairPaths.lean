@@ -1,4 +1,8 @@
-import PairFrame
+module
+
+public import PairFrame
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -56,7 +60,7 @@ theorem transfer (V : Path F) {p : BinTable X} (M : NS2 p) (c : Cut I)
       rw [Finset.sum_range_succ]
       calc
         _ ≤ _ := ih (by omega)
-        _ ≤ _ := (add_le_add_right Ht _).trans_eq (by ac_rfl)
+        _ ≤ _ := (add_le_add_left Ht _).trans_eq (by ac_rfl)
   exact aux V.length le_rfl
 
 private theorem complement_add (R : Fin 2 → ℝ) (h : R 0 + R 1 = 1) (i : Fin 2) :

@@ -1,6 +1,10 @@
-import RankNS2Condition
-import ActualCutModels
-import RankReindexNS
+module
+
+public import RankNS2Condition
+public import ActualCutModels
+public import RankReindexNS
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

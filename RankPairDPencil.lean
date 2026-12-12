@@ -1,5 +1,9 @@
-import RankPairRotate
-import RankActualThreePencil
+module
+
+public import RankPairRotate
+public import RankActualThreePencil
+
+@[expose] public section
 
 open scoped BigOperators Matrix
 namespace SingleCopyGisin
@@ -113,7 +117,7 @@ theorem pairD_physical_threePencil_not_injective {n r : ℕ}
     apply Finset.sum_eq_zero
     intro w _
     have hne : tripleFiber e (threeWord k a b) w i ≠ tripleFiber e (threeWord k a b) w j := by
-      simpa [i,j,tripleFiber_front,threeWord] using hka
+      simpa [i,j,tripleFiber_front,threeWord] using! hka
     rw [hzero _ hne,mul_zero]
   have fail := aligned_pair_not_injective _ aligned
   intro H

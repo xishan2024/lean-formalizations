@@ -1,4 +1,8 @@
-import PairEdgeConstruction
+module
+
+public import PairEdgeConstruction
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

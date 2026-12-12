@@ -1,5 +1,9 @@
-import SourceCoordinatesWake
-import Mathlib.LinearAlgebra.Matrix.Notation
+module
+
+public import SourceCoordinatesWake
+public import Mathlib.LinearAlgebra.Matrix.Notation
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

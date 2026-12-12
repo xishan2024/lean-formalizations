@@ -1,4 +1,8 @@
-import RankWordNS
+module
+
+public import RankWordNS
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

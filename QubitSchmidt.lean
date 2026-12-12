@@ -1,5 +1,9 @@
-import PhysicalPairChart
-import RankSpectral
+module
+
+public import PhysicalPairChart
+public import RankSpectral
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped Matrix BigOperators ComplexOrder
@@ -34,7 +38,10 @@ theorem sorted_qubit_gram (M : Matrix (Fin 2) (Fin 2) ℂ) (hdet : M.det ≠ 0) 
     rw [← h]
     simp
   have hU₀ : ((Matrix.of U₀.coef)ᴴ) * G * Matrix.of U₀.coef =
-      Matrix.diagonal (fun i => (p₀ i : ℂ)) := hH.star_mul_self_mul_eq_diagonal
+      Matrix.diagonal (fun i => (p₀ i : ℂ)) := by
+    have hdiag := hH.conjStarAlgAut_star_eigenvectorUnitary
+    rw [Unitary.conjStarAlgAut_star_apply] at hdiag
+    exact hdiag
   by_cases ho : p₀ 1 ≤ p₀ 0
   · exact ⟨U₀,p₀,ppos,ho,hU₀⟩
   · let U := swappedQubitBasis U₀
@@ -47,7 +54,7 @@ theorem sorted_qubit_gram (M : Matrix (Fin 2) (Fin 2) ℂ) (hdet : M.det ≠ 0) 
       simpa [G,U,swappedQubitBasis, Matrix.mul_apply,Matrix.conjTranspose_apply,p,
         Matrix.diagonal_apply,(Equiv.swap (0 : Fin 2) 1).injective.eq_iff] using H
 
-private noncomputable def qubit_bipartite_transform
+noncomputable def qubit_bipartite_transform
     (M : Matrix (Fin 2) (Fin 2) ℂ) (U V : Basis 2) (a b : Fin 2) : ℂ :=
   ∑ k : Fin 2, ∑ l : Fin 2, star (U.coef k a) * star (V.coef l b) * M k l
 

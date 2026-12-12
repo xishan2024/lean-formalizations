@@ -1,4 +1,8 @@
-import RankInductiveStep
+module
+
+public import RankInductiveStep
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

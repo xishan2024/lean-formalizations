@@ -1,4 +1,8 @@
-import BlochChartGeneric
+module
+
+public import BlochChartGeneric
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

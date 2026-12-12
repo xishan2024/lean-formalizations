@@ -1,4 +1,8 @@
-import RankEq7Equal
+module
+
+public import RankEq7Equal
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -34,7 +38,7 @@ private theorem chart_equal_path (q : ℝ) (hq : 0 < q) (z : ℂ) (ε : ℝ) (h�
     rw [Hv,norm_neg,norm_div,Complex.norm_natCast]
   calc
     _ ≤ ∑ _ ∈ Finset.range N, q * (‖z‖ / (N : ℝ))^2 := Finset.sum_le_sum fun j _ => H j
-    _ = q * ‖z‖^2 / (N : ℝ) := by simp; field_simp; ring
+    _ = q * ‖z‖^2 / (N : ℝ) := by simp; field_simp
     _ < ε := by
       apply (div_lt_iff₀ hNR).mpr
       exact (div_lt_iff₀ hε).mp ((le_max_right _ _).trans_lt hN) |>.trans_eq (mul_comm _ _)

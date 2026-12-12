@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Topology.Compactness.Compact
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Tactic
+
+@[expose] public section
 
 set_option linter.unusedSectionVars false
 open scoped BigOperators
@@ -145,7 +149,7 @@ theorem elimination_from_step (Good : Finset ι → Prop)
       have hlt : T.card < Fintype.card ι := by
         simpa using Finset.card_lt_card (Finset.ssubset_univ_iff.mpr hall)
       have hdec : Fintype.card ι - (insert b T).card < m := by
-        rw [Finset.card_insert_of_not_mem hb]
+        rw [Finset.card_insert_of_notMem hb]
         omega
       exact ih _ hdec _ rfl next
 

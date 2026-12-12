@@ -1,4 +1,8 @@
-import JointAcceptedContinuation
+module
+
+public import JointAcceptedContinuation
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix Filter SingleCopyGisin.QubitOpening

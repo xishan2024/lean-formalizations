@@ -1,5 +1,9 @@
-import SingularPatchBridge
-import CommonPivot
+module
+
+public import SingularPatchBridge
+public import CommonPivot
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix

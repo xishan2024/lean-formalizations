@@ -1,4 +1,8 @@
-import RankAllDAlign
+module
+
+public import RankAllDAlign
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

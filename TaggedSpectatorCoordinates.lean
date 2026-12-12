@@ -1,4 +1,8 @@
-import TaggedRawBridge
+module
+
+public import TaggedRawBridge
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

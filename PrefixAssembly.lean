@@ -1,4 +1,8 @@
-import PairEdgeConstruction
+module
+
+public import PairEdgeConstruction
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators
@@ -54,7 +58,7 @@ def append {k : ℕ} (P : ChainPrefix ψ k) (b : Fin n) (hb : b ∉ P.visited k)
     by_cases h : j ≤ k
     · simpa [h] using P.count j h
     · simp only [h,if_false]
-      rw [Finset.card_insert_of_not_mem hb,P.count k le_rfl]
+      rw [Finset.card_insert_of_notMem hb,P.count k le_rfl]
       omega
   grows j hj := by
     by_cases h : j < k

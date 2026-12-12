@@ -1,6 +1,10 @@
-import SchmidtPath
-import FiniteQubitWitness
-import RankProductBorn
+module
+
+public import SchmidtPath
+public import FiniteQubitWitness
+public import RankProductBorn
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

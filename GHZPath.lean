@@ -1,4 +1,8 @@
-import GHZMeasurement
+module
+
+public import GHZMeasurement
+
+@[expose] public section
 
 namespace SingleCopyGisin
 

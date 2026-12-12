@@ -1,6 +1,10 @@
-import RankInductiveLimit
-import RankBornTotal
-import LocalMenus
+module
+
+public import RankInductiveLimit
+public import RankBornTotal
+public import LocalMenus
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators

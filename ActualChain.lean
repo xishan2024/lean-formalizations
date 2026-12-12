@@ -1,5 +1,9 @@
-import Spectator
-import DirectedChain
+module
+
+public import Spectator
+public import DirectedChain
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

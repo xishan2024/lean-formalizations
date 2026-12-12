@@ -1,5 +1,9 @@
-import AutomaticSimplePatch
-import SingleCopyGisin
+module
+
+public import AutomaticSimplePatch
+public import SingleCopyGisin
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

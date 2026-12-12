@@ -1,6 +1,10 @@
-import RayPatchAssembly
-import RankTripleLayout
-import RankThreePencil
+module
+
+public import RayPatchAssembly
+public import RankTripleLayout
+public import RankThreePencil
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open scoped BigOperators Matrix
@@ -26,7 +30,7 @@ theorem genuine_qubit_pair_det_nonzero (φ : QubitState 2) (hg : Genuine φ) :
   have H := congrFun (congrFun huv (z 0)) (z 1)
   change φ.amp (physicalTwoWord (z 0) (z 1)) = _ at H
   rw [physicalTwoWord_eta] at H
-  simpa [Function.update_of_ne (by decide : (1 : Fin 2) ≠ 0)] using H
+  simpa [Function.update_of_ne (by decide : (1 : Fin 2) ≠ 0)] using! H
 
 private theorem exists_pair_layout (a b : Fin n) (hab : a ≠ b) :
     ∃ e : Fin (2+(n-2)) ≃ Fin n,
@@ -113,8 +117,7 @@ theorem RayPatch.terminal_nonzero_det {ψ : QubitState n} (hψ : Genuine ψ)
     · intro p
       rw [Fin.append_right]
       change F.wordSplit.symm ((i,j), Z w) (E p).val = _
-      rw [F.wordSplit_symm_spectator]
-      exact congrArg w (E.symm_apply_apply p)
+      exact (F.wordSplit_symm_spectator i j (Z w) (E p)).trans (congrArg w (E.symm_apply_apply p))
   have amp (i j : Fin 2) :
       F.pairAmplitude ψ (computationalBasis 2) (computationalBasis 2) i j =
         ((∏ t, scale t)*c) * φ.amp (physicalTwoWord i j) := by
@@ -131,10 +134,9 @@ theorem RayPatch.terminal_nonzero_det {ψ : QubitState n} (hψ : Genuine ψ)
       funext k
       simp [PE, Z, Equiv.piCongrLeft_apply]
     simp_rw [hPE]
-    have HF (t : F.Spectators → Fin 2) :
-      (∏ j : F.Spectators, F.spectatorBras j (t j)) =
-        (∏ j, scale j) * ∏ j : OutsideQubits a b, z j (t j) := Fprod t
-    simp_rw [HF,word]
+    change (∑ w : Fin r → Fin 2, ψ.amp (F.wordSplit.symm ((i,j), Z w)) *
+      ∏ l : OutsideQubits a b, F.spectatorBras l (Z w l)) = _
+    simp_rw [Fprod, word i j]
     have hProd (w : Fin r → Fin 2) :
         (∏ j : OutsideQubits a b, z j (Z w j)) = ∏ j : Fin r, v j (w j) := by
       rw [← E.prod_comp]
@@ -152,7 +154,7 @@ theorem RayPatch.terminal_nonzero_det {ψ : QubitState n} (hψ : Genuine ψ)
   change ((∏ t, scale t)*c * φ.amp _) * (((∏ t, scale t)*c)*φ.amp _) -
       (((∏ t, scale t)*c)*φ.amp _) * (((∏ t, scale t)*c)*φ.amp _) ≠ 0
   convert mul_ne_zero (pow_ne_zero 2 nonzero) hφdet using 1
-  rw [Matrix.det_fin_two]
+  erw [Matrix.det_fin_two]
   ring
 
 end SingleCopyGisin

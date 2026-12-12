@@ -1,5 +1,9 @@
-import PhysicalJointOpen
-import BlochLowerEig
+module
+
+public import PhysicalJointOpen
+public import BlochLowerEig
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped Matrix BigOperators
@@ -33,9 +37,9 @@ theorem braLiftZero_continuousAt (q : ℂ) (z : RealBloch) (hz : 0 < z.1+z.2 2) 
     (Complex.continuous_ofReal.comp ((continuous_apply 0).comp continuous_snd)).add
       ((Complex.continuous_ofReal.comp ((continuous_apply 1).comp continuous_snd)).mul continuous_const)
   fin_cases i
-  · simpa [braLiftZero] using continuousAt_const.mul (ha'.continuousAt (x:=z))
+  · simpa [braLiftZero] using! continuousAt_const.mul (ha'.continuousAt (x:=z))
   · have C : ContinuousAt (fun x : RealBloch => star (b x)) z := continuous_star.continuousAt.comp hb.continuousAt
-    simpa [braLiftZero,b] using continuousAt_const.mul (C.div ha'.continuousAt hne)
+    simpa [braLiftZero,b] using! continuousAt_const.mul (C.div ha'.continuousAt hne)
 
 theorem braLiftZero_recovers (z : RealBloch) (hz : 0 < z.1+z.2 2)
     (cone : traceLightCone z) (q : ℂ) (hq : q*star q=1) :

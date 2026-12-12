@@ -1,6 +1,10 @@
-import ActualChain
-import Mixture
-import Charge
+module
+
+public import ActualChain
+public import Mixture
+public import Charge
+
+@[expose] public section
 
 open scoped BigOperators
 namespace SingleCopyGisin

@@ -1,6 +1,9 @@
+module
 
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
 
 namespace SingleCopyGisin.Aligned
 open scoped BigOperators
@@ -128,7 +131,7 @@ theorem equal_bits_of_aligned_actions (a : I) (ψ : Tensor I)
   have eq := mul_right_cancel₀ hz H
   have inj : Function.Injective sign := by
     intro u v hu
-    fin_cases u <;> fin_cases v <;> norm_num [sign] at hu ⊢
+    fin_cases u <;> fin_cases v <;> first | rfl | norm_num [sign] at hu
   exact inj eq
 
 #print axioms commutator_kills_of_agreement

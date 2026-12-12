@@ -1,4 +1,8 @@
-import FixedFrameInvertible
+module
+
+public import FixedFrameInvertible
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open Matrix
@@ -10,7 +14,8 @@ noncomputable def unrotateFactor (U : Mat2) (A : Fin 2 → Fin 2 → ℂ) (j a :
 theorem unrotateFactor_preserves_gram (U : Mat2) (hU : Uᴴ*U=1) (A : Fin 2 → Fin 2 → ℂ)
     (i j : Fin 2) : gram (unrotateFactor U A) i j = gram A i j := by
   have C (p q : Fin 2) : (∑ a, U q a * star (U p a)) = if p=q then 1 else 0 := by
-    have E := congrFun (congrFun (Matrix.mul_eq_one_comm.mp hU) q) p
+    have hUU : U * Uᴴ = 1 := mul_eq_one_comm.mp hU
+    have E := congrArg (fun M : Mat2 => M q p) hUU
     simpa [Matrix.mul_apply,Matrix.conjTranspose_apply,Matrix.one_apply,eq_comm] using E
   calc
     _ = ∑ p, ∑ q, (∑ a, U q a * star (U p a)) * (A i p * star (A j q)) := by

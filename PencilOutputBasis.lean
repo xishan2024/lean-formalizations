@@ -1,4 +1,8 @@
-import DoubleRootPhysical
+module
+
+public import DoubleRootPhysical
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open scoped BigOperators Matrix

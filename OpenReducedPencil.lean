@@ -1,6 +1,10 @@
-import OpenBraSeed
-import ConjugateTargetContinuation
-import RankNonDSomeInvertible
+module
+
+public import OpenBraSeed
+public import ConjugateTargetContinuation
+public import RankNonDSomeInvertible
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open SingleCopyGisin.QubitOpening
@@ -23,7 +27,7 @@ theorem reducedB_injective_of_det (K : Fin 2 → Fin 2 → Fin 2 → ℂ)
     simpa only [bloch_inverse_matrix_left K hK] using H
   have H := congrArg (fun z => (hermEntry (blochToHerm z) : Mat2)) h'
   dsimp only [x,y] at H
-  simpa only [hermEntry_of_matrixToBloch X hX,hermEntry_of_matrixToBloch Y hY] using H
+  simpa only [hermEntry_of_matrixToBloch X hX,hermEntry_of_matrixToBloch Y hY] using! H
 
 theorem isOpen_injective_reducedB {E : Type*} [TopologicalSpace E]
     (K : E → Fin 2 → Fin 2 → Fin 2 → ℂ) (hK : Continuous K) :

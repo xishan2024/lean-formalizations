@@ -1,5 +1,9 @@
-import BlochChartCover
-import AffinePencilDense
+module
+
+public import BlochChartCover
+public import AffinePencilDense
+
+@[expose] public section
 
 namespace SingleCopyGisin.PairPencil
 open SingleCopyGisin.QubitOpening

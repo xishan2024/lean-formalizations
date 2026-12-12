@@ -1,4 +1,8 @@
-import RankSuppressionTests
+module
+
+public import RankSuppressionTests
+
+@[expose] public section
 
 namespace SingleCopyGisin
 open HighRank

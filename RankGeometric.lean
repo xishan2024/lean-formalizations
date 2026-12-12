@@ -1,5 +1,9 @@
-import HighRankScalar
-import RankProjection
+module
+
+public import HighRankScalar
+public import RankProjection
+
+@[expose] public section
 
 namespace SingleCopyGisin.HighRank
 open scoped BigOperators InnerProductSpace ComplexConjugate
@@ -13,14 +17,15 @@ def unitCoord (i : I) : I → ℂ := fun j => if j = i then 1 else 0
 
 theorem inner_ec (x y : I → ℂ) :
     ⟪ec x, ec y⟫_ℂ = ∑ i, star (x i) * y i := by
-  rw [EuclideanSpace.inner_piLp_equiv_symm]
+  rw [EuclideanSpace.inner_eq_star_dotProduct]
   unfold dotProduct
   apply Finset.sum_congr rfl
   intro i _
   exact mul_comm _ _
 
 theorem ec_ne_zero {z : I → ℂ} (hz : z ≠ 0) : ec z ≠ 0 := by
-  simpa using hz
+  intro h
+  exact hz (congrArg (fun v : EuclideanSpace ℂ I => WithLp.ofLp v) h)
 
 theorem innerDiag_ec (p : I → ℝ) (x y : I → ℂ) :
     ⟪ec x,ec (diagonal p y)⟫_ℂ = ambientDiagInner p x y := inner_ec x _
@@ -61,7 +66,6 @@ theorem residual_zero_of_projection (p : I → ℝ) (i : I) (x z : I → ℂ)
   simp only [star_inv₀, Complex.star_def, Complex.conj_ofReal]
   rw [he]
   field_simp [hn]
-  ring
 
 /-- The arbitrary-dimensional projective settings around the second Schmidt
 direction, expressed in fixed finite physical coordinates. -/
