@@ -1,4 +1,4 @@
-import Mathlib.Analysis.NormedSpace.Multilinear.Basic
+import Mathlib.Analysis.Normed.Module.Multilinear.Basic
 import Mathlib.Tactic
 
 namespace SingleCopyGisin.PairPencil

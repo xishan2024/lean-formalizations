@@ -1,6 +1,6 @@
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Tactic
-import Mathlib.Data.Matrix.ConjTranspose
+import Mathlib.LinearAlgebra.Matrix.ConjTranspose
 
 namespace SingleCopyGisin.PairPencil
 

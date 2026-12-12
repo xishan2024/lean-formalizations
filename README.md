@@ -16,7 +16,7 @@ For any number of parties in arbitrary finite local dimensions, a pure state is 
 
 ## Build
 
-With Lean 4.19.0 and the pinned Mathlib revision:
+With Lean 4.35.0 and the pinned Mathlib revision:
 
 ```sh
 lake exe cache get

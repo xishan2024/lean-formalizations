@@ -1,5 +1,5 @@
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Complex.Norm
+import Mathlib.Analysis.Complex.Norm
 import Mathlib.Tactic
 
 open scoped BigOperators
