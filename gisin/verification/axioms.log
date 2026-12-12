@@ -1,0 +1,4 @@
+Project: gisin
+Source commit: b75def2a8cc7ecf1f02d79f8708fe5a8c5f19b0c
+'SingleCopyGisin.rayAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleCopyGisin.original_gisin' depends on axioms: [propext, Classical.choice, Quot.sound]

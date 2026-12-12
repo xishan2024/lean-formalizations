@@ -1,0 +1,7 @@
+Project: gisin
+Source commit: b75def2a8cc7ecf1f02d79f8708fe5a8c5f19b0c
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+SingleCopyGisin.original_gisin : SingleCopyGisin.SingleCopyGisinStatement
+'SingleCopyGisin.rayAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleCopyGisin.original_gisin' depends on axioms: [propext, Classical.choice, Quot.sound]
+entrypoint exit: 0

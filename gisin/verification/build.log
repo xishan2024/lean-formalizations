@@ -1,0 +1,817 @@
+Project: gisin
+Source commit: b75def2a8cc7ecf1f02d79f8708fe5a8c5f19b0c
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Local build configuration only: declare all 166 checked-in modules
+Build started UTC: 2026-12-12T16:00:48Z
+✔ [2792/2844] Built Mathlib.Order.Monotone.Union
+✔ [2793/2844] Built Mathlib.Topology.ExtendFrom
+⚠ [2794/2869] Built RankSingleton
+warning: ././././RankSingleton.lean:38:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.singleton_weight_le_miss':
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankSingleton.lean:61:0: 'SingleCopyGisin.HighRank.singleton_weight_le_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2795/2869] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+✔ [2796/2869] Built Mathlib.Analysis.SpecialFunctions.Sqrt
+ℹ [2797/2869] Built DirectedChain
+info: ././././DirectedChain.lean:60:0: 'SingleCopyGisin.ghz_directed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2798/2869] Built Mathlib.Order.Monotone.Odd
+⚠ [2799/2869] Built RankProjection
+warning: ././././RankProjection.lean:13:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.unitRay_norm':
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankProjection.lean:16:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.inner_unitRay_left':
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankProjection.lean:19:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.inner_unitRay_right':
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankProjection.lean:24:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.inner_rest_zero':
+  [FiniteDimensional ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankProjection.lean:75:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././RankProjection.lean:102:0: 'SingleCopyGisin.HighRank.exists_basis_zero_alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2800/2869] Built Mathlib.Analysis.Convex.Caratheodory
+✔ [2801/2869] Built Mathlib.Topology.Order.ExtendFrom
+ℹ [2802/2871] Built SingleCopyGisin
+info: ././././SingleCopyGisin.lean:267:0: 'SingleCopyGisin.NS2.cutWeight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SingleCopyGisin.lean:268:0: 'SingleCopyGisin.extend_zero_cut_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SingleCopyGisin.lean:269:0: 'SingleCopyGisin.commonTableOrFiniteObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SingleCopyGisin.lean:270:0: 'SingleCopyGisin.minimum_from_backward_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SingleCopyGisin.lean:271:0: 'SingleCopyGisin.overlap_le_cross_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2803/2871] Built Mathlib.Analysis.Calculus.LocalExtr.Basic
+⚠ [2804/2871] Built RankRefinement
+warning: ././././RankRefinement.lean:12:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.strategyWeight_total':
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankRefinement.lean:17:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.strategyWeight_nonneg':
+  [DecidableEq X]
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] [Fintype A] [DecidableEq A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankRefinement.lean:81:0: 'SingleCopyGisin.HighRank.strategyWeight_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankRefinement.lean:82:0: 'SingleCopyGisin.HighRank.singleton_weight_le_sum_chain_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2805/2871] Built Mathlib.Topology.Order.Rolle
+⚠ [2806/2871] Built LocalMenus
+warning: ././././LocalMenus.lean:11:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.restrict_menuMap':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././LocalMenus.lean:56:0: 'SingleCopyGisin.NS2.pullbackMenu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LocalMenus.lean:57:0: 'SingleCopyGisin.finite_menu_contains_joint_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2807/2873] Built RankOneFiber
+info: ././././RankOneFiber.lean:62:0: 'SingleCopyGisin.wedge_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:63:0: 'SingleCopyGisin.minors_of_sum_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:64:0: 'SingleCopyGisin.factor_of_zero_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:148:0: 'SingleCopyGisin.common_factor_of_zero_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:195:0: 'SingleCopyGisin.contraction_common_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:196:0: 'SingleCopyGisin.exists_entangled_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././RankOneFiber.lean:204:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.dense_nonzero_of_quadratic_line':
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankOneFiber.lean:246:0: 'SingleCopyGisin.dense_nonzero_of_quadratic_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:303:0: 'SingleCopyGisin.dense_entangled_contractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:304:0: 'SingleCopyGisin.isOpen_entangled_contractions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankOneFiber.lean:341:0: 'SingleCopyGisin.generic_contraction_for_all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2808/2873] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan
+ℹ [2809/2875] Built FiniteErrorCuts
+info: ././././FiniteErrorCuts.lean:41:0: 'SingleCopyGisin.extend_approx_cut_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteErrorCuts.lean:42:0: 'SingleCopyGisin.exclusion_of_fixed_positive_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2810/2876] Built Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+ℹ [2811/2876] Built Aligned
+info: ././././Aligned.lean:134:0: 'SingleCopyGisin.Aligned.commutator_kills_of_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:135:0: 'SingleCopyGisin.Aligned.act_injective_of_two_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:136:0: 'SingleCopyGisin.Aligned.commuting_involution_eq_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:137:0: 'SingleCopyGisin.Aligned.equal_bits_of_aligned_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:180:0: 'SingleCopyGisin.Aligned.agreement_center_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:181:0: 'SingleCopyGisin.Aligned.aligned_ghz_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Aligned.lean:213:0: 'SingleCopyGisin.Aligned.common_center_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2812/2879] Built Mathlib.Analysis.Calculus.LocalExtr.Rolle
+⚠ [2813/2879] Built Coarsening
+warning: ././././Coarsening.lean:48:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././Coarsening.lean:142:0: 'SingleCopyGisin.NS2.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././Coarsening.lean:144:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.coarseProb_eq_of_padding':
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : I) → Fintype (B i)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././Coarsening.lean:172:0: 'SingleCopyGisin.not_ns2_of_zero_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2814/2883] Built Mathlib.Analysis.NormedSpace.HomeomorphBall
+✔ [2815/2883] Built Mathlib.Analysis.Calculus.ContDiff.WithLp
+⚠ [2816/2883] Built HighRankScalar
+info: ././././HighRankScalar.lean:48:0: 'SingleCopyGisin.HighRank.flattened_projection_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:49:0: 'SingleCopyGisin.HighRank.exists_scalar_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:51:0: 'SingleCopyGisin.HighRank.normalize_remaining_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:79:0: 'SingleCopyGisin.HighRank.eventually_scalar_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:97:0: 'SingleCopyGisin.HighRank.gamma_is_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:138:0: 'SingleCopyGisin.HighRank.remaining_eq_of_scalar_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:220:0: 'SingleCopyGisin.HighRank.explicit_neighborhood_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:296:0: 'SingleCopyGisin.HighRank.explicit_vector_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././HighRankScalar.lean:307:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.coords_embed':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././HighRankScalar.lean:382:0: 'SingleCopyGisin.HighRank.arbitrary_dimension_neighborhood' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:407:0: 'SingleCopyGisin.HighRank.ambient_projection_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HighRankScalar.lean:426:0: 'SingleCopyGisin.HighRank.projected_orthogonal_pair_neighborhood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2817/2884] Built Conditioning
+warning: ././././Conditioning.lean:14:8: automatically included section variable(s) unused in theorem 'SingleCopyGisin.joinAt_self':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Conditioning.lean:17:8: automatically included section variable(s) unused in theorem 'SingleCopyGisin.joinAt_other':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././Conditioning.lean:61:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.restrict_supportWith_iff':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././Conditioning.lean:111:0: 'SingleCopyGisin.conditioned_prob_nonsignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././Conditioning.lean:134:24: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././Conditioning.lean:169:0: 'SingleCopyGisin.conditionedBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Conditioning.lean:170:0: 'SingleCopyGisin.conditionedProb_eq_zero_of_no_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2818/2886] Built Mathlib.Analysis.Normed.Group.NullSubmodule
+✔ [2819/2886] Built Mathlib.Analysis.Calculus.FDeriv.WithLp
+ℹ [2820/2886] Built SignSupport
+info: ././././SignSupport.lean:50:0: 'SingleCopyGisin.coordinate_sign_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SignSupport.lean:51:0: 'SingleCopyGisin.mismatch_star_two_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2821/2886] Built RankRelabel
+warning: ././././RankRelabel.lean:23:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.restrict_reindex_eq_iff':
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankRelabel.lean:76:0: 'SingleCopyGisin.Box.reindexParties' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2822/2886] Built Mathlib.Analysis.Calculus.Deriv.MeanValue
+ℹ [2823/2886] Built TensorCompression
+info: ././././TensorCompression.lean:56:0: 'SingleCopyGisin.born_lift_eq_on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TensorCompression.lean:57:0: 'SingleCopyGisin.born_lift_eq_zero_off_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TensorCompression.lean:100:0: 'SingleCopyGisin.hasFiniteNS2Witness_of_lifted_menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TensorCompression.lean:157:0: 'SingleCopyGisin.genuine_of_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TensorCompression.lean:201:0: 'SingleCopyGisin.liftTensor_adjoint_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2824/2886] Built RankContraction
+info: ././././RankContraction.lean:134:0: 'SingleCopyGisin.genuine_contractions_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankContraction.lean:135:0: 'SingleCopyGisin.exists_genuine_contraction_in_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2825/2886] Built Spectator
+info: ././././Spectator.lean:82:0: 'SingleCopyGisin.spectatorSlice_total_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spectator.lean:83:0: 'SingleCopyGisin.spectatorResponse_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spectator.lean:117:0: 'SingleCopyGisin.spectatorResponse_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spectator.lean:118:0: 'SingleCopyGisin.spectatorResponse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Spectator.lean:143:0: 'SingleCopyGisin.spectator_component_pair_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2826/2886] Built RankGeometric
+warning: ././././RankGeometric.lean:14:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.inner_ec':
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankGeometric.lean:22:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.HighRank.ec_ne_zero':
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankGeometric.lean:101:0: 'SingleCopyGisin.HighRank.actual_high_rank_bases_neighborhood' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2827/2890] Built Mathlib.LinearAlgebra.Matrix.DotProduct
+✔ [2828/2890] Built Mathlib.LinearAlgebra.Matrix.Dual
+⚠ [2829/2890] Built FiniteModels
+info: ././././FiniteModels.lean:37:0: 'SingleCopyGisin.FiniteModels.compact_fixed_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteModels.lean:38:0: 'SingleCopyGisin.FiniteModels.small_convex_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././FiniteModels.lean:61:6: try 'simp at hsum' instead of 'simpa using hsum'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././FiniteModels.lean:101:0: 'SingleCopyGisin.FiniteModels.compact_mixture_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteModels.lean:136:0: 'SingleCopyGisin.FiniteModels.mem_closed_of_arbitrarily_small_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././FiniteModels.lean:137:0: 'SingleCopyGisin.FiniteModels.mixture_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteModels.lean:158:0: 'SingleCopyGisin.FiniteModels.compact_affine_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteModels.lean:214:0: 'SingleCopyGisin.FiniteModels.compact_normalized_marginal_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././FiniteModels.lean:239:0: 'SingleCopyGisin.FiniteModels.compact_finite_cut_mixtures' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteModels.lean:240:0: 'SingleCopyGisin.FiniteModels.compact_cut_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2830/2890] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn
+⚠ [2831/2890] Built RankReindexNS
+warning: ././././RankReindexNS.lean:12:2: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././RankReindexNS.lean:9:8: automatically included section variable(s) unused in theorem '_private.RankReindexNS.0.SingleCopyGisin.mem_pullSet':
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ././././RankReindexNS.lean:21:71: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././RankReindexNS.lean:78:0: 'SingleCopyGisin.NS2.reindexParties' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2832/2890] Built RankNormalize
+info: ././././RankNormalize.lean:94:0: 'SingleCopyGisin.normalizedContraction_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2833/2890] Built Mathlib.LinearAlgebra.Eigenspace.Basic
+ℹ [2834/2890] Built BasisTransfer
+info: ././././BasisTransfer.lean:68:0: 'SingleCopyGisin.witness_of_local_basis_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././BasisTransfer.lean:69:0: 'SingleCopyGisin.basis_row_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././BasisTransfer.lean:119:0: 'SingleCopyGisin.witness_of_local_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2835/2890] Built Mathlib.LinearAlgebra.Matrix.Symmetric
+✔ [2836/2890] Built Mathlib.Analysis.InnerProductSpace.Dual
+ℹ [2837/2890] Built RankConditionCut
+info: ././././RankConditionCut.lean:114:0: 'SingleCopyGisin.conditioned_component_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2838/2890] Built ActualChain
+info: ././././ActualChain.lean:170:0: 'SingleCopyGisin.spectator_component_directed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ActualChain.lean:171:0: 'SingleCopyGisin.spectator_component_directed_chain_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2839/2890] Built Mathlib.Analysis.InnerProductSpace.Calculus
+✔ [2840/2933] Built Mathlib.Analysis.Convex.Deriv
+✔ [2841/2933] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+ℹ [2842/2943] Built RankBorn
+info: ././././RankBorn.lean:72:0: 'SingleCopyGisin.born_eq_weight_mul_normalizedContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2843/2943] Built Mathlib.LinearAlgebra.Eigenspace.Minpoly
+✔ [2844/2943] Built Mathlib.LinearAlgebra.Matrix.ZPow
+✔ [2845/2943] Built Mathlib.Data.Sym.Sym2.Init
+⚠ [2846/2943] Built RankCutDelete
+warning: ././././RankCutDelete.lean:16:8: automatically included section variable(s) unused in theorem '_private.RankCutDelete.0.SingleCopyGisin.castCutBox_prob':
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././RankCutDelete.lean:111:0: 'SingleCopyGisin.conditioned_component_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2847/2943] Built ActualCutModels
+info: ././././ActualCutModels.lean:95:0: 'SingleCopyGisin.normalized_family_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ActualCutModels.lean:96:0: 'SingleCopyGisin.cut_generator_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././ActualCutModels.lean:103:0: automatically included section variable(s) unused in theorem 'SingleCopyGisin.mem_convexHull_iff_ns2':
+  [(i : I) → Fintype (X i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : I) → Fintype (X i)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ././././ActualCutModels.lean:157:0: 'SingleCopyGisin.compact_ns2_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././ActualCutModels.lean:181:0: 'SingleCopyGisin.ns2_of_vanishing_conditioned_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2848/2943] Built LocalAction
+info: ././././LocalAction.lean:107:0: 'SingleCopyGisin.original_sign_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LocalAction.lean:159:0: 'SingleCopyGisin.signInBasis_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LocalAction.lean:160:0: 'SingleCopyGisin.signInBasis_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2849/2943] Built Mathlib.Data.Matrix.Rank
+ℹ [2850/2944] Built PairTransversality
+info: ././././PairTransversality.lean:48:0: 'SingleCopyGisin.PairPencil.transverse_chart_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2851/2944] Built RankSchmidt
+info: ././././RankSchmidt.lean:49:0: 'SingleCopyGisin.physical_contractions_inner_of_schmidt' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2853/3011] Built Mathlib.Analysis.Calculus.LagrangeMultipliers
+ℹ [2854/3011] Built QubitOpening
+info: ././././QubitOpening.lean:62:0: 'SingleCopyGisin.QubitOpening.eventually_quadratic_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QubitOpening.lean:63:0: 'SingleCopyGisin.QubitOpening.trace_fibre_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././QubitOpening.lean:104:0: 'SingleCopyGisin.QubitOpening.rank_one_fibre_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2855/3011] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv
+ℹ [2856/3011] Built RankBornTotal
+info: ././././RankBornTotal.lean:50:0: 'SingleCopyGisin.rankLeafAmplitude_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankBornTotal.lean:85:0: 'SingleCopyGisin.born_sum_eq_one_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2857/3011] Built RankBasisBridge
+info: ././././RankBasisBridge.lean:79:0: 'SingleCopyGisin.exists_actual_genuine_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2858/3011] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+✔ [2859/3011] Built Mathlib.LinearAlgebra.Matrix.Hermitian
+ℹ [2860/3011] Built Faithful
+info: ././././Faithful.lean:58:0: 'SingleCopyGisin.faithful_center_of_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2861/3011] Built Mathlib.Analysis.Calculus.FDeriv.Extend
+ℹ [2862/3011] Built RankRemainder
+info: ././././RankRemainder.lean:86:0: 'SingleCopyGisin.close_ns2_of_small_singleton_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2863/3011] Built Mathlib.Data.Sym.Sym2
+ℹ [2864/3011] Built RankTailBras
+info: ././././RankTailBras.lean:119:0: 'SingleCopyGisin.choose_tail_bras_in_product_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2865/3011] Built AlgebraicGHZ
+info: ././././AlgebraicGHZ.lean:81:0: 'SingleCopyGisin.ghz_algebraic_star_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AlgebraicGHZ.lean:130:0: 'SingleCopyGisin.ghz_matched_pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AlgebraicGHZ.lean:131:0: 'SingleCopyGisin.ghz_matched_pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2866/3011] Built PencilGlobal
+info: ././././PencilGlobal.lean:53:0: 'SingleCopyGisin.PairPencil.multilinear_zero_from_open_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PencilGlobal.lean:114:0: 'SingleCopyGisin.PairPencil.disagreement_absent_globally' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PencilGlobal.lean:134:0: 'SingleCopyGisin.PairPencil.fixed_pair_agreement_from_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PencilGlobal.lean:191:0: 'SingleCopyGisin.PairPencil.multilinear_zero_from_normalized_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././PencilGlobal.lean:215:0: 'SingleCopyGisin.PairPencil.fixed_pair_agreement_from_normalized_bras' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2867/3011] Built Mixture
+info: ././././Mixture.lean:49:0: 'SingleCopyGisin.ghz_mixture_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2868/3011] Built SourceCoordinatesWake
+info: ././././SourceCoordinatesWake.lean:66:0: 'SingleCopyGisin.PairPencil.overlapMap_bijective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:67:0: 'SingleCopyGisin.PairPencil.doubleRoot_both_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:102:0: 'SingleCopyGisin.PairPencil.reducedB_double_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:103:0: 'SingleCopyGisin.PairPencil.reducedB_product_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:129:0: 'SingleCopyGisin.PairPencil.double_root_companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:130:0: 'SingleCopyGisin.PairPencil.affine_from_two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:149:0: 'SingleCopyGisin.PairPencil.aligned_pair_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:222:0: 'SingleCopyGisin.PairPencil.reducedB_product_injective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:253:0: 'SingleCopyGisin.PairPencil.projected_pair_overlap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:328:0: 'SingleCopyGisin.PairPencil.reducedB_product_onto_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:364:0: 'SingleCopyGisin.PairPencil.reduceMatrix_changePencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:365:0: 'SingleCopyGisin.PairPencil.pencilRootColumns_invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././SourceCoordinatesWake.lean:449:0: 'SingleCopyGisin.PairPencil.reducedB_original_injective_iff_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././SourceCoordinatesWake.lean:480:0: 'SingleCopyGisin.PairPencil.both_original_reductions_singular_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2869/3011] Built RankThreePencil
+info: ././././RankThreePencil.lean:144:0: 'SingleCopyGisin.genuine_threePencil_det_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankThreePencil.lean:145:0: 'SingleCopyGisin.genuine_threePencil_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2870/3011] Built Charge
+info: ././././Charge.lean:32:0: 'SingleCopyGisin.ghz_weighted_directed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Charge.lean:33:0: 'SingleCopyGisin.ghz_cut_has_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2871/3011] Built RankSingletonFactor
+info: ././././RankSingletonFactor.lean:74:0: 'SingleCopyGisin.Component.factor_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2872/3011] Built Mathlib.Analysis.Calculus.Deriv.Prod
+ℹ [2873/3011] Built LocalBlochOpenness
+info: ././././LocalBlochOpenness.lean:58:0: 'SingleCopyGisin.QubitOpening.exists_nearby_physical_source_for_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2874/3011] Built Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv
+⚠ [2875/3011] Built GHZFinite
+info: ././././GHZFinite.lean:76:0: 'SingleCopyGisin.GHZ.contractedPair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZFinite.lean:77:0: 'SingleCopyGisin.GHZ.common_event_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././GHZFinite.lean:100:8: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././GHZFinite.lean:100:8: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././GHZFinite.lean:105:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././GHZFinite.lean:110:0: 'SingleCopyGisin.GHZ.balanced_ray_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZFinite.lean:147:0: 'SingleCopyGisin.GHZ.star_common_balanced_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZFinite.lean:148:0: 'SingleCopyGisin.GHZ.star_charges_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2876/3011] Built Mathlib.Analysis.Convex.SpecificFunctions.Deriv
+✔ [2877/3011] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.ComplexDeriv
+ℹ [2878/3011] Built RankActualPair
+info: ././././RankActualPair.lean:100:0: 'SingleCopyGisin.actual_high_rank_projection_settings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2879/3011] Built RankAllDAlign
+info: ././././RankAllDAlign.lean:163:0: 'SingleCopyGisin.allD_aligned_ghz' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2880/3011] Built RankProductBorn
+info: ././././RankProductBorn.lean:165:0: 'SingleCopyGisin.familyBorn_nonsignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankProductBorn.lean:166:0: 'SingleCopyGisin.familyBorn_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2881/3011] Built RankReorderedBras
+info: ././././RankReorderedBras.lean:66:0: 'SingleCopyGisin.choose_reordered_tail_bras_in_open_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2882/3011] Built Mathlib.Data.List.Sym
+ℹ [2883/3011] Built RankOneBloch
+info: ././././RankOneBloch.lean:52:0: 'SingleCopyGisin.PairPencil.positive_rank_one_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2884/3011] Built JointBlochFibre
+info: ././././JointBlochFibre.lean:67:0: 'SingleCopyGisin.QubitOpening.jointly_open_rank_one_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2885/3011] Built DoubleRootPhysical
+warning: ././././DoubleRootPhysical.lean:35:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././DoubleRootPhysical.lean:45:0: 'SingleCopyGisin.PairPencil.double_root_physical_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2886/3011] Built Global
+info: ././././Global.lean:123:0: 'SingleCopyGisin.ghz_global_ns2_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2887/3011] Built RankSuppression
+info: ././././RankSuppression.lean:54:0: 'SingleCopyGisin.singleton_suppression_from_contraction_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2888/3011] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv
+ℹ [2889/3011] Built RankAllDWitness
+info: ././././RankAllDWitness.lean:70:0: 'SingleCopyGisin.allD_original_projective_witness_of_ghz' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2890/3011] Built HolomorphicPair
+info: ././././HolomorphicPair.lean:37:0: 'SingleCopyGisin.PairPencil.fderiv_zero_of_holomorphic_conjugate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././HolomorphicPair.lean:69:0: 'SingleCopyGisin.PairPencil.holomorphic_orthogonal_coordinates_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././HolomorphicPair.lean:142:0: 'SingleCopyGisin.PairPencil.holomorphic_two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././HolomorphicPair.lean:167:0: 'SingleCopyGisin.PairPencil.rank_one_root_factor_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2891/3011] Built RankProductNS2
+info: ././././RankProductNS2.lean:77:0: 'SingleCopyGisin.product_across_ns2_for_every_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankProductNS2.lean:78:0: 'SingleCopyGisin.genuine_of_finite_projective_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2892/3011] Built RankActualThreePencil
+info: ././././RankActualThreePencil.lean:51:0: 'SingleCopyGisin.choose_actual_threePencil_in_open_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2893/3011] Built RankTripleLayout
+info: ././././RankTripleLayout.lean:53:0: 'SingleCopyGisin.exists_ordered_three_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2894/3011] Built Mathlib.Data.Multiset.Sym
+ℹ [2895/3011] Built GHZMeasurement
+info: ././././GHZMeasurement.lean:69:0: 'SingleCopyGisin.ghzBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZMeasurement.lean:70:0: 'SingleCopyGisin.ghz_born_two_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZMeasurement.lean:109:0: 'SingleCopyGisin.ghz_born_projected_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZMeasurement.lean:132:0: 'SingleCopyGisin.ghz_real_balanced_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2896/3011] Built RankNS2Condition
+info: ././././RankNS2Condition.lean:112:0: 'SingleCopyGisin.NS2.condition_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2897/3011] Built Mathlib.Data.Finset.Sym
+✔ [2898/3011] Built Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+ℹ [2899/3011] Built PencilOutputBasis
+info: ././././PencilOutputBasis.lean:74:0: 'SingleCopyGisin.PairPencil.both_pencil_traces_injective_change_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2900/3011] Built Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+ℹ [2901/3011] Built CompatiblePencil
+info: ././././CompatiblePencil.lean:68:0: 'SingleCopyGisin.PairPencil.singular_patch_fixed_factor_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././CompatiblePencil.lean:150:0: 'SingleCopyGisin.PairPencil.zero_pair_coordinate_of_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2902/3011] Built RankInductiveLimit
+info: ././././RankInductiveLimit.lean:45:0: 'SingleCopyGisin.condition_ns2_of_arbitrarily_small_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2903/3011] Built GHZPath
+info: ././././GHZPath.lean:56:0: 'SingleCopyGisin.ghz_path_det_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZPath.lean:57:0: 'SingleCopyGisin.ghz_phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././GHZPath.lean:58:0: 'SingleCopyGisin.ghz_pair_center_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2904/3011] Built Mathlib.Analysis.InnerProductSpace.Adjoint
+ℹ [2905/3011] Built RankActualSingleton
+info: ././././RankActualSingleton.lean:111:0: 'SingleCopyGisin.NS2.singleton_deterministic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankActualSingleton.lean:113:0: 'SingleCopyGisin.singleton_cut_weight_from_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2906/3011] Built RankPairRotate
+info: ././././RankPairRotate.lean:61:0: 'SingleCopyGisin.PairD.rotated_pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2907/3011] Built PhysicalBloch
+warning: ././././PhysicalBloch.lean:20:76: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././PhysicalBloch.lean:20:76: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+info: ././././PhysicalBloch.lean:64:0: 'SingleCopyGisin.PairPencil.physical_source_of_bloch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalBloch.lean:65:0: 'SingleCopyGisin.PairPencil.reduced_matrix_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2908/3011] Built DoubleRootDet
+info: ././././DoubleRootDet.lean:61:0: 'SingleCopyGisin.PairPencil.normalized_double_root_from_tangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././DoubleRootDet.lean:62:0: 'SingleCopyGisin.PairPencil.pivot_product_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././DoubleRootDet.lean:63:0: 'SingleCopyGisin.PairPencil.two_factors_common_affine_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2909/3011] Built RankInductiveStep
+info: ././././RankInductiveStep.lean:79:0: 'SingleCopyGisin.high_rank_original_induct_from_suppression' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2910/3011] Built Eq7Chart
+info: ././././Eq7Chart.lean:60:0: 'SingleCopyGisin.chart_path_finite_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././Eq7Chart.lean:75:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././Eq7Chart.lean:82:0: 'SingleCopyGisin.equal_arc_total_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././Eq7Chart.lean:131:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././Eq7Chart.lean:133:0: 'SingleCopyGisin.chart_cost_of_measurement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Eq7Chart.lean:178:0: 'SingleCopyGisin.chart_cost_to_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Eq7Chart.lean:179:0: 'SingleCopyGisin.chart_infinity_cost_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Eq7Chart.lean:180:0: 'SingleCopyGisin.equal_weight_rotation_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2911/3011] Built RankPairDPencil
+info: ././././RankPairDPencil.lean:126:0: 'SingleCopyGisin.pairD_physical_threePencil_not_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2912/3011] Built GHZWitness
+info: ././././GHZWitness.lean:131:0: 'SingleCopyGisin.ghz_aligned_has_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2913/3011] Built WalgateNative
+info: ././././WalgateNative.lean:116:0: 'SingleCopyGisin.sum_child_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:117:0: 'SingleCopyGisin.AdaptiveTree.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:194:0: 'SingleCopyGisin.AdaptiveTree.labels_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:195:0: 'SingleCopyGisin.AdaptiveTree.overlap_le_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:241:0: 'SingleCopyGisin.quantumCrossedBorn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:287:0: 'SingleCopyGisin.leafAmplitude_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:336:0: 'SingleCopyGisin.branchMeasurement_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:337:0: 'SingleCopyGisin.Basis.row_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:394:0: 'SingleCopyGisin.LocalProjectiveTree.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:395:0: 'SingleCopyGisin.LocalProjectiveTree.crossedBorn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:463:0: 'SingleCopyGisin.separationTree_of_localSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././WalgateNative.lean:485:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././WalgateNative.lean:487:88: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././WalgateNative.lean:491:0: 'SingleCopyGisin.pair_phase_on_diagonal_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:542:0: 'SingleCopyGisin.complex_pair_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././WalgateNative.lean:571:17: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././WalgateNative.lean:579:0: 'SingleCopyGisin.all_diagonals_equal_of_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:650:0: 'SingleCopyGisin.exists_minimum_diagonal_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:734:0: 'SingleCopyGisin.mixColumns_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:768:0: 'SingleCopyGisin.diagonal_basis_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:769:0: 'SingleCopyGisin.zero_of_constant_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:814:0: 'SingleCopyGisin.matrixForm_real_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:864:0: 'SingleCopyGisin.balance_basis_two_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:930:0: 'SingleCopyGisin.projective_separation_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:973:0: 'SingleCopyGisin.exists_projective_crossed_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././WalgateNative.lean:1020:0: 'SingleCopyGisin.exists_fixed_menu_crossed_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././././WalgateNative.lean:1026:9: unused variable `ks`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././WalgateNative.lean:1127:0: 'SingleCopyGisin.singleton_projective_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2914/3011] Built Mathlib.Analysis.InnerProductSpace.Rayleigh
+⚠ [2915/3011] Built BlochLinearMap
+warning: ././././BlochLinearMap.lean:51:31: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BlochLinearMap.lean:60:73: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././BlochLinearMap.lean:93:0: 'SingleCopyGisin.PairPencil.reducedBlochEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2916/3011] Built SimpleRootIndependence
+info: ././././SimpleRootIndependence.lean:59:0: 'SingleCopyGisin.PairPencil.root_factors_independent_from_entangled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././SimpleRootIndependence.lean:61:0: 'SingleCopyGisin.PairPencil.determinant_nonzero_gram_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2917/3011] Built RankAllDComplete
+info: ././././RankAllDComplete.lean:14:0: 'SingleCopyGisin.allD_original_projective_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2918/3011] Built EqualEndpoint
+warning: ././././EqualEndpoint.lean:26:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././EqualEndpoint.lean:42:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././EqualEndpoint.lean:64:0: 'SingleCopyGisin.eq7_strict_exact_endpoint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././EqualEndpoint.lean:65:0: 'SingleCopyGisin.eq7_equal_exact_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2919/3011] Built RankVaryingMenu
+info: ././././RankVaryingMenu.lean:74:0: 'SingleCopyGisin.high_rank_original_induct_varying_menus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2920/3011] Built HolomorphicQuadratic
+info: ././././HolomorphicQuadratic.lean:78:0: 'SingleCopyGisin.PairPencil.locally_split_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2921/3011] Built RankWordBridge
+info: ././././RankWordBridge.lean:64:0: 'SingleCopyGisin.fixedLocalBorn_of_rankWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankWordBridge.lean:65:0: 'SingleCopyGisin.tensorInner_of_rankWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2922/3011] Built BlochChartGeneric
+info: ././././BlochChartGeneric.lean:72:0: 'SingleCopyGisin.PairPencil.find_transverse_source_in_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2923/3011] Built AutomaticSimplePatch
+info: ././././AutomaticSimplePatch.lean:94:0: 'SingleCopyGisin.PairPencil.singular_simple_root_patch_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2924/3011] Built RankCommonMenu
+info: ././././RankCommonMenu.lean:55:0: 'SingleCopyGisin.ns2_common_menu_for_test_suites' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2925/3011] Built RankEq7Embed
+warning: ././././RankEq7Embed.lean:51:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RankEq7Embed.lean:63:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././RankEq7Embed.lean:67:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././RankEq7Embed.lean:101:0: 'SingleCopyGisin.pairBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2926/3011] Built Mathlib.Analysis.InnerProductSpace.Spectrum
+⚠ [2927/3011] Built RankWordNS
+warning: ././././RankWordNS.lean:43:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././RankWordNS.lean:132:0: 'SingleCopyGisin.rankWord_prefix_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2928/3011] Built ActualPencilOpen
+info: ././././ActualPencilOpen.lean:44:0: 'SingleCopyGisin.PairPencil.actual_projected_bloch_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2929/3011] Built OrthogonalRootFrames
+info: ././././OrthogonalRootFrames.lean:68:0: 'SingleCopyGisin.PairPencil.orthogonal_normalized_root_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2930/3011] Built CompatibleChain
+info: ././././CompatibleChain.lean:85:0: 'SingleCopyGisin.compatible_chain_positive_event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2931/3011] Built RankPhysicalCrossed
+info: ././././RankPhysicalCrossed.lean:53:0: 'SingleCopyGisin.fixedBorn_physical_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2932/3011] Built AffinePencilDense
+info: ././././AffinePencilDense.lean:62:0: 'SingleCopyGisin.PairPencil.affine_minor_nonzero_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2933/3011] Built RankEq7Cost
+info: ././././RankEq7Cost.lean:131:0: 'SingleCopyGisin.schmidtCost_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEq7Cost.lean:132:0: 'SingleCopyGisin.schmidtCost_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEq7Cost.lean:133:0: 'SingleCopyGisin.schmidtCost_eq_of_target_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2934/3011] Built BlochChartCover
+info: ././././BlochChartCover.lean:92:0: 'SingleCopyGisin.PairPencil.sourceBlochChart_positive_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././BlochChartCover.lean:93:0: 'SingleCopyGisin.PairPencil.sourceBlochChart_zero_output_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2935/3011] Built SingularPatchBridge
+info: ././././SingularPatchBridge.lean:33:0: 'SingleCopyGisin.PairPencil.pair_disagreement_zero_from_fixed_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [2936/3011] Built Mathlib.LinearAlgebra.Matrix.Spectrum
+ℹ [2937/3011] Built NormalizeRankOne
+info: ././././NormalizeRankOne.lean:95:0: 'SingleCopyGisin.PairPencil.unitary_normalize_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2938/3011] Built RankActualEq13
+info: ././././RankActualEq13.lean:99:0: 'SingleCopyGisin.singleton_overlap_from_finite_frozen_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankActualEq13.lean:100:0: 'SingleCopyGisin.exist_original_crossed_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2939/3011] Built ChainEvents
+ℹ [2940/3011] Built AffineBlochGood
+info: ././././AffineBlochGood.lean:26:0: 'SingleCopyGisin.PairPencil.affine_good_trace_and_minor_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2941/3011] Built RankEq7Unit
+info: ././././RankEq7Unit.lean:66:0: 'SingleCopyGisin.schmidtCost_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEq7Unit.lean:67:0: 'SingleCopyGisin.schmidtCost_chart_infty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2942/3011] Built RankPairDReverse
+info: ././././RankPairDReverse.lean:94:0: 'SingleCopyGisin.pairD_of_fixed_frames_for_every_triple_slice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2943/3011] Built PhysicalJointOpen
+info: ././././PhysicalJointOpen.lean:125:0: 'SingleCopyGisin.PairPencil.inverse_near_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalJointOpen.lean:171:0: 'SingleCopyGisin.PairPencil.actual_joint_projected_bloch_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2944/3011] Built BlochLowerEig
+warning: ././././BlochLowerEig.lean:50:4: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././BlochLowerEig.lean:53:4: 'skip' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ././././BlochLowerEig.lean:58:0: 'SingleCopyGisin.PairPencil.lower_bloch_eigen_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2945/3011] Built PairFrame
+ℹ [2946/3011] Built RankPhysicalOverlap
+info: ././././RankPhysicalOverlap.lean:63:0: 'SingleCopyGisin.physical_eq13_finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankPhysicalOverlap.lean:64:0: 'SingleCopyGisin.Box.extendBasisMenu_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2947/3011] Built Mathlib.LinearAlgebra.QuadraticForm.Basic
+⚠ [2948/3011] Built ActualDoubleRoot
+warning: ././././ActualDoubleRoot.lean:48:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././ActualDoubleRoot.lean:102:0: 'SingleCopyGisin.PairPencil.double_root_original_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2949/3011] Built RankPairDFixedRoots
+info: ././././RankPairDFixedRoots.lean:31:0: 'SingleCopyGisin.pairD_of_actual_fixed_orthogonal_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2950/3011] Built AffineProjectorChart
+info: ././././AffineProjectorChart.lean:40:0: 'SingleCopyGisin.PairPencil.affineProjector_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2951/3011] Built RankEq7Chain
+info: ././././RankEq7Chain.lean:90:0: 'SingleCopyGisin.eq7_physical_strict_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2952/3011] Built ContinuousBraLift
+warning: ././././ContinuousBraLift.lean:58:4: 'change _ = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ././././ContinuousBraLift.lean:80:0: 'SingleCopyGisin.PairPencil.braLiftZero_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2953/3011] Built PairPaths
+info: ././././PairPaths.lean:152:0: 'SingleCopyGisin.PairFrame.Path.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PairPaths.lean:153:0: 'SingleCopyGisin.PairFrame.Path.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2954/3011] Built CommonPivot
+warning: ././././CommonPivot.lean:37:36: 'rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././CommonPivot.lean:37:36: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+info: ././././CommonPivot.lean:74:0: 'SingleCopyGisin.PairPencil.common_unitary_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2955/3011] Built RankEq7Equal
+warning: ././././RankEq7Equal.lean:24:40: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././RankEq7Equal.lean:103:0: 'SingleCopyGisin.eq7_physical_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2956/3011] Built BlochRayTarget
+warning: ././././BlochRayTarget.lean:96:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././BlochRayTarget.lean:99:0: 'SingleCopyGisin.PairPencil.targetBloch_lower_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2957/3011] Built StageAssembly
+info: ././././StageAssembly.lean:123:0: 'SingleCopyGisin.qubit_chain_final_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2958/3011] Built RankEq7Hidden
+info: ././././RankEq7Hidden.lean:88:0: 'SingleCopyGisin.eq7_hidden_bound_actual_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2959/3011] Built Mathlib.LinearAlgebra.Matrix.PosDef
+ℹ [2960/3011] Built FixedFrameInvertible
+info: ././././FixedFrameInvertible.lean:90:0: 'SingleCopyGisin.PairPencil.pair_disagreement_zero_from_invertible_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2961/3011] Built Eq7Target
+info: ././././Eq7Target.lean:216:0: 'SingleCopyGisin.eq7_physical_arbitrary_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2962/3011] Built BraLiftAtExisting
+warning: ././././BraLiftAtExisting.lean:62:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././BraLiftAtExisting.lean:65:0: 'SingleCopyGisin.PairPencil.braLiftExistsAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././BraLiftAtExisting.lean:66:0: 'SingleCopyGisin.PairPencil.targetBloch_at_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2963/3011] Built FiniteQubitWitness
+info: ././././FiniteQubitWitness.lean:135:0: 'SingleCopyGisin.qubit_witness_of_compatible_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2964/3011] Built RankEq7Menu
+warning: ././././RankEq7Menu.lean:28:44: unused variable `hW`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././RankEq7Menu.lean:43:44: unused variable `hW`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././RankEq7Menu.lean:84:0: 'SingleCopyGisin.eq7_finite_tests_all_nonleading' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2965/3011] Built UnrotateFrames
+info: ././././UnrotateFrames.lean:58:0: 'SingleCopyGisin.PairPencil.unrotate_real_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2966/3011] Built SchmidtPath
+ℹ [2967/3011] Built JointPhysicalContinuation
+info: ././././JointPhysicalContinuation.lean:101:0: 'SingleCopyGisin.PairPencil.joint_physical_bra_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2968/3011] Built RankSuppressionTests
+warning: ././././RankSuppressionTests.lean:21:44: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././RankSuppressionTests.lean:77:0: 'SingleCopyGisin.finite_tests_suppress_selected_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2969/3011] Built RankEq13Cost
+warning: ././././RankEq13Cost.lean:44:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././RankEq13Cost.lean:71:0: 'SingleCopyGisin.physical_eq13_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankEq13Cost.lean:72:0: 'SingleCopyGisin.born_slice_zero_of_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2970/3011] Built PhysicalPairChart
+info: ././././PhysicalPairChart.lean:178:0: 'SingleCopyGisin.qubit_witness_from_nonempty_schmidt_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2971/3011] Built RankSpectral
+warning: ././././RankSpectral.lean:55:4: 'change (∑ z : Fin k, star (star (V.coef z a)) * star (V.coef z b)) = _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+info: ././././RankSpectral.lean:127:0: 'SingleCopyGisin.gram_local_schmidt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankSpectral.lean:129:0: 'SingleCopyGisin.gram_rank_three_has_three_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankSpectral.lean:131:0: 'SingleCopyGisin.original_state_from_high_rank_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2972/3011] Built ActualSimpleRoot
+info: ././././ActualSimpleRoot.lean:146:0: 'SingleCopyGisin.PairPencil.simultaneous_singular_patch_fixed_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2973/3011] Built JointAffineSeed
+info: ././././JointAffineSeed.lean:76:0: 'SingleCopyGisin.PairPencil.some_affine_every_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2974/3011] Built RankHighInterface
+warning: ././././RankHighInterface.lean:36:46: unused variable `hw`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././RankHighInterface.lean:52:0: 'SingleCopyGisin.high_rank_physical_suppression_interface' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2975/3011] Built PencilLeading
+warning: ././././PencilLeading.lean:28:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././PencilLeading.lean:64:0: 'SingleCopyGisin.PairPencil.exists_nonsingular_leading_change' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2976/3011] Built QubitSchmidt
+info: ././././QubitSchmidt.lean:134:0: 'SingleCopyGisin.PairFrame.nonempty_chart_of_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2977/3011] Built JointAcceptedContinuation
+info: ././././JointAcceptedContinuation.lean:90:0: 'SingleCopyGisin.PairPencil.some_accepted_transverse_bra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2978/3011] Built RankNonDSomeInvertible
+info: ././././RankNonDSomeInvertible.lean:96:0: 'SingleCopyGisin.find_invertible_reduced_pencil_in_every_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [2979/3011] Built RankTwoSupport
+warning: ././././RankTwoSupport.lean:15:2: try 'simp at H' instead of 'simpa using H'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: ././././RankTwoSupport.lean:90:0: 'SingleCopyGisin.genuine_local_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankTwoSupport.lean:91:0: 'SingleCopyGisin.rank_two_support_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RankTwoSupport.lean:92:0: 'SingleCopyGisin.global_local_basis_zero_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2980/3011] Built JointDetContinuation
+info: ././././JointDetContinuation.lean:41:0: 'SingleCopyGisin.PairPencil.joint_continuation_with_invertible_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2981/3011] Built PairEdgeConstruction
+info: ././././PairEdgeConstruction.lean:53:0: 'SingleCopyGisin.QubitOpen.extend_of_pair_nonzero_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2982/3011] Built RankEq13Assembly
+warning: ././././RankEq13Assembly.lean:156:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././RankEq13Assembly.lean:176:0: 'SingleCopyGisin.exists_common_menu_small_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2983/3011] Built RankQubitCompress
+info: ././././RankQubitCompress.lean:126:0: 'SingleCopyGisin.all_local_rank_le_two_of_qubit_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2984/3011] Built PrefixAssembly
+info: ././././PrefixAssembly.lean:219:0: 'SingleCopyGisin.ChainPrefix.witness_of_refinement_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PrefixAssembly.lean:220:0: 'SingleCopyGisin.ChainPrefix.witness_of_patch_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PrefixAssembly.lean:221:0: 'SingleCopyGisin.ChainPrefix.witness_of_marked_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2985/3011] Built OutsidePairBridge
+info: ././././OutsidePairBridge.lean:89:0: 'SingleCopyGisin.PairFrame.pairAmplitude_computational_as_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [2986/3011] Built RankHighComplete
+info: ././././RankHighComplete.lean:66:0: 'SingleCopyGisin.high_rank_original_induction_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2987/3011] Built PrescribedSchmidt
+info: ././././PrescribedSchmidt.lean:201:0: 'SingleCopyGisin.PairFrame.chart_of_prescribed_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PrescribedSchmidt.lean:203:0: 'SingleCopyGisin.PairFrame.chartOfReducedFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PrescribedSchmidt.lean:204:0: 'SingleCopyGisin.PairFrame.chartOfReducedSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2988/3011] Built RankTwoPositive
+info: ././././RankTwoPositive.lean:74:0: 'SingleCopyGisin.two_positive_schmidt_of_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2989/3011] Built RankForwardReduction
+info: ././././RankForwardReduction.lean:35:0: 'SingleCopyGisin.multi_party_from_bipartite_and_qubits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2990/3011] Built PhysicalTriplePencil
+info: ././././PhysicalTriplePencil.lean:196:0: 'SingleCopyGisin.PairFrame.reducedSecond_eq_physical_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././PhysicalTriplePencil.lean:198:0: 'SingleCopyGisin.PairFrame.reducedSecond_eq_normalized_pencil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ././././PhysicalTriplePencil.lean:200:0: 'SingleCopyGisin.PairFrame.exists_label_one_basis_for_bra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2991/3011] Built RankBipartite
+info: ././././RankBipartite.lean:131:0: 'SingleCopyGisin.bipartite_original_projective_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2992/3011] Built RayPatchAssembly
+info: ././././RayPatchAssembly.lean:288:0: 'SingleCopyGisin.RayPatch.patch_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././RayPatchAssembly.lean:290:0: 'SingleCopyGisin.RayPatch.witness_of_ray_patch_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2993/3011] Built TaggedFrameScaling
+warning: ././././TaggedFrameScaling.lean:26:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././TaggedFrameScaling.lean:74:0: 'SingleCopyGisin.taggedFrame_equiv_ray_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TaggedFrameScaling.lean:75:0: 'SingleCopyGisin.taggedFrame_reducedSecond_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2994/3011] Built RayPatchTerminal
+info: ././././RayPatchTerminal.lean:160:0: 'SingleCopyGisin.RayPatch.terminal_nonzero_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2995/3011] Built TaggedRawBridge
+info: ././././TaggedRawBridge.lean:181:0: 'SingleCopyGisin.taggedTriplePencil_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2996/3011] Built ReductionToRayAdvance
+info: ././././ReductionToRayAdvance.lean:36:0: 'SingleCopyGisin.original_gisin_from_ray_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2997/3011] Built LowerProjectorChart
+info: ././././LowerProjectorChart.lean:229:0: 'SingleCopyGisin.lower_bloch_projector_in_specified_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LowerProjectorChart.lean:230:0: 'SingleCopyGisin.PairFrame.lower_weight_positive_from_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LowerProjectorChart.lean:232:0: 'SingleCopyGisin.PairFrame.chartOfLowerBlochSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././LowerProjectorChart.lean:234:0: 'SingleCopyGisin.labeled_projector_from_bra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2998/3011] Built TaggedSpectatorCoordinates
+info: ././././TaggedSpectatorCoordinates.lean:54:0: 'SingleCopyGisin.taggedSpectatorCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2999/3011] Built ActualChartFromRaw
+info: ././././ActualChartFromRaw.lean:89:0: 'SingleCopyGisin.chartOfRawSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3000/3011] Built OpenBraSeed
+info: ././././OpenBraSeed.lean:28:0: 'SingleCopyGisin.exists_first_component_nonzero_in_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3001/3011] Built OrientedChartFromRaw
+info: ././././OrientedChartFromRaw.lean:31:0: 'SingleCopyGisin.exists_oriented_chart_for_raw_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3002/3011] Built ConjugateTargetContinuation
+info: ././././ConjugateTargetContinuation.lean:39:0: 'SingleCopyGisin.PairPencil.joint_continuation_with_target_bra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3003/3011] Built TaggedActualPair
+info: ././././TaggedActualPair.lean:43:0: 'SingleCopyGisin.taggedPair_from_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3004/3011] Built OpenReducedPencil
+info: ././././OpenReducedPencil.lean:42:0: 'SingleCopyGisin.PairPencil.isOpen_injective_reducedB' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3005/3011] Built RefitOldTags
+info: ././././RefitOldTags.lean:37:0: 'SingleCopyGisin.refit_old_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3006/3011] Built PhysicalContinuationSeed
+info: ././././PhysicalContinuationSeed.lean:67:0: 'SingleCopyGisin.exists_oriented_physical_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3007/3011] Built RefitPhysicalChart
+info: ././././RefitPhysicalChart.lean:29:0: 'SingleCopyGisin.refit_physical_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3008/3011] Built ReorderPhysicalTriple
+warning: ././././ReorderPhysicalTriple.lean:38:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././././ReorderPhysicalTriple.lean:75:0: 'SingleCopyGisin.reorderPhysicalTriple_front' depends on axioms: [propext, Quot.sound]
+info: ././././ReorderPhysicalTriple.lean:76:0: 'SingleCopyGisin.reorderPhysicalTriple_tail' depends on axioms: [propext, Quot.sound]
+info: ././././ReorderPhysicalTriple.lean:78:0: 'SingleCopyGisin.oriented_nonD_next_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3009/3011] Built FinishTaggedFit
+info: ././././FinishTaggedFit.lean:66:0: 'SingleCopyGisin.outsideTagged_oriented_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3010/3011] Built AssembleRayAdvance
+info: ././././AssembleRayAdvance.lean:108:0: 'SingleCopyGisin.rayAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././AssembleRayAdvance.lean:109:0: 'SingleCopyGisin.original_gisin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+lake build exit: 0
