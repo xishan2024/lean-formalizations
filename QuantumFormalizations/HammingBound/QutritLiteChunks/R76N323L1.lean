@@ -1,6 +1,5 @@
 module
 
-import QuantumFormalizations.HammingBound.QutritLiteChunks.R76N322L1
 public import QuantumFormalizations.HammingBound.KernelLiteWindow
 
 @[expose] public section
