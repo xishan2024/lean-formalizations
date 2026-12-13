@@ -1,7 +1,7 @@
 module
 
 public import QuantumFormalizations.HammingBound.KernelLiteEquivalence
-public import QuantumFormalizations.HammingBound.KernelLiteWindow
+public import QuantumFormalizations.HammingBound.KernelLiteWindowSeedEquivalence
 
 @[expose] public section
 
@@ -130,7 +130,8 @@ private theorem window_rows_eq (t n m : Nat) (u : HammingKernelLite.RowSeed)
 theorem kernelWindow_lengthBlock_eq (t n m : Nat) (ht : 1 ≤ t) (hn : 2*t+2 ≤ n) :
     rowBlock t n m = sharedBalancedRowBlock t n m := by
   rw [← kernelLite_checkLengthBlock_eq]
-  unfold rowBlock HammingKernelLite.checkLengthBlock
+  rw [rowBlock_eq_reference]
+  unfold rowBlockReference HammingKernelLite.checkLengthBlock
   exact window_rows_eq t n m _ ht hn
 
 #print axioms kernelWindow_lengthBlock_eq

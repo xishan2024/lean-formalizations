@@ -1,0 +1,5 @@
+module
+public import QuantumFormalizations.HammingBound.Coarse07.Rows0
+public import QuantumFormalizations.HammingBound.Coarse07.Rows1
+public import QuantumFormalizations.HammingBound.Coarse07.Rows2
+public import QuantumFormalizations.HammingBound.Coarse07.Rows3

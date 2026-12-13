@@ -35,7 +35,36 @@ def rowCheck (t n : Nat) (u : RowSeed) : Bool :=
   let lloyds := (seededLloydRev n t u.vol u.prevEdge (2*t-1)).reverse
   checkShells n t u.vol (2*t+1) 0 overlaps lloyds
 
-def rowBlock (t n w : Nat) : Bool :=
+def rowBlockReference (t n w : Nat) : Bool :=
   checkRows 8 t (rowCheck t) w n (firstRowSeed n t)
+
+def fromSeedIncrement (n t s seed : Nat) : Int :=
+  let k := s-t
+  (balancedForward s (n-s-1) t (s/2+1-k) k seed : Int)
+
+def prevBalancedSeed (t s seed : Nat) : Nat :=
+  seed * 7 * (s-t)^2 / (s*(2*t-s+1))
+
+def suffixSeedAcc (n t : Nat) : Nat → Nat → Nat → Int → List Int → List Int
+  | 0, _s, _seed, _v, out => out
+  | m+1, s, seed, v, out =>
+    let z := fromSeedIncrement n t s seed + v
+    suffixSeedAcc n t m (s-1) (prevBalancedSeed t s seed) z (z::out)
+
+def suffixSeed (n t : Nat) : List Int :=
+  suffixSeedAcc n t (2*t+1-finiteBridgeStart t) (2*t) (fastChoose (2*t) t) 0 [0]
+
+def rowCheckSeed (t n : Nat) (u : RowSeed) : Bool :=
+  let j := finiteBridgeStart t
+  let overlaps := [0,0] ++ List.replicate j 0 ++ suffixSeed n t ++ [0,0]
+  let lloyds := (seededLloydRev n t u.vol u.prevEdge (2*t-1)).reverse
+  checkShells n t u.vol (2*t+1) 0 overlaps lloyds
+
+def rowBlockSeed (t n w : Nat) : Bool :=
+  checkRows 8 t (rowCheckSeed t) w n (firstRowSeed n t)
+
+/-- The same row check, using the exact descending seed recurrence in the large-t window. -/
+def rowBlock (t n w : Nat) : Bool :=
+  if 100 ≤ t then rowBlockSeed t n w else rowBlockReference t n w
 
 end HammingKernelLiteWindow
