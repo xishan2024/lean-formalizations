@@ -1,6 +1,5 @@
 module
 
-import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox0.CheckI4J8
 public import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox0.TableI4
 
 @[expose] public section

@@ -1,6 +1,5 @@
 module
 
-import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox26.CheckI0J6
 public import QuantumFormalizations.HammingBound.Affine4MemoEarlyBox25.TableI0
 public import QuantumFormalizations.HammingBound.AffineKernelLiteEarlyGeometry
 
